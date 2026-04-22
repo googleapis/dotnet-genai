@@ -76,7 +76,7 @@ public class RegisterFiles {
 
       Console.WriteLine("Generating content using the registered file...");
       var generateResponse = await geminiClient.Models.GenerateContentAsync(
-          model: "gemini-2.5-flash",
+          model: Constants.GeminiModelName,
           contents: contents
       );
 

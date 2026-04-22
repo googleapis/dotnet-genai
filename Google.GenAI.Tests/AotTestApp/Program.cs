@@ -28,8 +28,13 @@ using Google.Apis.Auth.OAuth2;
 using Google.Apis.Auth.OAuth2.Flows;
 using Google.Apis.Auth.OAuth2.Responses;
 using Google.GenAI;
+using Google.GenAI.Interactions.Models.Errors;
+using Google.GenAI.Interactions.Models.Requests;
+using Google.GenAI.Interactions.Utils.Json;
 using Google.GenAI.Types;
 using Microsoft.Extensions.AI;
+
+using Gaos = Google.GenAI.Interactions.Models.Interactions;
 
 
 const string AccessToken = "access-token-from-token-endpoint";
@@ -38,6 +43,26 @@ const string CannedResponse = """
     {"functionCall":{"name":"get_weather","args":{"city":"Paris"}}}]},"finishReason":"STOP"}],
     "usageMetadata":{"promptTokenCount":1,"candidatesTokenCount":2,"totalTokenCount":3}}
     """;
+const string CannedInteraction = """
+    {"id":"interaction-1","status":"completed","model":"test-model","steps":[
+    {"type":"user_input","content":[{"type":"text","text":"hi"}]},
+    {"type":"model_output","content":[{"type":"text","text":"hello"}]},
+    {"type":"function_call","id":"call-1","name":"get_weather","arguments":{"city":"Paris","days":3}}]}
+    """;
+const string FailingModel = "failing-model";
+const string DynamicAgent = "dynamic-agent";
+const string FlatDynamicAgentConfig = """
+    {"limit":3,"note":null,"tools":{"search":{"depth":[1,{"k":"v"}]}},"type":"dynamic"}
+    """;
+
+string InteractionEvents() =>
+    string.Concat(new[]
+    {
+      """{"event_type":"interaction.created","interaction":{"id":"interaction-1","status":"in_progress"}}""",
+      """{"event_type":"step.delta","index":0,"delta":{"type":"text","text":"hel"}}""",
+      """{"event_type":"step.delta","index":0,"delta":{"type":"text","text":"lo"}}""",
+      $$"""{"event_type":"interaction.completed","interaction":{{CannedInteraction.ReplaceLineEndings("")}}}""",
+    }.Select(data => $"data: {data}\n\n")) + "data: [DONE]\n\n";
 
 var tcp = new TcpListener(IPAddress.Loopback, 0);
 tcp.Start();
@@ -74,11 +99,32 @@ _ = Task.Run(async () =>
         requests.Add((path, authorization, body));
       }
       bool stream = path.Contains(":streamGenerateContent");
+      bool interactions = path.EndsWith("/interactions", StringComparison.Ordinal);
+      stream |= interactions && body.Contains("\"stream\":true");
+      bool startUpload = context.Request.HttpMethod == "PUT" &&
+          path.StartsWith("/upload/", StringComparison.Ordinal) &&
+          path.EndsWith("/env-1/files/test.bin", StringComparison.Ordinal);
+      if (startUpload)
+      {
+        context.Response.Headers["X-Goog-Upload-URL"] = baseUrl + "/upload/session";
+      }
       (int status, string response) = path switch
       {
         "/token" => (200, $$"""{"access_token":"{{AccessToken}}","expires_in":3600,"token_type":"Bearer"}"""),
         _ when path.Contains(":streamGenerateContent") => (200, "data: " + CannedResponse.ReplaceLineEndings("") + "\n\n"),
         _ when path.Contains(":generateContent") => (200, CannedResponse),
+        _ when interactions && body.Contains(FailingModel) =>
+            (400, """{"error":{"code":"400","message":"model not found","status":"INVALID_ARGUMENT"}}"""),
+        _ when interactions && stream => (200, InteractionEvents()),
+        // No "status": the response fails strict validation and is read leniently.
+        _ when interactions && body.Contains(DynamicAgent) =>
+            (200, $$"""{"id":"interaction-2","agent":"{{DynamicAgent}}","agent_config":{{FlatDynamicAgentConfig.Trim()}}}"""),
+        _ when interactions => (200, CannedInteraction),
+        _ when path.EndsWith("/environments", StringComparison.Ordinal) =>
+            (200, """{"environments":[{"id":"env-1","status":"active","network":"disabled"}],"next_page_token":"page-2"}"""),
+        _ when startUpload => (200, "{}"),
+        "/upload/session" =>
+            (200, """{"file":{"name":{},"path":"test.bin","size_bytes":1,"future":{"size_bytes":7}}}"""),
         _ => (200, "{}"),
       };
       context.Response.StatusCode = status;
@@ -315,6 +361,166 @@ await Check("OAuth: access token", async () =>
 {
   RequireGeneratedContent(await EnterpriseClient(GoogleCredential.FromAccessToken("static-access-token")).Models.GenerateContentAsync("test-model", "hi"));
   RequireBearer(TakeRequests(), "static-access-token");
+});
+
+CreateInteractionRequestBody InteractionRequest(string model, bool stream = false) => new Gaos.CreateModelInteraction
+{
+  Model = model,
+  Input = "hi",
+  Stream = stream,
+  Tools = new List<Gaos.Tool>
+  {
+    new Gaos.Function
+    {
+      Name = "get_weather",
+      Parameters = new Dictionary<string, object>
+      {
+        ["type"] = "object",
+        ["properties"] = new Dictionary<string, object> { ["city"] = new Dictionary<string, object> { ["type"] = "string" } },
+        ["required"] = new List<object> { "city" },
+      },
+    },
+  },
+};
+
+void RequireSteps(List<Gaos.Step>? steps)
+{
+  var functionCall = steps?.Select(step => step.FunctionCallStep).OfType<Gaos.FunctionCallStep>().Single();
+  Require(functionCall?.Arguments["city"]?.ToString() == "Paris", "function call arguments were not deserialized");
+}
+
+await Check("Interactions: create", async () =>
+{
+  var interaction = (await ApiKeyClient().Interactions.CreateAsync(InteractionRequest("test-model"))).Interaction;
+  Require(interaction?.Id == "interaction-1", $"unexpected interaction id '{interaction?.Id}'");
+  Require(interaction!.Status.Equals(Gaos.InteractionStatus.Completed), $"unexpected status '{interaction.Status}'");
+  Require(interaction.OutputText == "hello", $"unexpected output text '{interaction.OutputText}'");
+  RequireSteps(interaction.Steps);
+  var call = TakeRequests().Single(r => r.Path.EndsWith("/interactions", StringComparison.Ordinal));
+  Require(call.Authorization == "test-api-key", $"unexpected API key '{call.Authorization}'");
+  const string expectedTool = """
+      "tools":[{"name":"get_weather","parameters":{"type":"object","properties":{"city":{"type":"string"}},"required":["city"]},"type":"function"}]
+      """;
+  Require(call.Body.Contains("\"input\":\"hi\"") && call.Body.Contains(expectedTool), $"unexpected request body {call.Body}");
+});
+
+await Check("Interactions: create stream", async () =>
+{
+  var response = await ApiKeyClient().Interactions.CreateAsync(InteractionRequest("test-model", stream: true));
+  var text = new StringBuilder();
+  Gaos.InteractionSseEventInteraction? completed = null;
+  await foreach (var e in response.InteractionSSEStreamEvent!)
+  {
+    text.Append(e.GetDataStepDelta()?.Delta.TextDelta?.Text);
+    completed ??= e.GetDataInteractionCompleted()?.Interaction;
+  }
+  Require(text.ToString() == "hello", $"unexpected streamed text '{text}'");
+  Require(completed?.Id == "interaction-1", $"unexpected completed interaction '{completed?.Id}'");
+  RequireSteps(completed!.Steps);
+});
+
+await Check("Interactions: typed client error", async () =>
+{
+  try
+  {
+    await ApiKeyClient().Interactions.CreateAsync(InteractionRequest(FailingModel));
+    throw new InvalidOperationException("expected CreateInteractionClientError");
+  }
+  catch (CreateInteractionClientError e)
+  {
+    Require(e.Payload.HttpMeta.Response.StatusCode == HttpStatusCode.BadRequest, $"unexpected status {e.Payload.HttpMeta.Response.StatusCode}");
+    Require(e.Payload.Error.Message == "model not found", $"unexpected error message '{e.Payload.Error.Message}'");
+  }
+});
+
+void RequireFlatAdditionalProperties(Gaos.DynamicAgentConfig? config)
+{
+  var additional = config?.AdditionalProperties;
+  Require(additional != null && new HashSet<string>(additional.Keys).SetEquals(new[] { "tools", "note", "limit" }),
+      $"unexpected additional properties '{(additional == null ? null : string.Join(",", additional.Keys))}'");
+  RequireJsonEqual("""{"search":{"depth":[1,{"k":"v"}]}}""", additional!["tools"].GetRawText());
+  Require(additional["note"].ValueKind == JsonValueKind.Null, "null value was not kept");
+  Require(additional["limit"].GetInt32() == 3, "number value was not kept");
+}
+
+void RequireJsonEqual(string expected, string actual) =>
+    Require(JsonNode.DeepEquals(JsonNode.Parse(expected), JsonNode.Parse(actual)), $"Expected JSON {expected}, got {actual}");
+
+await Check("Interactions: additional properties are flat JSON properties", () =>
+{
+  var config = JsonSerialization.Deserialize<Gaos.DynamicAgentConfig>(FlatDynamicAgentConfig);
+  RequireFlatAdditionalProperties(config);
+  RequireJsonEqual(FlatDynamicAgentConfig, JsonSerialization.Serialize(config!));
+
+  using var collision = JsonDocument.Parse("\"custom\"");
+  config!.AdditionalProperties!["type"] = collision.RootElement;
+  string written = JsonSerialization.Serialize(config);
+  using var document = JsonDocument.Parse(written);
+  Require(document.RootElement.EnumerateObject().Count(
+      property => property.Name.Equals("type", StringComparison.OrdinalIgnoreCase)) == 1,
+      $"expected one 'type' property in {written}");
+  RequireJsonEqual(FlatDynamicAgentConfig, written);
+  return Task.CompletedTask;
+});
+
+await Check("Interactions: create with agent config additional properties", async () =>
+{
+  var response = await ApiKeyClient().Interactions.CreateAsync(new Gaos.CreateAgentInteraction
+  {
+    Agent = DynamicAgent,
+    Input = "hi",
+    AgentConfig = JsonSerialization.Deserialize<Gaos.DynamicAgentConfig>(FlatDynamicAgentConfig)!,
+  });
+  string body = TakeRequests().Single(r => r.Path.EndsWith("/interactions", StringComparison.Ordinal)).Body;
+  using var request = JsonDocument.Parse(body);
+  RequireJsonEqual(FlatDynamicAgentConfig, request.RootElement.GetProperty("agent_config").GetRawText());
+  Require(response.Interaction?.Id == "interaction-2", $"unexpected interaction id '{response.Interaction?.Id}'");
+  Require(response.Interaction!.Status is null, "response was expected to be read leniently");
+  RequireFlatAdditionalProperties(response.Interaction.AgentConfig?.DynamicAgentConfig);
+});
+
+await Check("Interactions: response format member selection", () =>
+{
+  foreach (var (json, member) in new[]
+  {
+    ("""{"type":"audio","schema":{"type":"object"}}""", Gaos.ResponseFormatType.AudioResponseFormat),
+    ("""{"type":"image"}""", Gaos.ResponseFormatType.ImageResponseFormat),
+    ("""{"type":"text","mime_type":"application/json","schema":{"type":"object"}}""", Gaos.ResponseFormatType.TextResponseFormat),
+    ("""{"type":"video"}""", Gaos.ResponseFormatType.VideoResponseFormat),
+    ("""{"type":"future","mime_type":"text/plain","schema":{"type":"object"}}""", Gaos.ResponseFormatType.MapOfAny),
+  })
+  {
+    var format = JsonSerialization.Deserialize<Gaos.ResponseFormat>(json);
+    Require(format != null && format.Type.Equals(member), $"{json} selected '{format?.Type}', expected '{member}'");
+    RequireJsonEqual(json, JsonSerialization.Serialize(format!));
+  }
+  return Task.CompletedTask;
+});
+
+await Check("Environments: list", async () =>
+{
+  var response = await ApiKeyClient().Environments.ListEnvironmentsAsync(new ListEnvironmentsOptions { PageSize = 10 });
+  var environment = response.ListEnvironmentsResponseValue?.Environments?.Single();
+  Require(environment?.Id == "env-1", $"unexpected environment '{environment?.Id}'");
+  Require(response.ListEnvironmentsResponseValue!.NextPageToken == "page-2", "page token was not deserialized");
+  var call = TakeRequests().Single(r => r.Path.EndsWith("/environments", StringComparison.Ordinal));
+  Require(call.Authorization == "test-api-key", $"unexpected API key '{call.Authorization}'");
+});
+
+await Check("Environments: upload with lenient metadata", async () =>
+{
+  using var client = ApiKeyClient();
+  var response = await client.Environments.Files.UploadAsync("env-1", "test.bin", new byte[] { 65 });
+  using var request = response.HttpMeta.Request;
+  using var rawResponse = response.HttpMeta.Response;
+  var file = response.Files?.Files?.Single();
+  Require(file?.Path == "test.bin" && file.SizeBytes == "1" && file.Name == null,
+      "upload did not preserve the valid metadata fields");
+  Require(file!.UnknownFields?["future"].GetProperty("size_bytes").GetInt32() == 7,
+      "upload did not preserve the extension data");
+  var calls = TakeRequests();
+  Require(calls.Count == 2 && calls[1].Path == "/upload/session" && calls[1].Body == "A",
+      "upload did not send one session start followed by one file payload");
 });
 
 listener.Stop();

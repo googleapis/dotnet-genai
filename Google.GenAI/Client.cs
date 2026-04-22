@@ -15,7 +15,9 @@
  */
 
 using Google.Apis.Auth.OAuth2;
-using System.Diagnostics.CodeAnalysis;
+
+using Google.GenAI.Interactions;
+using Google.GenAI.Interactions.Utils.Retries;
 
 namespace Google.GenAI
 {
@@ -37,6 +39,82 @@ namespace Google.GenAI
     public Files Files { get; }
     public Tokens Tokens { get; }
 
+    /// <summary>
+    /// The interactions service.
+    /// </summary>
+    /// <remarks>
+    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
+    /// The Interactions API is an experimental preview. While high-level method signatures
+    /// are intended to remain stable, underlying serialization models and converters may change
+    /// in upcoming releases.<br/>
+    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// </remarks>
+    public IInteractions Interactions
+    {
+      get => GetInteractionsClient().Interactions;
+    }
+
+    /// <summary>
+    /// The webhooks service.
+    /// </summary>
+    /// <remarks>
+    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
+    /// The Webhooks API is an experimental preview. While high-level method signatures
+    /// are intended to remain stable, underlying serialization models and converters may change
+    /// in upcoming releases.<br/>
+    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// </remarks>
+    public IWebhooks Webhooks
+    {
+      get => GetInteractionsClient().Webhooks;
+    }
+
+    /// <summary>
+    /// The agents service.
+    /// </summary>
+    /// <remarks>
+    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
+    /// The Agents API is an experimental preview. While high-level method signatures
+    /// are intended to remain stable, underlying serialization models and converters may change
+    /// in upcoming releases.<br/>
+    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// </remarks>
+    public IAgents Agents
+    {
+      get => GetInteractionsClient().Agents;
+    }
+
+    /// <summary>
+    /// The environments service.
+    /// </summary>
+    /// <remarks>
+    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
+    /// The Environments API is an experimental preview. While high-level method signatures
+    /// are intended to remain stable, underlying serialization models and converters may change
+    /// in upcoming releases.<br/>
+    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// </remarks>
+    public IEnvironments Environments
+    {
+      get => GetInteractionsClient().Environments;
+    }
+
+    /// <summary>
+    /// The triggers service.
+    /// </summary>
+    /// <remarks>
+    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
+    /// The Triggers API is an experimental preview. While high-level method signatures
+    /// are intended to remain stable, underlying serialization models and converters may change
+    /// in upcoming releases.<br/>
+    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// </remarks>
+    public ITriggers Triggers
+    {
+      get => GetInteractionsClient().Triggers;
+    }
+
+    private readonly object _interactionsLock = new object();
     private int _disposed = 0;
 
     /// <summary>
@@ -134,6 +212,113 @@ namespace Google.GenAI
       Operations = new Operations(_apiClient);
       Files = new Files(_apiClient);
       Tokens = new Tokens(_apiClient);
+    }
+
+    private volatile Google.GenAI.Interactions.GenAI? _interactionsClient;
+    private static int _interactionsWarned = 0;
+
+    internal Google.GenAI.Interactions.GenAI GetInteractionsClient()
+    {
+      if (System.Threading.Interlocked.Exchange(ref _interactionsWarned, 1) == 0)
+      {
+        System.Diagnostics.Trace.TraceWarning(
+            "Google.GenAI: Interactions API is an experimental preview. " +
+            "Underlying models and converters may change in upcoming releases. " +
+            "See https://github.com/googleapis/dotnet-genai/issues/159");
+      }
+
+      if (_interactionsClient == null)
+      {
+        lock (_interactionsLock)
+        {
+          _interactionsClient ??= CreateInteractionsClient();
+        }
+      }
+      return _interactionsClient;
+    }
+
+    private static readonly char[] InvalidVertexPathSegmentChars = { '/', '\\', '?', '#', '%' };
+
+    private static void ValidateVertexPathSegment(string value, string paramName)
+    {
+      if (string.IsNullOrWhiteSpace(value) ||
+          value == "." ||
+          value == ".." ||
+          value.IndexOfAny(InvalidVertexPathSegmentChars) >= 0 ||
+          value.Any(char.IsControl))
+      {
+        throw new ArgumentException(
+            $"Invalid {paramName}: must be a non-blank single path segment without control characters, '/', '\\', '?', '#', '%', '.', or '..'.",
+            paramName);
+      }
+    }
+
+    private Google.GenAI.Interactions.GenAI CreateInteractionsClient()
+    {
+      string? apiVersion = _apiClient.HttpOptions.ApiVersion;
+      string? unescapedApiVersionPrefix = null;
+      if (_apiClient.VertexAI && !string.IsNullOrEmpty(_apiClient.Project) && !string.IsNullOrEmpty(_apiClient.Location))
+      {
+        ValidateVertexPathSegment(_apiClient.Project!, "project");
+        ValidateVertexPathSegment(_apiClient.Location!, "location");
+        string? trimmedApiVersion = apiVersion?.Trim('/');
+        apiVersion = string.IsNullOrEmpty(trimmedApiVersion)
+            ? $"projects/{_apiClient.Project}/locations/{_apiClient.Location}"
+            : $"{trimmedApiVersion}/projects/{_apiClient.Project}/locations/{_apiClient.Location}";
+        unescapedApiVersionPrefix = apiVersion;
+      }
+
+      RetryConfig? gaosRetryConfig = null;
+      var retryOptions = _apiClient.HttpOptions.RetryOptions;
+      if (retryOptions != null)
+      {
+          int maxRetries = Math.Max(0, (retryOptions.Attempts ?? ApiClient.DefaultRetryAttempts) - 1);
+          long maxIntervalMs = Math.Max(0L, (long)((retryOptions.MaxDelay ?? ApiClient.DefaultRetryMaxDelay) * 1000));
+          var backoff = new BackoffStrategy(
+              initialIntervalMs: Math.Max(0L, (long)((retryOptions.InitialDelay ?? ApiClient.DefaultRetryInitialDelay) * 1000)),
+              maxIntervalMs: maxIntervalMs,
+              maxElapsedTimeMs: maxRetries * maxIntervalMs,
+              exponent: retryOptions.ExpBase ?? ApiClient.DefaultRetryExpBase
+          );
+          gaosRetryConfig = new RetryConfig(
+              strategy: RetryConfig.RetryStrategy.ATTEMPT_COUNT_BACKOFF,
+              backoff: backoff,
+              retryConnectionErrors: true,
+              maxRetries: maxRetries
+          );
+      }
+
+      return new Google.GenAI.Interactions.GenAI(
+          securitySource: () =>
+          {
+              var security = new Google.GenAI.Interactions.Models.Components.Security();
+              if (_apiClient.ApiKey != null)
+              {
+                  security.ApiKey = _apiClient.ApiKey;
+              }
+              if (_apiClient.HttpOptions.Headers != null)
+              {
+                  security.DefaultHeaders = new Dictionary<string, string>();
+                  foreach (var kvp in _apiClient.HttpOptions.Headers)
+                  {
+                      if (!kvp.Key.Equals("Content-Type", StringComparison.OrdinalIgnoreCase))
+                      {
+                          security.DefaultHeaders[kvp.Key] = kvp.Value;
+                      }
+                  }
+              }
+              return security;
+          },
+          serverUrl: _apiClient.HttpOptions.BaseUrl,
+          apiVersion: apiVersion,
+          userProject: (_apiClient.Credentials as GoogleCredential)?.QuotaProject,
+          client: new GaosHttpClient(
+              _apiClient.HttpClient,
+              _apiClient.ApiKey != null ? null : _apiClient.Credentials,
+              _apiClient.GetEffectiveTimeout(null),
+              unescapedApiVersionPrefix),
+          retryConfig: gaosRetryConfig
+      );
     }
 
     static string? inferBaseUrl(bool vertexAI)
