@@ -29,6 +29,9 @@ jobs:
       - name: Create index.md from README.md
         run: cp README.md index.md
 
+      - name: Build source generators
+        run: dotnet build Google.GenAI.Interactions.Generators/Google.GenAI.Interactions.Generators.csproj -c Release -p:RestoreLockedMode=true
+
       - name: Generate DocFx metadata
         run: docfx metadata docfx.json
 
