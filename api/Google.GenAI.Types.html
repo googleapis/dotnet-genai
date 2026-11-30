@@ -966,8 +966,9 @@ grounding type when no other type is specified. This data type is not supported 
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.GoogleMapsRouting.html">GoogleMapsRouting</a></dt>
-      <dd><p>Grounding with Google Maps Routing APIs (ComputeRoutes and SearchAlongRoute). This data type
-is not supported in Gemini API.</p>
+      <dd><p>Grounding with Google Maps Routing APIs (ComputeRoutes and SearchAlongRoute). Also enabled by
+default for Gemini 4 and later models when no grounding type is specified. This data type is
+not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -1507,6 +1508,16 @@ and the retirement time if applicable. This data type is not supported in Vertex
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.MultiSpeakerVoiceConfig.html">MultiSpeakerVoiceConfig</a></dt>
       <dd><p>Configuration for a multi-speaker text-to-speech request.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.OmniHyperParameters.html">OmniHyperParameters</a></dt>
+      <dd><p>Hyperparameters for Omni LoRA tuning. This data type is not supported in Gemini API.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="Google.GenAI.Types.OmniLoraTuningSpec.html">OmniLoraTuningSpec</a></dt>
+      <dd><p>Tuning Spec for Omni LoRA Model Tuning. This data type is not supported in Gemini API.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2112,7 +2123,7 @@ This data type is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ToolCall.html">ToolCall</a></dt>
-      <dd><p>A predicted server-side <code>ToolCall</code> returned from the model.  This message contains information
+      <dd><p>A predicted server-side <code>ToolCall</code> returned from the model. This message contains information
 about a tool that the model wants to invoke. The client is NOT expected to execute this
 <code>ToolCall</code>. Instead, the client should pass this <code>ToolCall</code> back to the API in a subsequent
 turn within a <code>Content</code> message, along with the corresponding <code>ToolResponse</code>.</p>
@@ -2144,7 +2155,7 @@ data type is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ToolResponse.html">ToolResponse</a></dt>
-      <dd><p>The output from a server-side <code>ToolCall</code> execution.  This message contains the results of a
+      <dd><p>The output from a server-side <code>ToolCall</code> execution. This message contains the results of a
 tool invocation that was initiated by a <code>ToolCall</code> from the model. The client should pass this
 <code>ToolResponse</code> back to the API in a subsequent turn within a <code>Content</code> message, along with the
 corresponding <code>ToolCall</code>.</p>
@@ -2519,7 +2530,7 @@ behavior. This field is currently only supported by the BidiGenerateContent meth
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.DocumentMetadataContentLayer.html">DocumentMetadataContentLayer</a></dt>
-      <dd><p>Content layers to extract from a document.</p>
+      <dd><p>DocumentMetadataContentLayer</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2755,7 +2766,7 @@ is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.SpreadsheetMetadataContentLayer.html">SpreadsheetMetadataContentLayer</a></dt>
-      <dd><p>Content layers to extract from a spreadsheet.</p>
+      <dd><p>SpreadsheetMetadataContentLayer</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2770,7 +2781,7 @@ is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.TextNormalization.html">TextNormalization</a></dt>
-      <dd><p>Text normalization mode for speech synthesis.</p>
+      <dd><p>Controls text normalization before speech synthesis.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2780,7 +2791,7 @@ is not supported in Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.ToolType.html">ToolType</a></dt>
-      <dd><p>The type of tool in the function call.</p>
+      <dd><p>The type of tool that was called.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -2857,7 +2868,7 @@ Gemini API.</p>
     </dl>
     <dl class="jumplist">
       <dt><a class="xref" href="Google.GenAI.Types.VideoMetadataContentLayer.html">VideoMetadataContentLayer</a></dt>
-      <dd><p>Content layers to extract from a video.</p>
+      <dd><p>VideoMetadataContentLayer</p>
 </dd>
     </dl>
     <dl class="jumplist">

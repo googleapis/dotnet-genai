@@ -1733,7 +1733,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.DocumentMetadataContentLayer",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.DocumentMetadataContentLayer.yml\" sourcestartlinenumber=\"1\">Content layers to extract from a document.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.DocumentMetadataContentLayer.yml\" sourcestartlinenumber=\"1\">DocumentMetadataContentLayer</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -2979,7 +2979,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.GoogleMapsRouting",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.GoogleMapsRouting.yml\" sourcestartlinenumber=\"1\">Grounding with Google Maps Routing APIs (ComputeRoutes and SearchAlongRoute). This data type\nis not supported in Gemini API.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.GoogleMapsRouting.yml\" sourcestartlinenumber=\"1\">Grounding with Google Maps Routing APIs (ComputeRoutes and SearchAlongRoute). Also enabled by\ndefault for Gemini 4 and later models when no grounding type is specified. This data type is\nnot supported in Gemini API.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -4635,6 +4635,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.OmniHyperParameters.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.OmniHyperParameters.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.OmniHyperParameters",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.OmniHyperParameters.yml\" sourcestartlinenumber=\"1\">Hyperparameters for Omni LoRA tuning. This data type is not supported in Gemini API.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.OmniLoraTuningSpec.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.OmniLoraTuningSpec.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.OmniLoraTuningSpec",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.OmniLoraTuningSpec.yml\" sourcestartlinenumber=\"1\">Tuning Spec for Omni LoRA Model Tuning. This data type is not supported in Gemini API.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Google.GenAI.Types.Operation-1.yml",
       "output": {
         ".html": {
@@ -6045,7 +6073,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.SpreadsheetMetadataContentLayer",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadataContentLayer.yml\" sourcestartlinenumber=\"1\">Content layers to extract from a spreadsheet.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadataContentLayer.yml\" sourcestartlinenumber=\"1\">SpreadsheetMetadataContentLayer</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6297,7 +6325,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.TextNormalization",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.TextNormalization.yml\" sourcestartlinenumber=\"1\">Text normalization mode for speech synthesis.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.TextNormalization.yml\" sourcestartlinenumber=\"1\">Controls text normalization before speech synthesis.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6409,7 +6437,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ToolCall",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"1\">A predicted server-side <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"1\">ToolCall</code> returned from the model.  This message contains information\nabout a tool that the model wants to invoke. The client is NOT expected to execute this\n<code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"3\">ToolCall</code>. Instead, the client should pass this <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"3\">ToolCall</code> back to the API in a subsequent\nturn within a <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"4\">Content</code> message, along with the corresponding <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"4\">ToolResponse</code>.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"1\">A predicted server-side <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"1\">ToolCall</code> returned from the model. This message contains information\nabout a tool that the model wants to invoke. The client is NOT expected to execute this\n<code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"3\">ToolCall</code>. Instead, the client should pass this <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"3\">ToolCall</code> back to the API in a subsequent\nturn within a <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"4\">Content</code> message, along with the corresponding <code sourcefile=\"api/Google.GenAI.Types.ToolCall.yml\" sourcestartlinenumber=\"4\">ToolResponse</code>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6479,7 +6507,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ToolResponse",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"1\">The output from a server-side <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"1\">ToolCall</code> execution.  This message contains the results of a\ntool invocation that was initiated by a <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"2\">ToolCall</code> from the model. The client should pass this\n<code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"3\">ToolResponse</code> back to the API in a subsequent turn within a <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"3\">Content</code> message, along with the\ncorresponding <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"4\">ToolCall</code>.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"1\">The output from a server-side <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"1\">ToolCall</code> execution. This message contains the results of a\ntool invocation that was initiated by a <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"2\">ToolCall</code> from the model. The client should pass this\n<code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"3\">ToolResponse</code> back to the API in a subsequent turn within a <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"3\">Content</code> message, along with the\ncorresponding <code sourcefile=\"api/Google.GenAI.Types.ToolResponse.yml\" sourcestartlinenumber=\"4\">ToolCall</code>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6493,7 +6521,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ToolType",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ToolType.yml\" sourcestartlinenumber=\"1\">The type of tool in the function call.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ToolType.yml\" sourcestartlinenumber=\"1\">The type of tool that was called.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7431,7 +7459,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.VideoMetadataContentLayer",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.VideoMetadataContentLayer.yml\" sourcestartlinenumber=\"1\">Content layers to extract from a video.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.VideoMetadataContentLayer.yml\" sourcestartlinenumber=\"1\">VideoMetadataContentLayer</p>\n"
     },
     {
       "type": "ManagedReference",

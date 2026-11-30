@@ -231,11 +231,13 @@ public bool? EnableWidget { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GoogleMaps_GroundingTypes" data-uid="Google.GenAI.Types.GoogleMaps.GroundingTypes">
   GroundingTypes
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GoogleMaps.cs/#L55"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GoogleMaps.cs/#L57"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional. Specifies the types of Google Maps grounding to enable. Defaults to <code>places</code> when
-unset. This field is not supported in Gemini API.</p>
+unset, and to <code>places</code> and <code>routing</code> for Gemini 4 and later models. When set, only the
+listed types are enabled; for example, setting only <code>places</code> disables routing. This field is
+not supported in Gemini API.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -270,7 +272,7 @@ public GoogleMapsGroundingTypes? GroundingTypes { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GoogleMaps_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.GoogleMaps.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
   FromJson(string, JsonSerializerOptions?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GoogleMaps.cs/#L68"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GoogleMaps.cs/#L70"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a GoogleMaps object.</p>

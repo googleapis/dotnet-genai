@@ -28065,6 +28065,128 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.MultiSpeakerVoiceConfig.SpeakerVoiceConfigs
   nameWithType: MultiSpeakerVoiceConfig.SpeakerVoiceConfigs
+- uid: Google.GenAI.Types.OmniHyperParameters
+  name: OmniHyperParameters
+  href: api/Google.GenAI.Types.OmniHyperParameters.html
+  commentId: T:Google.GenAI.Types.OmniHyperParameters
+  fullName: Google.GenAI.Types.OmniHyperParameters
+  nameWithType: OmniHyperParameters
+- uid: Google.GenAI.Types.OmniHyperParameters.AdapterSize
+  name: AdapterSize
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_AdapterSize
+  commentId: P:Google.GenAI.Types.OmniHyperParameters.AdapterSize
+  fullName: Google.GenAI.Types.OmniHyperParameters.AdapterSize
+  nameWithType: OmniHyperParameters.AdapterSize
+- uid: Google.GenAI.Types.OmniHyperParameters.AdapterSize*
+  name: AdapterSize
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_AdapterSize_
+  commentId: Overload:Google.GenAI.Types.OmniHyperParameters.AdapterSize
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniHyperParameters.AdapterSize
+  nameWithType: OmniHyperParameters.AdapterSize
+- uid: Google.GenAI.Types.OmniHyperParameters.EpochCount
+  name: EpochCount
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_EpochCount
+  commentId: P:Google.GenAI.Types.OmniHyperParameters.EpochCount
+  fullName: Google.GenAI.Types.OmniHyperParameters.EpochCount
+  nameWithType: OmniHyperParameters.EpochCount
+- uid: Google.GenAI.Types.OmniHyperParameters.EpochCount*
+  name: EpochCount
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_EpochCount_
+  commentId: Overload:Google.GenAI.Types.OmniHyperParameters.EpochCount
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniHyperParameters.EpochCount
+  nameWithType: OmniHyperParameters.EpochCount
+- uid: Google.GenAI.Types.OmniHyperParameters.FromJson(System.String,System.Text.Json.JsonSerializerOptions)
+  name: FromJson(string, JsonSerializerOptions?)
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_FromJson_System_String_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.OmniHyperParameters.FromJson(System.String,System.Text.Json.JsonSerializerOptions)
+  name.vb: FromJson(String, JsonSerializerOptions)
+  fullName: Google.GenAI.Types.OmniHyperParameters.FromJson(string, System.Text.Json.JsonSerializerOptions?)
+  fullName.vb: Google.GenAI.Types.OmniHyperParameters.FromJson(String, System.Text.Json.JsonSerializerOptions)
+  nameWithType: OmniHyperParameters.FromJson(string, JsonSerializerOptions?)
+  nameWithType.vb: OmniHyperParameters.FromJson(String, JsonSerializerOptions)
+- uid: Google.GenAI.Types.OmniHyperParameters.FromJson*
+  name: FromJson
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_FromJson_
+  commentId: Overload:Google.GenAI.Types.OmniHyperParameters.FromJson
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniHyperParameters.FromJson
+  nameWithType: OmniHyperParameters.FromJson
+- uid: Google.GenAI.Types.OmniHyperParameters.LearningRateMultiplier
+  name: LearningRateMultiplier
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_LearningRateMultiplier
+  commentId: P:Google.GenAI.Types.OmniHyperParameters.LearningRateMultiplier
+  fullName: Google.GenAI.Types.OmniHyperParameters.LearningRateMultiplier
+  nameWithType: OmniHyperParameters.LearningRateMultiplier
+- uid: Google.GenAI.Types.OmniHyperParameters.LearningRateMultiplier*
+  name: LearningRateMultiplier
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_LearningRateMultiplier_
+  commentId: Overload:Google.GenAI.Types.OmniHyperParameters.LearningRateMultiplier
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniHyperParameters.LearningRateMultiplier
+  nameWithType: OmniHyperParameters.LearningRateMultiplier
+- uid: Google.GenAI.Types.OmniHyperParameters.TuningTask
+  name: TuningTask
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_TuningTask
+  commentId: P:Google.GenAI.Types.OmniHyperParameters.TuningTask
+  fullName: Google.GenAI.Types.OmniHyperParameters.TuningTask
+  nameWithType: OmniHyperParameters.TuningTask
+- uid: Google.GenAI.Types.OmniHyperParameters.TuningTask*
+  name: TuningTask
+  href: api/Google.GenAI.Types.OmniHyperParameters.html#Google_GenAI_Types_OmniHyperParameters_TuningTask_
+  commentId: Overload:Google.GenAI.Types.OmniHyperParameters.TuningTask
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniHyperParameters.TuningTask
+  nameWithType: OmniHyperParameters.TuningTask
+- uid: Google.GenAI.Types.OmniLoraTuningSpec
+  name: OmniLoraTuningSpec
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html
+  commentId: T:Google.GenAI.Types.OmniLoraTuningSpec
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec
+  nameWithType: OmniLoraTuningSpec
+- uid: Google.GenAI.Types.OmniLoraTuningSpec.FromJson(System.String,System.Text.Json.JsonSerializerOptions)
+  name: FromJson(string, JsonSerializerOptions?)
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html#Google_GenAI_Types_OmniLoraTuningSpec_FromJson_System_String_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.OmniLoraTuningSpec.FromJson(System.String,System.Text.Json.JsonSerializerOptions)
+  name.vb: FromJson(String, JsonSerializerOptions)
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec.FromJson(string, System.Text.Json.JsonSerializerOptions?)
+  fullName.vb: Google.GenAI.Types.OmniLoraTuningSpec.FromJson(String, System.Text.Json.JsonSerializerOptions)
+  nameWithType: OmniLoraTuningSpec.FromJson(string, JsonSerializerOptions?)
+  nameWithType.vb: OmniLoraTuningSpec.FromJson(String, JsonSerializerOptions)
+- uid: Google.GenAI.Types.OmniLoraTuningSpec.FromJson*
+  name: FromJson
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html#Google_GenAI_Types_OmniLoraTuningSpec_FromJson_
+  commentId: Overload:Google.GenAI.Types.OmniLoraTuningSpec.FromJson
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec.FromJson
+  nameWithType: OmniLoraTuningSpec.FromJson
+- uid: Google.GenAI.Types.OmniLoraTuningSpec.HyperParameters
+  name: HyperParameters
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html#Google_GenAI_Types_OmniLoraTuningSpec_HyperParameters
+  commentId: P:Google.GenAI.Types.OmniLoraTuningSpec.HyperParameters
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec.HyperParameters
+  nameWithType: OmniLoraTuningSpec.HyperParameters
+- uid: Google.GenAI.Types.OmniLoraTuningSpec.HyperParameters*
+  name: HyperParameters
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html#Google_GenAI_Types_OmniLoraTuningSpec_HyperParameters_
+  commentId: Overload:Google.GenAI.Types.OmniLoraTuningSpec.HyperParameters
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec.HyperParameters
+  nameWithType: OmniLoraTuningSpec.HyperParameters
+- uid: Google.GenAI.Types.OmniLoraTuningSpec.TrainingDatasetUri
+  name: TrainingDatasetUri
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html#Google_GenAI_Types_OmniLoraTuningSpec_TrainingDatasetUri
+  commentId: P:Google.GenAI.Types.OmniLoraTuningSpec.TrainingDatasetUri
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec.TrainingDatasetUri
+  nameWithType: OmniLoraTuningSpec.TrainingDatasetUri
+- uid: Google.GenAI.Types.OmniLoraTuningSpec.TrainingDatasetUri*
+  name: TrainingDatasetUri
+  href: api/Google.GenAI.Types.OmniLoraTuningSpec.html#Google_GenAI_Types_OmniLoraTuningSpec_TrainingDatasetUri_
+  commentId: Overload:Google.GenAI.Types.OmniLoraTuningSpec.TrainingDatasetUri
+  isSpec: "True"
+  fullName: Google.GenAI.Types.OmniLoraTuningSpec.TrainingDatasetUri
+  nameWithType: OmniLoraTuningSpec.TrainingDatasetUri
 - uid: Google.GenAI.Types.Operation`1
   name: Operation<TOperation>
   href: api/Google.GenAI.Types.Operation-1.html
@@ -38289,6 +38411,19 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.ToolCall.Id
   nameWithType: ToolCall.Id
+- uid: Google.GenAI.Types.ToolCall.ToolName
+  name: ToolName
+  href: api/Google.GenAI.Types.ToolCall.html#Google_GenAI_Types_ToolCall_ToolName
+  commentId: P:Google.GenAI.Types.ToolCall.ToolName
+  fullName: Google.GenAI.Types.ToolCall.ToolName
+  nameWithType: ToolCall.ToolName
+- uid: Google.GenAI.Types.ToolCall.ToolName*
+  name: ToolName
+  href: api/Google.GenAI.Types.ToolCall.html#Google_GenAI_Types_ToolCall_ToolName_
+  commentId: Overload:Google.GenAI.Types.ToolCall.ToolName
+  isSpec: "True"
+  fullName: Google.GenAI.Types.ToolCall.ToolName
+  nameWithType: ToolCall.ToolName
 - uid: Google.GenAI.Types.ToolCall.ToolType
   name: ToolType
   href: api/Google.GenAI.Types.ToolCall.html#Google_GenAI_Types_ToolCall_ToolType
@@ -39776,6 +39911,19 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.TuningJob.Name
   nameWithType: TuningJob.Name
+- uid: Google.GenAI.Types.TuningJob.OmniLoraTuningSpec
+  name: OmniLoraTuningSpec
+  href: api/Google.GenAI.Types.TuningJob.html#Google_GenAI_Types_TuningJob_OmniLoraTuningSpec
+  commentId: P:Google.GenAI.Types.TuningJob.OmniLoraTuningSpec
+  fullName: Google.GenAI.Types.TuningJob.OmniLoraTuningSpec
+  nameWithType: TuningJob.OmniLoraTuningSpec
+- uid: Google.GenAI.Types.TuningJob.OmniLoraTuningSpec*
+  name: OmniLoraTuningSpec
+  href: api/Google.GenAI.Types.TuningJob.html#Google_GenAI_Types_TuningJob_OmniLoraTuningSpec_
+  commentId: Overload:Google.GenAI.Types.TuningJob.OmniLoraTuningSpec
+  isSpec: "True"
+  fullName: Google.GenAI.Types.TuningJob.OmniLoraTuningSpec
+  nameWithType: TuningJob.OmniLoraTuningSpec
 - uid: Google.GenAI.Types.TuningJob.OutputUri
   name: OutputUri
   href: api/Google.GenAI.Types.TuningJob.html#Google_GenAI_Types_TuningJob_OutputUri

@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class ToolResponse | Google GenAI .NET SDK ">
       
-      <meta name="description" content="The output from a server-side ToolCall execution.  This message contains the results of a tool invocation that was initiated by a ToolCall from the model. The client should pass this ToolResponse back to the API in a subsequent turn within a Content message, along with the corresponding ToolCall.">
+      <meta name="description" content="The output from a server-side ToolCall execution. This message contains the results of a tool invocation that was initiated by a ToolCall from the model. The client should pass this ToolResponse back to the API in a subsequent turn within a Content message, along with the corresponding ToolCall.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -93,7 +93,7 @@ Class ToolResponse  <a class="header-action link-secondary" title="View source" 
   <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
   </div>
 
-  <div class="markdown summary"><p>The output from a server-side <code>ToolCall</code> execution.  This message contains the results of a
+  <div class="markdown summary"><p>The output from a server-side <code>ToolCall</code> execution. This message contains the results of a
 tool invocation that was initiated by a <code>ToolCall</code> from the model. The client should pass this
 <code>ToolResponse</code> back to the API in a subsequent turn within a <code>Content</code> message, along with the
 corresponding <code>ToolCall</code>.</p>
@@ -165,7 +165,7 @@ corresponding <code>ToolCall</code>.</p>
   <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L36"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>The identifier of the tool call this response is for.</p>
+  <div class="markdown level1 summary"><p>Optional. The identifier of the tool call this response is for.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -196,10 +196,10 @@ public string? Id { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ToolResponse_Response" data-uid="Google.GenAI.Types.ToolResponse.Response">
   Response
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L53"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>The tool response.</p>
+  <div class="markdown level1 summary"><p>Optional. The tool response.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -230,10 +230,11 @@ public Dictionary&lt;string, object&gt;? Response { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ToolResponse_ToolType" data-uid="Google.GenAI.Types.ToolResponse.ToolType">
   ToolType
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L43"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L44"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>The type of tool that was called, matching the tool_type in the corresponding ToolCall.</p>
+  <div class="markdown level1 summary"><p>Optional. The type of tool that was called, matching the <code>tool_type</code> in the corresponding
+<code>ToolCall</code>.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -268,7 +269,7 @@ public ToolType? ToolType { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ToolResponse_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.ToolResponse.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
   FromJson(string, JsonSerializerOptions?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L66"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ToolResponse.cs/#L67"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a ToolResponse object.</p>

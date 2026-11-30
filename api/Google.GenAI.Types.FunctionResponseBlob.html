@@ -194,13 +194,12 @@ public byte[]? Data { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_FunctionResponseBlob_DisplayName" data-uid="Google.GenAI.Types.FunctionResponseBlob.DisplayName">
   DisplayName
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FunctionResponseBlob.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FunctionResponseBlob.cs/#L53"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional. Display name of the blob. Used to provide a label or filename to distinguish
-blobs. This field is only returned in PromptMessage for prompt management. It is currently
-used in the Gemini GenerateContent calls only when server side tools (code_execution,
-google_search, and url_context) are enabled.</p>
+blobs, and to reference the blob from <code>FunctionResponse.response</code> (for example, via
+<code>{&quot;$ref&quot;: &quot;&quot;}</code>).</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -269,7 +268,7 @@ public string? MimeType { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_FunctionResponseBlob_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.FunctionResponseBlob.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
   FromJson(string, JsonSerializerOptions?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FunctionResponseBlob.cs/#L68"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FunctionResponseBlob.cs/#L67"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a FunctionResponseBlob object.</p>
