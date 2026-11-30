@@ -227,9 +227,7 @@ namespace Google.GenAI {
 
       if (Common.GetValueByPath(fromObject, new string[] { "toolConfig" }) != null) {
         Common.SetValueByPath(parentObject, new string[] { "toolConfig" },
-                              ToolConfigToVertex(Common.ParseToJsonNode(Common.GetValueByPath(
-                                                     fromObject, new string[] { "toolConfig" })),
-                                                 toObject));
+                              Common.GetValueByPath(fromObject, new string[] { "toolConfig" }));
       }
 
       if (Common.GetValueByPath(fromObject, new string[] { "kmsKeyName" }) != null) {
@@ -385,96 +383,6 @@ namespace Google.GenAI {
               Common.GetValueByPath(fromObject, new string[] { "streamFunctionCallArguments" }))) {
         throw new NotSupportedException(
             "streamFunctionCallArguments parameter is only supported in Gemini Enterprise Agent Platform mode, not in Gemini Developer API mode.");
-      }
-
-      return toObject;
-    }
-
-    internal JsonNode FunctionResponsePartToVertex(JsonNode fromObject, JsonObject parentObject) {
-      JsonObject toObject = new JsonObject();
-
-      if (Common.GetValueByPath(fromObject, new string[] { "inlineData" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "inlineData" },
-                              Common.GetValueByPath(fromObject, new string[] { "inlineData" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "fileData" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "fileData" },
-                              Common.GetValueByPath(fromObject, new string[] { "fileData" }));
-      }
-
-      if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "mediaProcessing" }))) {
-        throw new NotSupportedException(
-            "mediaProcessing parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "mediaResolution" }) != null) {
-        Common.SetValueByPath(
-            toObject, new string[] { "mediaResolution" },
-            Common.GetValueByPath(fromObject, new string[] { "mediaResolution" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "videoMetadata" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "videoMetadata" },
-                              Common.GetValueByPath(fromObject, new string[] { "videoMetadata" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "documentMetadata" }) != null) {
-        Common.SetValueByPath(
-            toObject, new string[] { "documentMetadata" },
-            Common.GetValueByPath(fromObject, new string[] { "documentMetadata" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "spreadsheetMetadata" }) != null) {
-        Common.SetValueByPath(
-            toObject, new string[] { "spreadsheetMetadata" },
-            Common.GetValueByPath(fromObject, new string[] { "spreadsheetMetadata" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "audioMetadata" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "audioMetadata" },
-                              Common.GetValueByPath(fromObject, new string[] { "audioMetadata" }));
-      }
-
-      return toObject;
-    }
-
-    internal JsonNode FunctionResponseToVertex(JsonNode fromObject, JsonObject parentObject) {
-      JsonObject toObject = new JsonObject();
-
-      if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "willContinue" }))) {
-        throw new NotSupportedException(
-            "willContinue parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "scheduling" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "scheduling" },
-                              Common.GetValueByPath(fromObject, new string[] { "scheduling" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "parts" }) != null) {
-        JsonArray keyArray = (JsonArray)Common.GetValueByPath(fromObject, new string[] { "parts" });
-        JsonArray result = new JsonArray();
-
-        foreach (var record in keyArray) {
-          result.Add(FunctionResponsePartToVertex(Common.ParseToJsonNode(record), toObject));
-        }
-        Common.SetValueByPath(toObject, new string[] { "parts" }, result);
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "id" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "id" },
-                              Common.GetValueByPath(fromObject, new string[] { "id" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "name" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "name" },
-                              Common.GetValueByPath(fromObject, new string[] { "name" }));
-      }
-
-      if (Common.GetValueByPath(fromObject, new string[] { "response" }) != null) {
-        Common.SetValueByPath(toObject, new string[] { "response" },
-                              Common.GetValueByPath(fromObject, new string[] { "response" }));
       }
 
       return toObject;
@@ -831,9 +739,7 @@ namespace Google.GenAI {
       if (Common.GetValueByPath(fromObject, new string[] { "functionResponse" }) != null) {
         Common.SetValueByPath(
             toObject, new string[] { "functionResponse" },
-            FunctionResponseToVertex(Common.ParseToJsonNode(Common.GetValueByPath(
-                                         fromObject, new string[] { "functionResponse" })),
-                                     toObject));
+            Common.GetValueByPath(fromObject, new string[] { "functionResponse" }));
       }
 
       if (Common.GetValueByPath(fromObject, new string[] { "inlineData" }) != null) {
@@ -862,14 +768,19 @@ namespace Google.GenAI {
                               Common.GetValueByPath(fromObject, new string[] { "videoMetadata" }));
       }
 
-      if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "toolCall" }))) {
-        throw new NotSupportedException(
-            "toolCall parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
+      if (Common.GetValueByPath(fromObject, new string[] { "toolCall" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "toolCall" },
+                              ToolCallToVertex(Common.ParseToJsonNode(Common.GetValueByPath(
+                                                   fromObject, new string[] { "toolCall" })),
+                                               toObject));
       }
 
-      if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "toolResponse" }))) {
-        throw new NotSupportedException(
-            "toolResponse parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
+      if (Common.GetValueByPath(fromObject, new string[] { "toolResponse" }) != null) {
+        Common.SetValueByPath(
+            toObject, new string[] { "toolResponse" },
+            ToolResponseToVertex(Common.ParseToJsonNode(Common.GetValueByPath(
+                                     fromObject, new string[] { "toolResponse" })),
+                                 toObject));
       }
 
       if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "partMetadata" }))) {
@@ -914,6 +825,32 @@ namespace Google.GenAI {
       return toObject;
     }
 
+    internal JsonNode ToolCallToVertex(JsonNode fromObject, JsonObject parentObject) {
+      JsonObject toObject = new JsonObject();
+
+      if (Common.GetValueByPath(fromObject, new string[] { "id" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "id" },
+                              Common.GetValueByPath(fromObject, new string[] { "id" }));
+      }
+
+      if (Common.GetValueByPath(fromObject, new string[] { "toolType" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "toolType" },
+                              Common.GetValueByPath(fromObject, new string[] { "toolType" }));
+      }
+
+      if (Common.GetValueByPath(fromObject, new string[] { "args" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "args" },
+                              Common.GetValueByPath(fromObject, new string[] { "args" }));
+      }
+
+      if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "toolName" }))) {
+        throw new NotSupportedException(
+            "toolName parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
+      }
+
+      return toObject;
+    }
+
     internal JsonNode ToolConfigToMldev(JsonNode fromObject, JsonObject parentObject) {
       JsonObject toObject = new JsonObject();
 
@@ -941,25 +878,22 @@ namespace Google.GenAI {
       return toObject;
     }
 
-    internal JsonNode ToolConfigToVertex(JsonNode fromObject, JsonObject parentObject) {
+    internal JsonNode ToolResponseToVertex(JsonNode fromObject, JsonObject parentObject) {
       JsonObject toObject = new JsonObject();
 
-      if (Common.GetValueByPath(fromObject, new string[] { "retrievalConfig" }) != null) {
-        Common.SetValueByPath(
-            toObject, new string[] { "retrievalConfig" },
-            Common.GetValueByPath(fromObject, new string[] { "retrievalConfig" }));
+      if (Common.GetValueByPath(fromObject, new string[] { "id" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "id" },
+                              Common.GetValueByPath(fromObject, new string[] { "id" }));
       }
 
-      if (Common.GetValueByPath(fromObject, new string[] { "functionCallingConfig" }) != null) {
-        Common.SetValueByPath(
-            toObject, new string[] { "functionCallingConfig" },
-            Common.GetValueByPath(fromObject, new string[] { "functionCallingConfig" }));
+      if (Common.GetValueByPath(fromObject, new string[] { "toolType" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "toolType" },
+                              Common.GetValueByPath(fromObject, new string[] { "toolType" }));
       }
 
-      if (!Common.IsZero(Common.GetValueByPath(
-              fromObject, new string[] { "includeServerSideToolInvocations" }))) {
-        throw new NotSupportedException(
-            "includeServerSideToolInvocations parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
+      if (Common.GetValueByPath(fromObject, new string[] { "response" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "response" },
+                              Common.GetValueByPath(fromObject, new string[] { "response" }));
       }
 
       return toObject;

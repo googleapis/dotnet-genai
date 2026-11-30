@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// A predicted server-side `ToolCall` returned from the model.  This message contains information
+  /// A predicted server-side `ToolCall` returned from the model. This message contains information
   /// about a tool that the model wants to invoke. The client is NOT expected to execute this
   /// `ToolCall`. Instead, the client should pass this `ToolCall` back to the API in a subsequent
   /// turn within a `Content` message, along with the corresponding `ToolResponse`.
@@ -31,15 +31,15 @@ namespace Google.GenAI.Types {
 
   public record ToolCall {
     /// <summary>
-    /// Unique identifier of the tool call. The server returns the tool response with the matching
-    /// `id`.
+    /// Optional. Unique identifier of the tool call. The server returns the tool response with the
+    /// matching `id`.
     /// </summary>
     [JsonPropertyName("id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string ? Id { get; set; }
 
     /// <summary>
-    /// The type of tool that was called.
+    /// Optional. The type of tool that was called.
     /// </summary>
     [JsonPropertyName("toolType")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -49,12 +49,22 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// The tool call arguments. Example: {"arg1": "value1", "arg2": "value2"}.
+    /// Optional. The tool call arguments. Example: {"arg1" : "value1", "arg2" : "value2" , ...}
     /// </summary>
     [JsonPropertyName("args")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public Dictionary<string, object>
         ? Args {
+            get; set;
+          }
+
+    /// <summary>
+    /// Optional. The name of the tool that was called. This field is not supported in Vertex AI.
+    /// </summary>
+    [JsonPropertyName("toolName")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string
+        ? ToolName {
             get; set;
           }
 

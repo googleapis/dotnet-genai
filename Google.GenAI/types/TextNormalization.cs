@@ -22,7 +22,7 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Text normalization mode for speech synthesis.
+  /// Controls text normalization before speech synthesis.
   /// </summary>
 
   [JsonConverter(typeof(TextNormalizationConverter))]

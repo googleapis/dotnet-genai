@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// The output from a server-side `ToolCall` execution.  This message contains the results of a
+  /// The output from a server-side `ToolCall` execution. This message contains the results of a
   /// tool invocation that was initiated by a `ToolCall` from the model. The client should pass this
   /// `ToolResponse` back to the API in a subsequent turn within a `Content` message, along with the
   /// corresponding `ToolCall`.
@@ -31,14 +31,15 @@ namespace Google.GenAI.Types {
 
   public record ToolResponse {
     /// <summary>
-    /// The identifier of the tool call this response is for.
+    /// Optional. The identifier of the tool call this response is for.
     /// </summary>
     [JsonPropertyName("id")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string ? Id { get; set; }
 
     /// <summary>
-    /// The type of tool that was called, matching the tool_type in the corresponding ToolCall.
+    /// Optional. The type of tool that was called, matching the `tool_type` in the corresponding
+    /// `ToolCall`.
     /// </summary>
     [JsonPropertyName("toolType")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -48,7 +49,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// The tool response.
+    /// Optional. The tool response.
     /// </summary>
     [JsonPropertyName("response")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

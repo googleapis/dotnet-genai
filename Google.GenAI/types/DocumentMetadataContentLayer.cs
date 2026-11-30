@@ -22,7 +22,7 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Content layers to extract from a document.
+  /// DocumentMetadataContentLayer
   /// </summary>
 
   [JsonConverter(typeof(DocumentMetadataContentLayerConverter))]
