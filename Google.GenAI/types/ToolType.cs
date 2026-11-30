@@ -22,7 +22,7 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// The type of tool in the function call.
+  /// The type of tool that was called.
   /// </summary>
 
   [JsonConverter(typeof(ToolTypeConverter))]
@@ -59,12 +59,12 @@ namespace Google.GenAI.Types {
     public static ToolType GoogleMaps { get; } = new("GOOGLE_MAPS");
 
     /// <summary>
-    /// File search tool, maps to Tool.file_search.
+    /// File search tool, maps to Tool.file_search. This enum value is not supported in Vertex AI.
     /// </summary>
     public static ToolType FileSearch { get; } = new("FILE_SEARCH");
 
     /// <summary>
-    /// Media processing tool.
+    /// Media Processing tool types (e.g. video, audio, etc.).
     /// </summary>
     public static ToolType MediaProcessing { get; } = new("MEDIA_PROCESSING");
 

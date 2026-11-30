@@ -30,14 +30,14 @@ namespace Google.GenAI.Types {
 
   public record DocumentMetadata {
     /// <summary>
-    /// 1-indexed inclusive start page.
+    /// Optional. 1-indexed inclusive start page.
     /// </summary>
     [JsonPropertyName("startPage")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public int ? StartPage { get; set; }
 
     /// <summary>
-    /// 1-indexed inclusive end page.
+    /// Optional. 1-indexed inclusive end page.
     /// </summary>
     [JsonPropertyName("endPage")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

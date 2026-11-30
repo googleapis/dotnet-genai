@@ -28,7 +28,7 @@ namespace Google.GenAI.Types {
 
   public record MultiSpeakerVoiceConfig {
     /// <summary>
-    /// A list of configurations for the voices of the speakers. Exactly two speaker voice
+    /// A list of configurations for the voices of the speakers. Between two and ten speaker voice
     /// configurations must be provided.
     /// </summary>
     [JsonPropertyName("speakerVoiceConfigs")]

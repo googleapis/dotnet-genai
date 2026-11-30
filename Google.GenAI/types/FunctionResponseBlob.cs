@@ -47,9 +47,8 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. Display name of the blob. Used to provide a label or filename to distinguish
-    /// blobs. This field is only returned in PromptMessage for prompt management. It is currently
-    /// used in the Gemini GenerateContent calls only when server side tools (code_execution,
-    /// google_search, and url_context) are enabled.
+    /// blobs, and to reference the blob from `FunctionResponse.response` (for example, via
+    /// `{"$ref": ""}`).
     /// </summary>
     [JsonPropertyName("displayName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

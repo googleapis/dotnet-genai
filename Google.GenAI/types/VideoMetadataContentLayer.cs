@@ -22,7 +22,7 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Content layers to extract from a video.
+  /// VideoMetadataContentLayer
   /// </summary>
 
   [JsonConverter(typeof(VideoMetadataContentLayerConverter))]

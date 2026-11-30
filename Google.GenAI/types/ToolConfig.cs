@@ -47,7 +47,6 @@ namespace Google.GenAI.Types {
     /// <summary>
     /// Optional. If true, the API response will include the server-side tool calls and responses
     /// within the `Content` message. This allows clients to observe the server's tool interactions.
-    /// This field is not supported in Vertex AI.
     /// </summary>
     [JsonPropertyName("includeServerSideToolInvocations")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

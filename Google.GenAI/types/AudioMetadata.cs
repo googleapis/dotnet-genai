@@ -30,14 +30,14 @@ namespace Google.GenAI.Types {
 
   public record AudioMetadata {
     /// <summary>
-    /// The start offset of the audio, relative to the start of the audio stream.
+    /// Optional. The start offset of the audio, relative to the start of the audio stream.
     /// </summary>
     [JsonPropertyName("startOffset")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string ? StartOffset { get; set; }
 
     /// <summary>
-    /// The end offset of the audio, relative to the start of the audio stream.
+    /// Optional. The end offset of the audio, relative to the start of the audio stream.
     /// </summary>
     [JsonPropertyName("endOffset")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
