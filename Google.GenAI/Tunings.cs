@@ -1988,8 +1988,8 @@ namespace Google.GenAI {
     /// <summary>
     /// Cancels a tuning job resource.
     /// </summary>
-    /// <param name="name">The resource name of the tuning job. For Gemini Enterprise Agent Platform
-    /// , this is the full resource name or `tuningJobs/{id}`.</param> <param name="config">A <see
+    /// <param name="name">The resource name of the tuning job. For Gemini platform , this is the
+    /// full resource name or `tuningJobs/{id}`.</param> <param name="config">A <see
     /// cref="CancelTuningJobConfig"/> for configuring the cancel request.</param> <param
     /// name="cancellationToken">A <see cref="CancellationToken"/> to cancel the operation.</param>
 

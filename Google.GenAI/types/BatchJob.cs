@@ -85,8 +85,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// The time when the BatchJob was completed. This field is for Gemini Enterprise Agent Platform
-    /// only.
+    /// The time when the BatchJob was completed. This field is for Gemini platform only.
     /// </summary>
     [JsonPropertyName("endTime")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -116,7 +115,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Configuration for the input data. This field is for Gemini Enterprise Agent Platform only.
+    /// Configuration for the input data. This field is for Gemini platform only.
     /// </summary>
     [JsonPropertyName("src")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -136,8 +135,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Statistics on completed and failed prediction instances. This field is for Gemini Enterprise
-    /// Agent Platform only.
+    /// Statistics on completed and failed prediction instances. This field is for Gemini platform
+    /// only.
     /// </summary>
     [JsonPropertyName("completionStats")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

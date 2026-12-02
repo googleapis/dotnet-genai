@@ -1,7 +1,7 @@
 Google Gen AI .NET SDK provides an interface for developers to integrate
 Google's generative models into their .NET applications. It supports the
 [Gemini Developer API](https://ai.google.dev/gemini-api/docs) and
-[Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform)
+[Gemini platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform)
 APIs.
 
 ## Supported .NET version
@@ -29,7 +29,7 @@ using Google.GenAI.Types;
 ## Create a client
 
 Please run one of the following code blocks to create a client for
-different services ([Gemini Developer API](https://ai.google.dev/gemini-api/docs) or [Gemini Enterprise Agent Platform](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview)).
+different services ([Gemini Developer API](https://ai.google.dev/gemini-api/docs) or [Gemini platform](https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview)).
 
 ```csharp
 using Google.GenAI;
@@ -41,7 +41,7 @@ var client = new Client(apiKey: apiKey);
 ```csharp
 using Google.GenAI;
 
-// only run this block for Gemini Enterprise Agent Platform API
+// only run this block for Gemini platform API
 client = new Client(
     project: project, location: location, enterprise: true
 )
@@ -51,7 +51,7 @@ client = new Client(
 
 You can create a client by configuring the necessary environment variables.
 Configuration setup instructions depends on whether you're using the Gemini
-Developer API or the Gemini Enterprise Agent Platform.
+Developer API or Gemini platform.
 
 **Gemini Developer API:** Set the `GEMINI_API_KEY`. It will automatically be
 picked up by the client.
@@ -60,7 +60,7 @@ picked up by the client.
 export GEMINI_API_KEY='your-api-key'
 ```
 
-**Gemini Enterprise Agent Platform:** Set `GOOGLE_GENAI_USE_ENTERPRISE`,
+**Gemini platform:** Set `GOOGLE_GENAI_USE_ENTERPRISE`,
 `GOOGLE_CLOUD_PROJECT` and `GOOGLE_CLOUD_LOCATION`, as shown below:
 
 ```bash
@@ -162,7 +162,7 @@ available in GenerateContentAsync's config parameter. For example, to make a mod
 deterministic, lowering the `Temperature` parameter reduces randomness, with
 values near 0 minimizing variability. Capabilities and parameter defaults for
 each model is shown in the
-[Gemini Enterprise Agent Platform docs](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash)
+[Gemini platform docs](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-flash)
 and [Gemini API docs](https://ai.google.dev/gemini-api/docs/models) respectively.
 
 ```csharp
@@ -378,7 +378,7 @@ public class GenerateImagesSimple {
 
 ### Upscale Image
 
-Upscaling an image is only supported on the Gemini Enterprise Agent Platform client.
+Upscaling an image is only supported on the Gemini platform client.
 
 ```csharp
 using System.Threading.Tasks;
@@ -407,7 +407,7 @@ public class UpscaleImageSimple {
 
 Edit image uses a separate model from generate and upscale.
 
-Edit image is only supported in the Gemini Enterprise Agent Platform.
+Edit image is only supported in Gemini platform.
 
 ```csharp
 using Google.GenAI;
@@ -458,7 +458,7 @@ public class EditImageSimple {
 
 ### Segment Image
 
-Segment image is only supported in the Gemini Enterprise Agent Platform client.
+Segment image is only supported in the Gemini platform client.
 
 ```csharp
 using Google.GenAI;
@@ -490,7 +490,7 @@ public class SegmentImageSimple {
 ### Generate Videos
 
 Generated videos can be either be returned by the API as bytes or a GCS URI for
-Gemini Enterprise Agent Platform. For Gemini Developer API, only a Files URI can be returned.
+Gemini platform. For Gemini Developer API, only a Files URI can be returned.
 
 For Gemini, generated videos can be downloaded to a local file as follows:
 
@@ -661,7 +661,7 @@ public class GenerateVideosReferenceImages{
 #### Generate Videos (From Video)
 
 Gemini Developer API only accepts previously generated videos.
-Gemini Enterprise Agent Platform accepts a Video from GCS URI.
+Gemini platform accepts a Video from GCS URI.
 
 ```csharp
 using System.Threading.Tasks;
@@ -716,7 +716,7 @@ public class GenerateVideosFromVideo {
 ```
 
 ### Edit Video
-Editing a video is only available on Gemini Enterprise Agent Platform.
+Editing a video is only available on Gemini platform.
 
 ```csharp
 using System.Threading.Tasks;
@@ -826,7 +826,7 @@ public class EmbedContentExample {
 
     Console.WriteLine(response.Embeddings[0].Values);
 
-    // Multimodal embedding with Gemini Enterprise Agent Platform
+    // Multimodal embedding with Gemini platform
     var client = new Client(enterprise: true);
     var contents = new List<Content> {
         new Content {
@@ -955,10 +955,10 @@ See `Create a client` section above to initialize a client.
 
 ### Create Batch Job
 Batch jobs can be created from GCS URIs or BigQuery URIs when using Gemini
-Enterprise Agent Platform, or from Files or Inlined Requests when using the
+platform, or from Files or Inlined Requests when using the
 Gemini API.
 
-#### With GCS URI (Gemini Enterprise Agent Platform only)
+#### With GCS URI (Gemini platform only)
 ```csharp
 using System;
 using System.Collections.Generic;
@@ -969,7 +969,7 @@ using Google.GenAI.Types;
 public class CreateBatchWithGcs {
     public static async Task main()
     {
-        // assuming credentials are set up for Gemini Enterprise Agent Platform in environment variables as instructed above.
+        // assuming credentials are set up for Gemini platform in environment variables as instructed above.
         var client = new Client();
         var src = new BatchJobSource
         {
@@ -986,12 +986,12 @@ public class CreateBatchWithGcs {
             }
         };
         var response = await client.Batches.CreateAsync("gemini-3.8-flash", src, config);
-        Console.WriteLine($"Created Gemini Enterprise Agent Platform batch job: {response.Name}");
+        Console.WriteLine($"Created Gemini platform batch job: {response.Name}");
     }
 }
 ```
 
-#### With BigQuery URI (Gemini Enterprise Agent Platform only)
+#### With BigQuery URI (Gemini platform only)
 ```csharp
 using System;
 using System.Collections.Generic;
@@ -1019,7 +1019,7 @@ public class CreateBatchWithBigQuery {
             }
         };
         var response = await client.Batches.CreateAsync("gemini-3.8-flash", src, config);
-        Console.WriteLine($"Created Gemini Enterprise Agent Platform batch job: {response.Name}");
+        Console.WriteLine($"Created Gemini platform batch job: {response.Name}");
     }
 }
 ```
@@ -1253,7 +1253,7 @@ See `Create a client` section above to initialize a client.
 
 ### Create Cache
 Cacheable content can be created from Google Cloud Storage URIs when using
-Gemini Enterprise Agent Platform, or from File URIs when using the Gemini API.
+Gemini platform, or from File URIs when using the Gemini API.
 
 ```csharp
 using System.Threading.Tasks;
@@ -1263,7 +1263,7 @@ using Google.GenAI.Types;
 public class CreateCache {
     public static async Task main()
     {
-        // Example for Gemini Enterprise Agent Platform with GCS URIs:
+        // Example for Gemini platform with GCS URIs:
         var enterpriseClient = new Client(project: project, location: location, enterprise: true);
         var erpriseConfig = new CreateCachedContentConfig {
             Contents = new List<Content> {
@@ -1279,7 +1279,7 @@ public class CreateCache {
             Ttl = "600s"
         };
         var enterpriseResponse = await enterpriseClient.Caches.CreateAsync(model: "gemini-3.8-flash", config: enterpriseConfig);
-        Console.WriteLine($"Created Gemini Enterprise Agent Platform cache: {enterpriseResponse.Name}");
+        Console.WriteLine($"Created Gemini platform cache: {enterpriseResponse.Name}");
 
         // Example for Gemini API with File URIs:
         var geminiClient = new Client(apiKey: apiKey);
@@ -1381,7 +1381,7 @@ public class ListCaches {
 The `client.Tunings` module exposes model tuning. See `Create a client`
 section above to initialize a client.
 
-### Create Tuning Job (Gemini Enterprise Agent Platform only)
+### Create Tuning Job (Gemini platform only)
 
 #### With simple training data
 

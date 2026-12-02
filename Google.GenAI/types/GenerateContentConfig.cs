@@ -352,7 +352,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Enables enhanced civic answers. It may not be available for all models. This field is not
-    /// supported in Gemini Enterprise Agent Platform.
+    /// supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("enableEnhancedCivicAnswers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -427,8 +427,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Configures the logging behavior for a given request. If set, it takes precedence over the
-    /// project-level logging config. This field is not supported in Gemini Enterprise Agent
-    /// Platform.
+    /// project-level logging config. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("store")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

@@ -35,8 +35,7 @@ namespace Google.GenAI.Types {
     public List<double> ? Values { get; set; }
 
     /// <summary>
-    /// Gemini Enterprise Agent Platform only. Statistics of the input text associated with this
-    /// embedding.
+    /// Gemini platform only. Statistics of the input text associated with this embedding.
     /// </summary>
     [JsonPropertyName("statistics")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

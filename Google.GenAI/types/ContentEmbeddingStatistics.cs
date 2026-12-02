@@ -28,15 +28,15 @@ namespace Google.GenAI.Types {
 
   public record ContentEmbeddingStatistics {
     /// <summary>
-    /// Gemini Enterprise Agent Platform only. If the input text was truncated due to having a
-    /// length longer than the allowed maximum input.
+    /// Gemini platform only. If the input text was truncated due to having a length longer than the
+    /// allowed maximum input.
     /// </summary>
     [JsonPropertyName("truncated")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public bool ? Truncated { get; set; }
 
     /// <summary>
-    /// Gemini Enterprise Agent Platform only. Number of tokens of the input text.
+    /// Gemini platform only. Number of tokens of the input text.
     /// </summary>
     [JsonPropertyName("tokenCount")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -46,8 +46,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Gemini Enterprise Agent Platform only. List of modalities and their token count for the
-    /// input content.
+    /// Gemini platform only. List of modalities and their token count for the input content.
     /// </summary>
     [JsonPropertyName("tokensDetails")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

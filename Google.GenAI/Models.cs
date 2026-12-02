@@ -5313,7 +5313,7 @@ namespace Google.GenAI {
     /// cref="Task{ComputeTokensResponse}"/> that represents the asynchronous operation. The task
     /// result contains a <see cref="ComputeTokensResponse"/> instance with token
     /// information.</returns> <exception cref="NotSupportedException">Thrown when called with a
-    /// non-Gemini Enterprise Agent Platform (previously known as Vertex AI) client.</exception>
+    /// non-Gemini platform (previously known as Vertex AI) client.</exception>
 
     public async Task<ComputeTokensResponse> ComputeTokensAsync(
         string model, List<Content> contents, ComputeTokensConfig? config = null,
@@ -5816,7 +5816,7 @@ namespace Google.GenAI {
     /// cref="Task{ComputeTokensResponse}"/> that represents the asynchronous operation. The task
     /// result contains a <see cref="ComputeTokensResponse"/> instance with token
     /// information.</returns> <exception cref="NotSupportedException">Thrown when called with a
-    /// client that is not in Gemini Enterprise Agent Platform mode.</exception>
+    /// client that is not in Gemini platform mode.</exception>
     public async Task<ComputeTokensResponse> ComputeTokensAsync(
         String model, Content contents, ComputeTokensConfig? config = null,
         CancellationToken cancellationToken = default) {
@@ -5835,7 +5835,7 @@ namespace Google.GenAI {
     /// cref="Task{ComputeTokensResponse}"/> that represents the asynchronous operation. The task
     /// result contains a <see cref="ComputeTokensResponse"/> instance with token
     /// information.</returns> <exception cref="NotSupportedException">Thrown when called with a
-    /// with a client that is not in Gemini Enterprise Agent Platform mode.</exception>
+    /// with a client that is not in Gemini platform mode.</exception>
     public async Task<ComputeTokensResponse> ComputeTokensAsync(
         String model, String contents, ComputeTokensConfig? config = null,
         CancellationToken cancellationToken = default) {

@@ -1940,10 +1940,10 @@ namespace Google.GenAI {
     /// <param name="name">A fully-qualified BatchJob resource name or ID.
     /// Example: "projects/.../locations/.../batchPredictionJobs/456"
     /// or "456" when project and location are initialized in the
-    /// Gemini Enterprise Agent Platform client. Or "batches/abc" using the Gemini Developer AI
-    /// client.</param> <param name="config">A <see cref="GetBatchJobConfig"/> for configuring the
-    /// get request.</param> <param name="cancellationToken">The <see cref="CancellationToken"/> for
-    /// the request.</param> <returns>A <see cref="BatchJob"/> object that contains the info of the
+    /// Gemini platform client. Or "batches/abc" using the Gemini Developer AI client.</param>
+    /// <param name="config">A <see cref="GetBatchJobConfig"/> for configuring the get
+    /// request.</param> <param name="cancellationToken">The <see cref="CancellationToken"/> for the
+    /// request.</param> <returns>A <see cref="BatchJob"/> object that contains the info of the
     /// batch job.</returns>
 
     public async Task<BatchJob> GetAsync(string name, GetBatchJobConfig? config = null,
@@ -2150,11 +2150,11 @@ namespace Google.GenAI {
     /// <param name="name">A fully-qualified BatchJob resource name or ID.
     /// Example: "projects/.../locations/.../batchPredictionJobs/456"
     /// or "456" when project and location are initialized in the
-    /// Gemini Enterprise Agent Platform client. Or "batches/abc" using the Gemini Developer AI
-    /// client.</param> <param name="config">A <see cref="DeleteBatchJobConfig"/> for configuring
-    /// the delete request.</param> <param name="cancellationToken">The <see
-    /// cref="CancellationToken"/> for the request.</param> <returns>A <see
-    /// cref="DeleteResourceJob"/> object that shows the status of the deletion.</returns>
+    /// Gemini platform client. Or "batches/abc" using the Gemini Developer AI client.</param>
+    /// <param name="config">A <see cref="DeleteBatchJobConfig"/> for configuring the delete
+    /// request.</param> <param name="cancellationToken">The <see cref="CancellationToken"/> for the
+    /// request.</param> <returns>A <see cref="DeleteResourceJob"/> object that shows the status of
+    /// the deletion.</returns>
 
     public async Task<DeleteResourceJob> DeleteAsync(
         string name, DeleteBatchJobConfig? config = null,
@@ -2251,7 +2251,7 @@ namespace Google.GenAI {
     /// </summary>
     /// <param name="model">The model to use for the batch job.</param>
     /// <param name="src">The <see cref="BatchJobSource"/> of the batch job.
-    /// Currently Gemini Enterprise Agent Platform supports GCS URIs or BigQuery URI. Example:
+    /// Currently Gemini platform supports GCS URIs or BigQuery URI. Example:
     /// "gs://path/to/input/data" or "bq://projectId.bqDatasetId.bqTableId". Gemini Developer API
     /// supports List of inlined_request, or file name. Example: "files/file_name".</param> <param
     /// name="config">Optional <see cref="CreateBatchJobConfig"/> to configure the batch

@@ -283,8 +283,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Labels with user-defined metadata for the session. In Gemini Enterprise Agent Platform, they
-    /// are used for billing and reporting.
+    /// Labels with user-defined metadata for the session. In Gemini platform, they are used for
+    /// billing and reporting.
     /// </summary>
     [JsonPropertyName("labels")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

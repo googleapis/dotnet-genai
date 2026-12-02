@@ -139,8 +139,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Custom base model for tuning. This is only supported for OSS models in Gemini Enterprise
-    /// Agent Platform.
+    /// Custom base model for tuning. This is only supported for OSS models in Gemini platform.
     /// </summary>
     [JsonPropertyName("customBaseModel")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -151,7 +150,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// The batch size hyperparameter for tuning. This is only supported for OSS models in Gemini
-    /// Enterprise Agent Platform.
+    /// platform.
     /// </summary>
     [JsonPropertyName("batchSize")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

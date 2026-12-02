@@ -42,10 +42,10 @@ namespace Google.GenAI
     /// <summary>
     /// Constructs a Client instance with the given parameters.
     /// </summary>
-    /// <param name="enterprise">Optional Boolean for whether to use Gemini Enterprise Agent Platform APIs.
+    /// <param name="enterprise">Optional Boolean for whether to use Gemini platform APIs.
     /// If neither is specified here nor in the environment variable, defaults to false.
     /// If both enterprise and vertexAI are set, and they have different values, an ArgumentException will be thrown.</param>
-    /// <param name="vertexAI">Optional Boolean for whether to use Vertex AI APIs (now Gemini Enterprise Agent Platform). If not specified
+    /// <param name="vertexAI">Optional Boolean for whether to use Vertex AI APIs (now Gemini platform). If not specified
     /// here nor in the environment variable, defaults to false.
     /// NOTE: Use enterprise parameter from now on. enterprise parameter takes precedence over this flag.
     /// If both enterprise and vertexAI are set, and they have different values, an ArgumentException will be thrown.</param>
