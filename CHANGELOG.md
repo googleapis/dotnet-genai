@@ -6,7 +6,7 @@
 ### New features
 
 * Add `text_normalization` to `SpeechConfig` (Gemini API). ([f1d4bde](https://github.com/googleapis/dotnet-genai/commit/f1d4bde9cf850c01344b462a9bcb93790cc03c94))
-* support server-side tool invocations on Gemini Enterprise API ([4f68f4a](https://github.com/googleapis/dotnet-genai/commit/4f68f4a56a41e833bad6ea40b8f0577e78bbb48a))
+* support server-side tool invocations on the Gemini platform ([4f68f4a](https://github.com/googleapis/dotnet-genai/commit/4f68f4a56a41e833bad6ea40b8f0577e78bbb48a))
 
 
 ### Documentation improvements
