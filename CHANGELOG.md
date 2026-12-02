@@ -1,5 +1,19 @@
 # Changelog
 
+## Version 2.3.0, released 2026-12-02
+
+
+### New features
+
+* Add `text_normalization` to `SpeechConfig` (Gemini API). ([f1d4bde](https://github.com/googleapis/dotnet-genai/commit/f1d4bde9cf850c01344b462a9bcb93790cc03c94))
+* support server-side tool invocations on Gemini Enterprise API ([4f68f4a](https://github.com/googleapis/dotnet-genai/commit/4f68f4a56a41e833bad6ea40b8f0577e78bbb48a))
+
+
+### Documentation improvements
+
+* note that the Live API and caches are not available on v1 ([b93953b](https://github.com/googleapis/dotnet-genai/commit/b93953b4e1582642cc0d819a64af758d1e7f7537))
+* update the new brand name ([18dc81f](https://github.com/googleapis/dotnet-genai/commit/18dc81f8db5f8de7cec5ab4af65e2f8ef1f48230))
+
 ## Version 2.2.0, released 2026-11-16
 
 
