@@ -1901,7 +1901,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.EmbedContentMetadata",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.EmbedContentMetadata.yml\" sourcestartlinenumber=\"1\">Request-level metadata for the Gemini Enterprise Agent Platform Embed Content API.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.EmbedContentMetadata.yml\" sourcestartlinenumber=\"1\">Request-level metadata for the Gemini platform Embed Content API.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1929,7 +1929,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.EmbeddingApiType",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.EmbeddingApiType.yml\" sourcestartlinenumber=\"1\">Enum representing the Gemini Enterprise Agent Platform embedding API to use.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.EmbeddingApiType.yml\" sourcestartlinenumber=\"1\">Enum representing the Gemini platform embedding API to use.</p>\n"
     },
     {
       "type": "ManagedReference",

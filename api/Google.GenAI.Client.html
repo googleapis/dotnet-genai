@@ -191,12 +191,12 @@ Using this client to make a request to Gemini Developer API or Vertex AI API.</p
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>enterprise</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>?</dt>
-    <dd><p>Optional Boolean for whether to use Gemini Enterprise Agent Platform APIs.
+    <dd><p>Optional Boolean for whether to use Gemini platform APIs.
 If neither is specified here nor in the environment variable, defaults to false.
 If both enterprise and vertexAI are set, and they have different values, an ArgumentException will be thrown.</p>
 </dd>
     <dt><code>vertexAI</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>?</dt>
-    <dd><p>Optional Boolean for whether to use Vertex AI APIs (now Gemini Enterprise Agent Platform). If not specified
+    <dd><p>Optional Boolean for whether to use Vertex AI APIs (now Gemini platform). If not specified
 here nor in the environment variable, defaults to false.
 NOTE: Use enterprise parameter from now on. enterprise parameter takes precedence over this flag.
 If both enterprise and vertexAI are set, and they have different values, an ArgumentException will be thrown.</p>
