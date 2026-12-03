@@ -23,9 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Usage metadata about the content generation request and response. This message provides a
-  /// detailed breakdown of token usage and other relevant metrics. This data type is not supported
-  /// in Gemini API.
+  /// Usage metadata about the content generation request and response.
   /// </summary>
 
   public record GenerateContentResponseUsageMetadata {
@@ -141,6 +139,16 @@ namespace Google.GenAI.Types {
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public TrafficType
         ? TrafficType {
+            get; set;
+          }
+
+    /// <summary>
+    /// Output only. Service tier of the request.
+    /// </summary>
+    [JsonPropertyName("serviceTier")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public ServiceTier
+        ? ServiceTier {
             get; set;
           }
 
