@@ -16339,6 +16339,19 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.GenerateContentResponseUsageMetadata.PromptTokensDetails
   nameWithType: GenerateContentResponseUsageMetadata.PromptTokensDetails
+- uid: Google.GenAI.Types.GenerateContentResponseUsageMetadata.ServiceTier
+  name: ServiceTier
+  href: api/Google.GenAI.Types.GenerateContentResponseUsageMetadata.html#Google_GenAI_Types_GenerateContentResponseUsageMetadata_ServiceTier
+  commentId: P:Google.GenAI.Types.GenerateContentResponseUsageMetadata.ServiceTier
+  fullName: Google.GenAI.Types.GenerateContentResponseUsageMetadata.ServiceTier
+  nameWithType: GenerateContentResponseUsageMetadata.ServiceTier
+- uid: Google.GenAI.Types.GenerateContentResponseUsageMetadata.ServiceTier*
+  name: ServiceTier
+  href: api/Google.GenAI.Types.GenerateContentResponseUsageMetadata.html#Google_GenAI_Types_GenerateContentResponseUsageMetadata_ServiceTier_
+  commentId: Overload:Google.GenAI.Types.GenerateContentResponseUsageMetadata.ServiceTier
+  isSpec: "True"
+  fullName: Google.GenAI.Types.GenerateContentResponseUsageMetadata.ServiceTier
+  nameWithType: GenerateContentResponseUsageMetadata.ServiceTier
 - uid: Google.GenAI.Types.GenerateContentResponseUsageMetadata.ThoughtsTokenCount
   name: ThoughtsTokenCount
   href: api/Google.GenAI.Types.GenerateContentResponseUsageMetadata.html#Google_GenAI_Types_GenerateContentResponseUsageMetadata_ThoughtsTokenCount
