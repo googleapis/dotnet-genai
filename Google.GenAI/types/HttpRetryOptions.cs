@@ -79,8 +79,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// List of HTTP status codes that should trigger a retry. If not specified, a default set of
-    /// retryable codes (408, 429, and 5xx) may be used.
+    /// List of HTTP status codes that should trigger a retry. If not specified, the default
+    /// retryable codes are 408, 429, 500, 502, 503, 504, and 529.
     /// </summary>
     [JsonPropertyName("httpStatusCodes")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

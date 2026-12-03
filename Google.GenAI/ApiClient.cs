@@ -54,6 +54,7 @@ namespace Google.GenAI
         502,
         503,
         504,
+        529,
     };
 
 #if NET

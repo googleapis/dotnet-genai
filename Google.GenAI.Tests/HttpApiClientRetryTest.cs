@@ -198,6 +198,28 @@ namespace Google.GenAI.Tests {
     }
 
     [TestMethod]
+    public async Task Overloaded_IsRetryableByDefault() {
+      var handler = new ScriptedHandler((HttpStatusCode)529, HttpStatusCode.OK);
+      var client = NewClient(handler, NoBackoff(attempts: 3));
+
+      ApiResponse response = await PostAsync(client);
+
+      Assert.IsNotNull(response);
+      Assert.AreEqual(2, handler.Calls);
+    }
+
+    [TestMethod]
+    public async Task Overloaded_IsAServerErrorOnceAttemptsRunOut() {
+      var handler = new ScriptedHandler((HttpStatusCode)529);
+      var client = NewClient(handler, NoBackoff(attempts: 2));
+
+      var ex = await Assert.ThrowsExceptionAsync<ServerError>(() => PostAsync(client));
+
+      Assert.AreEqual(2, handler.Calls);
+      Assert.AreEqual(529, ex.StatusCode);
+    }
+
+    [TestMethod]
     public async Task ExplicitStatusCodes_ReplaceTheDefaultSet() {
       var handler = new ScriptedHandler(HttpStatusCode.ServiceUnavailable, HttpStatusCode.OK);
       var client = NewClient(handler, NoBackoff(attempts: 5, statusCodes: 429));
