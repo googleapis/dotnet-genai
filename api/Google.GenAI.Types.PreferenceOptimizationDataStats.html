@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -85,7 +91,8 @@
 
 
   <h1 id="Google_GenAI_Types_PreferenceOptimizationDataStats" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats" class="text-break">
-Class PreferenceOptimizationDataStats  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L30"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class PreferenceOptimizationDataStats</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L30"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -156,11 +163,11 @@ supported in Gemini API.</p>
 </h2>
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_DroppedExampleIndices_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.DroppedExampleIndices*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_DroppedExampleIndices_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.DroppedExampleIndices*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_DroppedExampleIndices" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.DroppedExampleIndices">
-  DroppedExampleIndices
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L34"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DroppedExampleIndices</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L34"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. A partial sample of the indices (starting from 1) of the dropped examples.</p>
@@ -191,11 +198,11 @@ public List&lt;long&gt;? DroppedExampleIndices { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_DroppedExampleReasons_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.DroppedExampleReasons*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_DroppedExampleReasons_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.DroppedExampleReasons*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_DroppedExampleReasons" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.DroppedExampleReasons">
-  DroppedExampleReasons
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L43"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DroppedExampleReasons</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L43"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. For each index in <code>dropped_example_indices</code>, the user-facing reason why the
@@ -226,45 +233,11 @@ public List&lt;string&gt;? DroppedExampleReasons { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoreVariancePerExampleDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoreVariancePerExampleDistribution*"></a>
-
-  <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoreVariancePerExampleDistribution" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoreVariancePerExampleDistribution">
-  ScoreVariancePerExampleDistribution
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L53"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Output only. Dataset distributions for scores variance per example.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;scoreVariancePerExampleDistribution&quot;)]
-[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-public DatasetDistribution? ScoreVariancePerExampleDistribution { get; set; }</code></pre>
-  </div>
-
-
-
-
-
-  <h4 class="section">Property Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="Google.GenAI.Types.DatasetDistribution.html">DatasetDistribution</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoresDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoresDistribution*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoresDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoresDistribution*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoresDistribution" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoresDistribution">
-  ScoresDistribution
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L63"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ScoresDistribution</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L63"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Dataset distributions for scores.</p>
@@ -294,11 +267,45 @@ public DatasetDistribution? ScoresDistribution { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_TotalBillableTokenCount_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TotalBillableTokenCount*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoreVariancePerExampleDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoreVariancePerExampleDistribution*" data-overload></a>
+
+  <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_ScoreVariancePerExampleDistribution" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.ScoreVariancePerExampleDistribution">
+    <span dir="auto">ScoreVariancePerExampleDistribution</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L53"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Output only. Dataset distributions for scores variance per example.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;scoreVariancePerExampleDistribution&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public DatasetDistribution? ScoreVariancePerExampleDistribution { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Types.DatasetDistribution.html">DatasetDistribution</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_TotalBillableTokenCount_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TotalBillableTokenCount*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_TotalBillableTokenCount" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TotalBillableTokenCount">
-  TotalBillableTokenCount
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L73"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TotalBillableTokenCount</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L73"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Number of billable tokens in the tuning dataset.</p>
@@ -329,11 +336,11 @@ public long? TotalBillableTokenCount { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_TuningDatasetExampleCount_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TuningDatasetExampleCount*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_TuningDatasetExampleCount_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TuningDatasetExampleCount*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_TuningDatasetExampleCount" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TuningDatasetExampleCount">
-  TuningDatasetExampleCount
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L84"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TuningDatasetExampleCount</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L84"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Number of examples in the tuning dataset.</p>
@@ -364,11 +371,11 @@ public long? TuningDatasetExampleCount { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_TuningStepCount_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TuningStepCount*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_TuningStepCount_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TuningStepCount*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_TuningStepCount" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.TuningStepCount">
-  TuningStepCount
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L95"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">TuningStepCount</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L95"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Number of tuning steps for this Tuning Job.</p>
@@ -399,11 +406,11 @@ public long? TuningStepCount { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserDatasetExamples_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserDatasetExamples*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserDatasetExamples_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserDatasetExamples*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserDatasetExamples" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserDatasetExamples">
-  UserDatasetExamples
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L106"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UserDatasetExamples</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L106"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Sample user examples in the training dataset.</p>
@@ -433,11 +440,11 @@ public List&lt;GeminiPreferenceExample&gt;? UserDatasetExamples { get; set; }</c
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserInputTokenDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserInputTokenDistribution*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserInputTokenDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserInputTokenDistribution*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserInputTokenDistribution" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserInputTokenDistribution">
-  UserInputTokenDistribution
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L116"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UserInputTokenDistribution</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L116"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Dataset distributions for the user input tokens.</p>
@@ -467,11 +474,11 @@ public DatasetDistribution? UserInputTokenDistribution { get; set; }</code></pre
 
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserOutputTokenDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserOutputTokenDistribution*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserOutputTokenDistribution_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserOutputTokenDistribution*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_UserOutputTokenDistribution" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.UserOutputTokenDistribution">
-  UserOutputTokenDistribution
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L126"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">UserOutputTokenDistribution</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L126"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Dataset distributions for the user output tokens.</p>
@@ -505,11 +512,11 @@ public DatasetDistribution? UserOutputTokenDistribution { get; set; }</code></pr
 </h2>
 
 
-  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_FromJson_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.FromJson*"></a>
+  <a id="Google_GenAI_Types_PreferenceOptimizationDataStats_FromJson_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.FromJson*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_PreferenceOptimizationDataStats_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.PreferenceOptimizationDataStats.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
-  FromJson(string, JsonSerializerOptions?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L140"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/PreferenceOptimizationDataStats.cs/#L140"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a PreferenceOptimizationDataStats object.</p>

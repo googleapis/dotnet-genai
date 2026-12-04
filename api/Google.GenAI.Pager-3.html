@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -85,7 +91,8 @@
 
 
   <h1 id="Google_GenAI_Pager_3" data-uid="Google.GenAI.Pager`3" class="text-break">
-Class Pager&lt;TItem, TConfig, TResponse&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L31"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class Pager&lt;TItem, TConfig, TResponse&gt;</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L31"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -168,11 +175,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 </h2>
 
 
-  <a id="Google_GenAI_Pager_3__ctor_" data-uid="Google.GenAI.Pager`3.#ctor*"></a>
+  <a id="Google_GenAI_Pager_3__ctor_" data-uid="Google.GenAI.Pager`3.#ctor*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3__ctor_System_Func__1_System_Threading_Tasks_Task__2___System_Func__2_System_Collections_Generic_IReadOnlyList__0___System_Func__2_System_String__System_Func__2_Google_GenAI_Types_HttpResponse__System_Func__1_System_String__1___1__2_System_Int32_" data-uid="Google.GenAI.Pager`3.#ctor(System.Func{`1,System.Threading.Tasks.Task{`2}},System.Func{`2,System.Collections.Generic.IReadOnlyList{`0}},System.Func{`2,System.String},System.Func{`2,Google.GenAI.Types.HttpResponse},System.Func{`1,System.String,`1},`1,`2,System.Int32)">
-  Pager(Func&lt;TConfig, Task&lt;TResponse&gt;&gt;, Func&lt;TResponse, IReadOnlyList&lt;TItem&gt;?&gt;, Func&lt;TResponse, string?&gt;, Func&lt;TResponse, HttpResponse?&gt;, Func&lt;TConfig, string, TConfig&gt;, TConfig, TResponse, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L57"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Pager(Func&lt;TConfig, Task&lt;TResponse&gt;&gt;, Func&lt;TResponse, IReadOnlyList&lt;TItem&gt;?&gt;, Func&lt;TResponse, string?&gt;, Func&lt;TResponse, HttpResponse?&gt;, Func&lt;TConfig, string, TConfig&gt;, TConfig, TResponse, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L57"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Constructs a Pager.</p>
@@ -226,11 +233,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 </h2>
 
 
-  <a id="Google_GenAI_Pager_3_Count_" data-uid="Google.GenAI.Pager`3.Count*"></a>
+  <a id="Google_GenAI_Pager_3_Count_" data-uid="Google.GenAI.Pager`3.Count*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_Count" data-uid="Google.GenAI.Pager`3.Count">
-  Count
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L92"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Count</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L92"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the number of items in the current page.</p>
@@ -258,11 +265,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 
 
 
-  <a id="Google_GenAI_Pager_3_CurrentPage_" data-uid="Google.GenAI.Pager`3.CurrentPage*"></a>
+  <a id="Google_GenAI_Pager_3_CurrentPage_" data-uid="Google.GenAI.Pager`3.CurrentPage*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_CurrentPage" data-uid="Google.GenAI.Pager`3.CurrentPage">
-  CurrentPage
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L82"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CurrentPage</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L82"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the current page of items.</p>
@@ -290,11 +297,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 
 
 
-  <a id="Google_GenAI_Pager_3_HasMorePages_" data-uid="Google.GenAI.Pager`3.HasMorePages*"></a>
+  <a id="Google_GenAI_Pager_3_HasMorePages_" data-uid="Google.GenAI.Pager`3.HasMorePages*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_HasMorePages" data-uid="Google.GenAI.Pager`3.HasMorePages">
-  HasMorePages
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L97"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">HasMorePages</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L97"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a value indicating whether there are more pages available.</p>
@@ -322,11 +329,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 
 
 
-  <a id="Google_GenAI_Pager_3_PageSize_" data-uid="Google.GenAI.Pager`3.PageSize*"></a>
+  <a id="Google_GenAI_Pager_3_PageSize_" data-uid="Google.GenAI.Pager`3.PageSize*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_PageSize" data-uid="Google.GenAI.Pager`3.PageSize">
-  PageSize
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L87"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">PageSize</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L87"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the requested page size.</p>
@@ -354,11 +361,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 
 
 
-  <a id="Google_GenAI_Pager_3_SdkHttpResponse_" data-uid="Google.GenAI.Pager`3.SdkHttpResponse*"></a>
+  <a id="Google_GenAI_Pager_3_SdkHttpResponse_" data-uid="Google.GenAI.Pager`3.SdkHttpResponse*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_SdkHttpResponse" data-uid="Google.GenAI.Pager`3.SdkHttpResponse">
-  SdkHttpResponse
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L102"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SdkHttpResponse</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L102"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the HTTP response for the current page.</p>
@@ -390,11 +397,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 </h2>
 
 
-  <a id="Google_GenAI_Pager_3_GetAsyncEnumerator_" data-uid="Google.GenAI.Pager`3.GetAsyncEnumerator*"></a>
+  <a id="Google_GenAI_Pager_3_GetAsyncEnumerator_" data-uid="Google.GenAI.Pager`3.GetAsyncEnumerator*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_GetAsyncEnumerator_System_Threading_CancellationToken_" data-uid="Google.GenAI.Pager`3.GetAsyncEnumerator(System.Threading.CancellationToken)">
-  GetAsyncEnumerator(CancellationToken)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L124"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">GetAsyncEnumerator(CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L124"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns an asynchronous enumerator that iterates through all items across all pages.</p>
@@ -427,11 +434,11 @@ Supports asynchronous enumeration via <code>await foreach</code> and explicit pa
 
 
 
-  <a id="Google_GenAI_Pager_3_NextPageAsync_" data-uid="Google.GenAI.Pager`3.NextPageAsync*"></a>
+  <a id="Google_GenAI_Pager_3_NextPageAsync_" data-uid="Google.GenAI.Pager`3.NextPageAsync*" data-overload></a>
 
   <h3 id="Google_GenAI_Pager_3_NextPageAsync" data-uid="Google.GenAI.Pager`3.NextPageAsync">
-  NextPageAsync()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L108"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">NextPageAsync()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Pager.cs/#L108"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Fetches the next page of items. This makes a new API request.</p>
