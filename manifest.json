@@ -771,6 +771,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.Background.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.Background.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.Background",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.Background.yml\" sourcestartlinenumber=\"1\">Background transparency mode for generated images.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.BackgroundConverter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.BackgroundConverter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.BackgroundConverter",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Google.GenAI.Types.BatchJob.yml",
       "output": {
         ".html": {
@@ -3515,6 +3543,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.ImageMetadata.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.ImageMetadata.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.ImageMetadata",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ImageMetadata.yml\" sourcestartlinenumber=\"1\">Metadata describing how the model uses an input image.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Google.GenAI.Types.ImagePromptLanguage.yml",
       "output": {
         ".html": {
@@ -3539,6 +3581,34 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ImagePromptLanguageConverter",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.ImageReferenceType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.ImageReferenceType.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.ImageReferenceType",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ImageReferenceType.yml\" sourcestartlinenumber=\"1\">How the model uses this image.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.ImageReferenceTypeConverter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.ImageReferenceTypeConverter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.ImageReferenceTypeConverter",
       "Summary": null
     },
     {
@@ -3623,6 +3693,34 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ImageSizeConverter",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.ImageTask.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.ImageTask.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.ImageTask",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ImageTask.yml\" sourcestartlinenumber=\"1\">Optional image task.  If not set, the model decides what to do from the prompt and input\nimages.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.ImageTaskConverter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.ImageTaskConverter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.ImageTaskConverter",
       "Summary": null
     },
     {

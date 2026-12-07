@@ -441,6 +441,41 @@ public FunctionResponse? FunctionResponse { get; set; }</code></pre>
 
 
 
+  <a id="Google_GenAI_Types_Part_ImageMetadata_" data-uid="Google.GenAI.Types.Part.ImageMetadata*" data-overload></a>
+
+  <h3 id="Google_GenAI_Types_Part_ImageMetadata" data-uid="Google.GenAI.Types.Part.ImageMetadata">
+    <span dir="auto">ImageMetadata</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L252"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional. Metadata describing how the model uses an input image. Only valid on parts that
+contain an image.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;imageMetadata&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public ImageMetadata? ImageMetadata { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Types.ImageMetadata.html">ImageMetadata</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="Google_GenAI_Types_Part_InlineData_" data-uid="Google.GenAI.Types.Part.InlineData*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_Part_InlineData" data-uid="Google.GenAI.Types.Part.InlineData">
@@ -871,7 +906,7 @@ public VideoMetadata? VideoMetadata { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_Part_FromBytes_System_Byte___System_String_Google_GenAI_Types_PartMediaResolution_" data-uid="Google.GenAI.Types.Part.FromBytes(System.Byte[],System.String,Google.GenAI.Types.PartMediaResolution)">
     <span dir="auto">FromBytes(byte[], string, PartMediaResolution?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L284"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L295"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part with inline binary data. <code class="paramref">mimeType</code> must be a valid
@@ -913,7 +948,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromCodeExecutionResult_Google_GenAI_Types_Outcome_System_String_" data-uid="Google.GenAI.Types.Part.FromCodeExecutionResult(Google.GenAI.Types.Outcome,System.String)">
     <span dir="auto">FromCodeExecutionResult(Outcome, string)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L305"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L316"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part containing a code execution result.</p>
@@ -952,7 +987,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromExecutableCode_System_String_Google_GenAI_Types_Language_" data-uid="Google.GenAI.Types.Part.FromExecutableCode(System.String,Google.GenAI.Types.Language)">
     <span dir="auto">FromExecutableCode(string, Language)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L301"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L312"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part containing executable code.</p>
@@ -991,7 +1026,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromFunctionCall_System_String_System_Collections_Generic_Dictionary_System_String_System_Object__" data-uid="Google.GenAI.Types.Part.FromFunctionCall(System.String,System.Collections.Generic.Dictionary{System.String,System.Object})">
     <span dir="auto">FromFunctionCall(string, Dictionary&lt;string, object&gt;?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L290"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L301"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part containing a model-issued function call.</p>
@@ -1030,7 +1065,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromFunctionResponse_System_String_System_Collections_Generic_Dictionary_System_String_System_Object__System_Collections_Generic_List_Google_GenAI_Types_FunctionResponsePart__" data-uid="Google.GenAI.Types.Part.FromFunctionResponse(System.String,System.Collections.Generic.Dictionary{System.String,System.Object},System.Collections.Generic.List{Google.GenAI.Types.FunctionResponsePart})">
     <span dir="auto">FromFunctionResponse(string, Dictionary&lt;string, object&gt;?, List&lt;FunctionResponsePart&gt;?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L294"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L305"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part containing the result of a function call.</p>
@@ -1071,7 +1106,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.Part.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
     <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L254"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L265"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a Part object.</p>
@@ -1113,7 +1148,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromText_System_String_" data-uid="Google.GenAI.Types.Part.FromText(System.String)">
     <span dir="auto">FromText(string)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L278"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L289"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part with text content.</p>
@@ -1150,7 +1185,7 @@ IANA MIME type string (e.g. &quot;image/jpeg&quot;).</p>
 
   <h3 id="Google_GenAI_Types_Part_FromUri_System_String_System_String_Google_GenAI_Types_PartMediaResolution_" data-uid="Google.GenAI.Types.Part.FromUri(System.String,System.String,Google.GenAI.Types.PartMediaResolution)">
     <span dir="auto">FromUri(string, string?, PartMediaResolution?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L268"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/Part.cs/#L279"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Creates a Part from a file URI. If <code class="paramref">mimeType</code> is not provided it is

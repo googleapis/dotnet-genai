@@ -166,11 +166,12 @@
 
   <h3 id="Google_GenAI_Types_ImageConfig_AspectRatio" data-uid="Google.GenAI.Types.ImageConfig.AspectRatio">
     <span dir="auto">AspectRatio</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L34"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L35"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Aspect ratio of the generated images. Supported values are &quot;1:1&quot;, &quot;2:3&quot;, &quot;3:2&quot;, &quot;3:4&quot;,
-&quot;4:3&quot;, &quot;9:16&quot;, &quot;16:9&quot;, and &quot;21:9&quot;.</p>
+  <div class="markdown level1 summary"><p>Aspect ratio of the generated images. Supported values depend on the model and include
+&quot;1:1&quot;, &quot;1:4&quot;, &quot;4:1&quot;, &quot;1:8&quot;, &quot;8:1&quot;, &quot;2:3&quot;, &quot;3:2&quot;, &quot;3:4&quot;, &quot;4:3&quot;, &quot;4:5&quot;, &quot;5:4&quot;, &quot;9:16&quot;, &quot;16:9&quot;,
+and &quot;21:9&quot;. Cannot be specified when <code>image_size</code> is set to custom pixel dimensions.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -197,11 +198,45 @@ public string? AspectRatio { get; set; }</code></pre>
 
 
 
+  <a id="Google_GenAI_Types_ImageConfig_Background_" data-uid="Google.GenAI.Types.ImageConfig.Background*" data-overload></a>
+
+  <h3 id="Google_GenAI_Types_ImageConfig_Background" data-uid="Google.GenAI.Types.ImageConfig.Background">
+    <span dir="auto">Background</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L110"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional. Background transparency mode for generated images.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;background&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public Background? Background { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Types.Background.html">Background</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="Google_GenAI_Types_ImageConfig_ImageOutputOptions_" data-uid="Google.GenAI.Types.ImageConfig.ImageOutputOptions*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_ImageConfig_ImageOutputOptions" data-uid="Google.GenAI.Types.ImageConfig.ImageOutputOptions">
     <span dir="auto">ImageOutputOptions</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L97"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L100"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional. The image output format for generated images. This field is not supported in
@@ -236,11 +271,13 @@ public ImageConfigImageOutputOptions? ImageOutputOptions { get; set; }</code></p
 
   <h3 id="Google_GenAI_Types_ImageConfig_ImageSize" data-uid="Google.GenAI.Types.ImageConfig.ImageSize">
     <span dir="auto">ImageSize</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L42"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L45"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Optional. Specifies the size of generated images. Supported values are <code>1K</code>, <code>2K</code>, <code>4K</code>. If
-not specified, the model will use default value <code>1K</code>.</p>
+  <div class="markdown level1 summary"><p>Optional. Specifies the size of generated images. Supported values depend on the model and
+include <code>512</code>, <code>1K</code>, <code>2K</code>, <code>4K</code>, <code>8K</code>, or custom pixel dimensions in
+<code>&lt;width&gt;x&lt;height&gt;</code> format (for example, <code>1024x1024</code>). Custom pixel dimensions
+cannot be combined with <code>aspect_ratio</code>. If not specified, the model uses its default size.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -271,7 +308,7 @@ public string? ImageSize { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ImageConfig_OutputCompressionQuality" data-uid="Google.GenAI.Types.ImageConfig.OutputCompressionQuality">
     <span dir="auto">OutputCompressionQuality</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L86"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L89"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Compression quality of the generated image (for <code>image/jpeg</code> only). This field is not
@@ -306,7 +343,7 @@ public int? OutputCompressionQuality { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ImageConfig_OutputMimeType" data-uid="Google.GenAI.Types.ImageConfig.OutputMimeType">
     <span dir="auto">OutputMimeType</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L75"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L78"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>MIME type of the generated image. This field is not supported in Gemini API.</p>
@@ -340,7 +377,7 @@ public string? OutputMimeType { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ImageConfig_PersonGeneration" data-uid="Google.GenAI.Types.ImageConfig.PersonGeneration">
     <span dir="auto">PersonGeneration</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L52"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L55"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Controls the generation of people. Supported values are: ALLOW_ALL, ALLOW_ADULT, ALLOW_NONE.</p>
@@ -374,7 +411,7 @@ public string? PersonGeneration { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ImageConfig_ProminentPeople" data-uid="Google.GenAI.Types.ImageConfig.ProminentPeople">
     <span dir="auto">ProminentPeople</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L65"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L68"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional. Controls whether prominent people (celebrities) generation is allowed. If used
@@ -407,6 +444,41 @@ public ProminentPeople? ProminentPeople { get; set; }</code></pre>
 
 
 
+  <a id="Google_GenAI_Types_ImageConfig_Task_" data-uid="Google.GenAI.Types.ImageConfig.Task*" data-overload></a>
+
+  <h3 id="Google_GenAI_Types_ImageConfig_Task" data-uid="Google.GenAI.Types.ImageConfig.Task">
+    <span dir="auto">Task</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L121"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional. Optional image task. If not set, the model decides what to do from the prompt and
+input images.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;task&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public ImageTask? Task { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Types.ImageTask.html">ImageTask</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <h2 class="section" id="methods">Methods
 </h2>
 
@@ -415,7 +487,7 @@ public ProminentPeople? ProminentPeople { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ImageConfig_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.ImageConfig.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
     <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L110"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ImageConfig.cs/#L134"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a ImageConfig object.</p>
