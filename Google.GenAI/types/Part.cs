@@ -246,6 +246,17 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
+    /// Optional. Metadata describing how the model uses an input image. Only valid on parts that
+    /// contain an image.
+    /// </summary>
+    [JsonPropertyName("imageMetadata")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public ImageMetadata
+        ? ImageMetadata {
+            get; set;
+          }
+
+    /// <summary>
     /// Deserializes a JSON string to a Part object.
     /// </summary>
     /// <param name="jsonString">The JSON string to deserialize.</param>

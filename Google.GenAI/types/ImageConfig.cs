@@ -28,16 +28,19 @@ namespace Google.GenAI.Types {
 
   public record ImageConfig {
     /// <summary>
-    /// Aspect ratio of the generated images. Supported values are "1:1", "2:3", "3:2", "3:4",
-    /// "4:3", "9:16", "16:9", and "21:9".
+    /// Aspect ratio of the generated images. Supported values depend on the model and include
+    /// "1:1", "1:4", "4:1", "1:8", "8:1", "2:3", "3:2", "3:4", "4:3", "4:5", "5:4", "9:16", "16:9",
+    /// and "21:9". Cannot be specified when `image_size` is set to custom pixel dimensions.
     /// </summary>
     [JsonPropertyName("aspectRatio")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string ? AspectRatio { get; set; }
 
     /// <summary>
-    /// Optional. Specifies the size of generated images. Supported values are `1K`, `2K`, `4K`. If
-    /// not specified, the model will use default value `1K`.
+    /// Optional. Specifies the size of generated images. Supported values depend on the model and
+    /// include `512`, `1K`, `2K`, `4K`, `8K`, or custom pixel dimensions in
+    /// `&lt;width&gt;x&lt;height&gt;` format (for example, `1024x1024`). Custom pixel dimensions
+    /// cannot be combined with `aspect_ratio`. If not specified, the model uses its default size.
     /// </summary>
     [JsonPropertyName("imageSize")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -98,6 +101,27 @@ namespace Google.GenAI.Types {
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public ImageConfigImageOutputOptions
         ? ImageOutputOptions {
+            get; set;
+          }
+
+    /// <summary>
+    /// Optional. Background transparency mode for generated images.
+    /// </summary>
+    [JsonPropertyName("background")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public Background
+        ? Background {
+            get; set;
+          }
+
+    /// <summary>
+    /// Optional. Optional image task. If not set, the model decides what to do from the prompt and
+    /// input images.
+    /// </summary>
+    [JsonPropertyName("task")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public ImageTask
+        ? Task {
             get; set;
           }
 

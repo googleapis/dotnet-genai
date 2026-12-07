@@ -1179,6 +1179,11 @@ namespace Google.GenAI {
                               Common.GetValueByPath(fromObject, new string[] { "audioMetadata" }));
       }
 
+      if (Common.GetValueByPath(fromObject, new string[] { "imageMetadata" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "imageMetadata" },
+                              Common.GetValueByPath(fromObject, new string[] { "imageMetadata" }));
+      }
+
       return toObject;
     }
 

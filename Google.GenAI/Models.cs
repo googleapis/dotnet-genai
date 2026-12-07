@@ -2538,6 +2538,16 @@ namespace Google.GenAI {
             "imageOutputOptions parameter is only supported in Gemini Enterprise Agent Platform mode, not in Gemini Developer API mode.");
       }
 
+      if (Common.GetValueByPath(fromObject, new string[] { "background" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "background" },
+                              Common.GetValueByPath(fromObject, new string[] { "background" }));
+      }
+
+      if (Common.GetValueByPath(fromObject, new string[] { "task" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "task" },
+                              Common.GetValueByPath(fromObject, new string[] { "task" }));
+      }
+
       return toObject;
     }
 
@@ -2582,6 +2592,16 @@ namespace Google.GenAI {
         Common.SetValueByPath(
             toObject, new string[] { "imageOutputOptions" },
             Common.GetValueByPath(fromObject, new string[] { "imageOutputOptions" }));
+      }
+
+      if (Common.GetValueByPath(fromObject, new string[] { "background" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "background" },
+                              Common.GetValueByPath(fromObject, new string[] { "background" }));
+      }
+
+      if (Common.GetValueByPath(fromObject, new string[] { "task" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "task" },
+                              Common.GetValueByPath(fromObject, new string[] { "task" }));
       }
 
       return toObject;
@@ -3088,6 +3108,11 @@ namespace Google.GenAI {
                               Common.GetValueByPath(fromObject, new string[] { "audioMetadata" }));
       }
 
+      if (Common.GetValueByPath(fromObject, new string[] { "imageMetadata" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "imageMetadata" },
+                              Common.GetValueByPath(fromObject, new string[] { "imageMetadata" }));
+      }
+
       return toObject;
     }
 
@@ -3206,6 +3231,11 @@ namespace Google.GenAI {
       if (Common.GetValueByPath(fromObject, new string[] { "audioMetadata" }) != null) {
         Common.SetValueByPath(toObject, new string[] { "audioMetadata" },
                               Common.GetValueByPath(fromObject, new string[] { "audioMetadata" }));
+      }
+
+      if (Common.GetValueByPath(fromObject, new string[] { "imageMetadata" }) != null) {
+        Common.SetValueByPath(toObject, new string[] { "imageMetadata" },
+                              Common.GetValueByPath(fromObject, new string[] { "imageMetadata" }));
       }
 
       return toObject;
