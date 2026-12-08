@@ -1,5 +1,20 @@
 # Changelog
 
+## Version 2.4.0, released 2026-12-07
+
+
+### New features
+
+* Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metadata` ([daa95f7](https://github.com/googleapis/dotnet-genai/commit/daa95f7f8e637c182aa2f9beb1296292824c93aa))
+* retry HTTP 529 by default; 529 is raised as a server error, and 429 is still retried (this feature will be ready after Jan 15 2027) ([203c143](https://github.com/googleapis/dotnet-genai/commit/203c1437e0a6d2eabd452df7e49910cbc8b08e02))
+* support batch inputs and usage metadata for Gemini embedding models on Gemini Enterprise API ([9206ba3](https://github.com/googleapis/dotnet-genai/commit/9206ba341c9fc4247ab1b69cca8531449d4e61b9))
+
+
+### Bug fixes
+
+* expose service_tier on GenerateContentResponseUsageMetadata ([5c0549e](https://github.com/googleapis/dotnet-genai/commit/5c0549e9c8362ff503427d9e83202dccdad52281))
+* preserve Candidate.finishMessage in Gemini Developer API responses ([03aff41](https://github.com/googleapis/dotnet-genai/commit/03aff41f5737f7797457794963351da5a4e7f11b))
+
 ## Version 2.3.0, released 2026-12-02
 
 
