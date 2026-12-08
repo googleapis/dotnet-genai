@@ -765,6 +765,75 @@ public class GoogleGenAIRealtimeSessionTest
   }
 
   [TestMethod]
+  public async Task GetStreamingResponseAsync_InterimInputTranscription_EmitsTranscriptionDelta()
+  {
+    SetupReceiveOnce(new LiveServerMessage
+    {
+      ServerContent = new LiveServerContent
+      {
+        InterimInputTranscription = new Transcription { Text = "what is the" }
+      }
+    });
+
+    var messages = await CollectMessages();
+
+    Assert.AreEqual(1, messages.Count);
+    Assert.AreEqual(RealtimeServerMessageType.InputAudioTranscriptionDelta, messages[0].Type);
+    var transcription = (InputAudioTranscriptionRealtimeServerMessage)messages[0];
+    Assert.AreEqual("what is the", transcription.Transcription);
+  }
+
+  [TestMethod]
+  public async Task GetStreamingResponseAsync_WaitingForInput_EmitsRawContentOnly()
+  {
+    SetupReceiveOnce(new LiveServerMessage
+    {
+      ServerContent = new LiveServerContent { WaitingForInput = true }
+    });
+
+    var messages = await CollectMessages();
+
+    Assert.AreEqual(1, messages.Count);
+    Assert.AreEqual(RealtimeServerMessageType.RawContentOnly, messages[0].Type);
+    var raw = (LiveServerMessage)messages[0].RawRepresentation!;
+    Assert.AreEqual(true, raw.ServerContent?.WaitingForInput);
+  }
+
+  [TestMethod]
+  public async Task GetStreamingResponseAsync_WaitingForInputWithTurnComplete_EmitsOnlyResponseDone()
+  {
+    SetupReceiveOnce(new LiveServerMessage
+    {
+      ServerContent = new LiveServerContent { WaitingForInput = true, TurnComplete = true }
+    });
+
+    var messages = await CollectMessages();
+
+    Assert.AreEqual(1, messages.Count);
+    Assert.AreEqual(RealtimeServerMessageType.ResponseDone, messages[0].Type);
+  }
+
+  [TestMethod]
+  public async Task GetStreamingResponseAsync_InteractionStatusWithTurnComplete_EmitsOnlyResponseDone()
+  {
+    SetupReceiveOnce(new LiveServerMessage
+    {
+      ServerContent = new LiveServerContent
+      {
+        TurnComplete = true,
+        InteractionStatus = InteractionStatus.Idle
+      }
+    });
+
+    var messages = await CollectMessages();
+
+    Assert.AreEqual(1, messages.Count);
+    Assert.AreEqual(RealtimeServerMessageType.ResponseDone, messages[0].Type);
+    var raw = (LiveServerMessage)messages[0].RawRepresentation!;
+    Assert.AreEqual(InteractionStatus.Idle, raw.ServerContent?.InteractionStatus);
+  }
+
+  [TestMethod]
   public async Task GetStreamingResponseAsync_OutputTranscription_EmitsTranscriptionDelta()
   {
     SetupReceiveOnce(new LiveServerMessage
