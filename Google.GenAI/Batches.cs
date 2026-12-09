@@ -1156,6 +1156,11 @@ namespace Google.GenAI {
                               Common.GetValueByPath(fromObject, new string[] { "store" }));
       }
 
+      if (Common.GetValueByPath(fromObject, new string[] { "cacheControl" }) != null) {
+        Common.SetValueByPath(parentObject, new string[] { "cacheControl" },
+                              Common.GetValueByPath(fromObject, new string[] { "cacheControl" }));
+      }
+
       return toObject;
     }
 

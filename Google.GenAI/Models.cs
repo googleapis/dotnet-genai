@@ -1399,6 +1399,11 @@ namespace Google.GenAI {
                               Common.GetValueByPath(fromObject, new string[] { "store" }));
       }
 
+      if (Common.GetValueByPath(fromObject, new string[] { "cacheControl" }) != null) {
+        Common.SetValueByPath(parentObject, new string[] { "cacheControl" },
+                              Common.GetValueByPath(fromObject, new string[] { "cacheControl" }));
+      }
+
       return toObject;
     }
 
@@ -1613,6 +1618,11 @@ namespace Google.GenAI {
       if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "store" }))) {
         throw new NotSupportedException(
             "store parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
+      }
+
+      if (!Common.IsZero(Common.GetValueByPath(fromObject, new string[] { "cacheControl" }))) {
+        throw new NotSupportedException(
+            "cacheControl parameter is only supported in Gemini Developer API mode, not in Gemini Enterprise Agent Platform mode.");
       }
 
       return toObject;

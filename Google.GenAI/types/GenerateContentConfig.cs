@@ -437,6 +437,18 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
+    /// Request-level prefix caching controls. When omitted, the project or platform default
+    /// applies. Cannot be combined with `cached_content` unless `mode` is `OFF`. This field is not
+    /// supported in Gemini platform.
+    /// </summary>
+    [JsonPropertyName("cacheControl")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public RequestCacheControl
+        ? CacheControl {
+            get; set;
+          }
+
+    /// <summary>
     /// Deserializes a JSON string to a GenerateContentConfig object.
     /// </summary>
     /// <param name="jsonString">The JSON string to deserialize.</param>
