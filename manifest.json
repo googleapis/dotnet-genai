@@ -4547,7 +4547,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.MediaProcessing",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.MediaProcessing.yml\" sourcestartlinenumber=\"1\">How the model processes this part's media for understanding. Only meaningful for video parts\n(<code sourcefile=\"api/Google.GenAI.Types.MediaProcessing.yml\" sourcestartlinenumber=\"2\">inline_data</code> or <code sourcefile=\"api/Google.GenAI.Types.MediaProcessing.yml\" sourcestartlinenumber=\"2\">file_data</code> with video mime). Non-video parts ignore this field.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.MediaProcessing.yml\" sourcestartlinenumber=\"1\">The strategy used by the model to process this part's media. This field is only meaningful for\nvideo parts (<code sourcefile=\"api/Google.GenAI.Types.MediaProcessing.yml\" sourcestartlinenumber=\"2\">inline_data</code> or <code sourcefile=\"api/Google.GenAI.Types.MediaProcessing.yml\" sourcestartlinenumber=\"2\">file_data</code> with a video MIME type). Non-video parts ignore this\nfield.</p>\n"
     },
     {
       "type": "ManagedReference",

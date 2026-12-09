@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Struct MediaProcessing | Google GenAI .NET SDK ">
       
-      <meta name="description" content="How the model processes this part&#39;s media for understanding. Only meaningful for video parts (inline_data or file_data with video mime). Non-video parts ignore this field.">
+      <meta name="description" content="The strategy used by the model to process this part&#39;s media. This field is only meaningful for video parts (inline_data or file_data with a video MIME type). Non-video parts ignore this field.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -92,7 +92,7 @@
 
   <h1 id="Google_GenAI_Types_MediaProcessing" data-uid="Google.GenAI.Types.MediaProcessing" class="text-break">
     <span dir="auto">Struct MediaProcessing</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L29"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L30"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -100,8 +100,9 @@
   <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
   </div>
 
-  <div class="markdown summary"><p>How the model processes this part's media for understanding. Only meaningful for video parts
-(<code>inline_data</code> or <code>file_data</code> with video mime). Non-video parts ignore this field.</p>
+  <div class="markdown summary"><p>The strategy used by the model to process this part's media. This field is only meaningful for
+video parts (<code>inline_data</code> or <code>file_data</code> with a video MIME type). Non-video parts ignore this
+field.</p>
 </div>
   <div class="markdown conceptual"></div>
 
@@ -152,10 +153,11 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_Agentic" data-uid="Google.GenAI.Types.MediaProcessing.Agentic">
     <span dir="auto">Agentic</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L52"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L55"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Model-driven dynamic navigation. Recommended for most use cases.</p>
+  <div class="markdown level1 summary"><p>Model-driven dynamic navigation. The model dynamically navigates the media. This is
+recommended for most use cases.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -184,7 +186,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_AllValues" data-uid="Google.GenAI.Types.MediaProcessing.AllValues">
     <span dir="auto">AllValues</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L57"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -215,10 +217,10 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_MediaProcessingUnspecified" data-uid="Google.GenAI.Types.MediaProcessing.MediaProcessingUnspecified">
     <span dir="auto">MediaProcessingUnspecified</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L40"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L41"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Defaults to model-specific processing.</p>
+  <div class="markdown level1 summary"><p>Default value. The model uses its specific default processing strategy.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -247,10 +249,11 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_Static" data-uid="Google.GenAI.Types.MediaProcessing.Static">
     <span dir="auto">Static</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L47"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L49"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Fixed-rate frame extraction. All frames placed in context.</p>
+  <div class="markdown level1 summary"><p>Fixed-rate frame extraction. The model extracts frames at a fixed rate and places all of
+them into the context.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -279,7 +282,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_Value" data-uid="Google.GenAI.Types.MediaProcessing.Value">
     <span dir="auto">Value</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L31"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L32"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -314,7 +317,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_Equals_Google_GenAI_Types_MediaProcessing_" data-uid="Google.GenAI.Types.MediaProcessing.Equals(Google.GenAI.Types.MediaProcessing)">
     <span dir="auto">Equals(MediaProcessing)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L76"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L79"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -350,7 +353,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_FromString_System_String_" data-uid="Google.GenAI.Types.MediaProcessing.FromString(System.String)">
     <span dir="auto">FromString(string)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L58"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L61"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -386,7 +389,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_GetHashCode" data-uid="Google.GenAI.Types.MediaProcessing.GetHashCode">
     <span dir="auto">GetHashCode()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L78"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L81"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -417,7 +420,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_ToString" data-uid="Google.GenAI.Types.MediaProcessing.ToString">
     <span dir="auto">ToString()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L72"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L75"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -452,7 +455,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 
   <h3 id="Google_GenAI_Types_MediaProcessing_op_Implicit_System_String__Google_GenAI_Types_MediaProcessing" data-uid="Google.GenAI.Types.MediaProcessing.op_Implicit(System.String)~Google.GenAI.Types.MediaProcessing">
     <span dir="auto">implicit operator MediaProcessing(string)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L74"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L77"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -488,7 +491,7 @@ public readonly record struct MediaProcessing : IEquatable&lt;MediaProcessing&gt
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L29" class="edit-link">Edit this page</a>
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/MediaProcessing.cs/#L30" class="edit-link">Edit this page</a>
         </div>
 
 
