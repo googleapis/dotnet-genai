@@ -1,5 +1,18 @@
 # Changelog
 
+## Version 2.5.0, released 2026-12-09
+
+
+### New features
+
+* expose cache_control on GenerateContentConfig ([a322c0b](https://github.com/googleapis/dotnet-genai/commit/a322c0b43e0988de7e1bea1af27b3c18ab0e6476))
+* update discovery doc ([166b295](https://github.com/googleapis/dotnet-genai/commit/166b295598cc56ba037ed395245428c7ce5ca860))
+
+
+### Documentation improvements
+
+* update AutomaticActivityDetection.prefix_padding_ms docstring ([b5637ce](https://github.com/googleapis/dotnet-genai/commit/b5637cec97495678255faf458044818338215398))
+
 ## Version 2.4.0, released 2026-12-07
 
 
