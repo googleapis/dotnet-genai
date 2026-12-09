@@ -22,8 +22,9 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// How the model processes this part's media for understanding. Only meaningful for video parts
-  /// (`inline_data` or `file_data` with video mime). Non-video parts ignore this field.
+  /// The strategy used by the model to process this part's media. This field is only meaningful for
+  /// video parts (`inline_data` or `file_data` with a video MIME type). Non-video parts ignore this
+  /// field.
   /// </summary>
 
   [JsonConverter(typeof(MediaProcessingConverter))]
@@ -35,19 +36,21 @@ namespace Google.GenAI.Types {
     }
 
     /// <summary>
-    /// Defaults to model-specific processing.
+    /// Default value. The model uses its specific default processing strategy.
     /// </summary>
     public static MediaProcessing MediaProcessingUnspecified {
       get;
     } = new("MEDIA_PROCESSING_UNSPECIFIED");
 
     /// <summary>
-    /// Fixed-rate frame extraction. All frames placed in context.
+    /// Fixed-rate frame extraction. The model extracts frames at a fixed rate and places all of
+    /// them into the context.
     /// </summary>
     public static MediaProcessing Static { get; } = new("STATIC");
 
     /// <summary>
-    /// Model-driven dynamic navigation. Recommended for most use cases.
+    /// Model-driven dynamic navigation. The model dynamically navigates the media. This is
+    /// recommended for most use cases.
     /// </summary>
     public static MediaProcessing Agentic { get; } = new("AGENTIC");
 

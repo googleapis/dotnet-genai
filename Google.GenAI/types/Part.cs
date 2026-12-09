@@ -190,9 +190,9 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Optional. How the model processes this part's media for understanding. Only meaningful for
-    /// video parts (`inline_data` or `file_data` with video mime). Non-video parts ignore this
-    /// field.
+    /// Optional. The strategy used by the model to process this part's media. This field is only
+    /// meaningful for video parts (`inline_data` or `file_data` with a video MIME type). Non-video
+    /// parts ignore this field.
     /// </summary>
     [JsonPropertyName("mediaProcessing")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
