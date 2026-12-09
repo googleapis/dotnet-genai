@@ -15696,6 +15696,19 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.GenerateContentConfig.AutomaticContinuation
   nameWithType: GenerateContentConfig.AutomaticContinuation
+- uid: Google.GenAI.Types.GenerateContentConfig.CacheControl
+  name: CacheControl
+  href: api/Google.GenAI.Types.GenerateContentConfig.html#Google_GenAI_Types_GenerateContentConfig_CacheControl
+  commentId: P:Google.GenAI.Types.GenerateContentConfig.CacheControl
+  fullName: Google.GenAI.Types.GenerateContentConfig.CacheControl
+  nameWithType: GenerateContentConfig.CacheControl
+- uid: Google.GenAI.Types.GenerateContentConfig.CacheControl*
+  name: CacheControl
+  href: api/Google.GenAI.Types.GenerateContentConfig.html#Google_GenAI_Types_GenerateContentConfig_CacheControl_
+  commentId: Overload:Google.GenAI.Types.GenerateContentConfig.CacheControl
+  isSpec: "True"
+  fullName: Google.GenAI.Types.GenerateContentConfig.CacheControl
+  nameWithType: GenerateContentConfig.CacheControl
 - uid: Google.GenAI.Types.GenerateContentConfig.CachedContent
   name: CachedContent
   href: api/Google.GenAI.Types.GenerateContentConfig.html#Google_GenAI_Types_GenerateContentConfig_CachedContent
@@ -33699,6 +33712,208 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.ReplicatedVoiceConfig.VoiceSampleAudio
   nameWithType: ReplicatedVoiceConfig.VoiceSampleAudio
+- uid: Google.GenAI.Types.RequestCacheControl
+  name: RequestCacheControl
+  href: api/Google.GenAI.Types.RequestCacheControl.html
+  commentId: T:Google.GenAI.Types.RequestCacheControl
+  fullName: Google.GenAI.Types.RequestCacheControl
+  nameWithType: RequestCacheControl
+- uid: Google.GenAI.Types.RequestCacheControl.FromJson(System.String,System.Text.Json.JsonSerializerOptions)
+  name: FromJson(string, JsonSerializerOptions?)
+  href: api/Google.GenAI.Types.RequestCacheControl.html#Google_GenAI_Types_RequestCacheControl_FromJson_System_String_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.RequestCacheControl.FromJson(System.String,System.Text.Json.JsonSerializerOptions)
+  name.vb: FromJson(String, JsonSerializerOptions)
+  fullName: Google.GenAI.Types.RequestCacheControl.FromJson(string, System.Text.Json.JsonSerializerOptions?)
+  fullName.vb: Google.GenAI.Types.RequestCacheControl.FromJson(String, System.Text.Json.JsonSerializerOptions)
+  nameWithType: RequestCacheControl.FromJson(string, JsonSerializerOptions?)
+  nameWithType.vb: RequestCacheControl.FromJson(String, JsonSerializerOptions)
+- uid: Google.GenAI.Types.RequestCacheControl.FromJson*
+  name: FromJson
+  href: api/Google.GenAI.Types.RequestCacheControl.html#Google_GenAI_Types_RequestCacheControl_FromJson_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControl.FromJson
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControl.FromJson
+  nameWithType: RequestCacheControl.FromJson
+- uid: Google.GenAI.Types.RequestCacheControl.Mode
+  name: Mode
+  href: api/Google.GenAI.Types.RequestCacheControl.html#Google_GenAI_Types_RequestCacheControl_Mode
+  commentId: P:Google.GenAI.Types.RequestCacheControl.Mode
+  fullName: Google.GenAI.Types.RequestCacheControl.Mode
+  nameWithType: RequestCacheControl.Mode
+- uid: Google.GenAI.Types.RequestCacheControl.Mode*
+  name: Mode
+  href: api/Google.GenAI.Types.RequestCacheControl.html#Google_GenAI_Types_RequestCacheControl_Mode_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControl.Mode
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControl.Mode
+  nameWithType: RequestCacheControl.Mode
+- uid: Google.GenAI.Types.RequestCacheControlMode
+  name: RequestCacheControlMode
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html
+  commentId: T:Google.GenAI.Types.RequestCacheControlMode
+  fullName: Google.GenAI.Types.RequestCacheControlMode
+  nameWithType: RequestCacheControlMode
+- uid: Google.GenAI.Types.RequestCacheControlMode.AllValues
+  name: AllValues
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_AllValues
+  commentId: P:Google.GenAI.Types.RequestCacheControlMode.AllValues
+  fullName: Google.GenAI.Types.RequestCacheControlMode.AllValues
+  nameWithType: RequestCacheControlMode.AllValues
+- uid: Google.GenAI.Types.RequestCacheControlMode.AllValues*
+  name: AllValues
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_AllValues_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.AllValues
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.AllValues
+  nameWithType: RequestCacheControlMode.AllValues
+- uid: Google.GenAI.Types.RequestCacheControlMode.Equals(Google.GenAI.Types.RequestCacheControlMode)
+  name: Equals(RequestCacheControlMode)
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_Equals_Google_GenAI_Types_RequestCacheControlMode_
+  commentId: M:Google.GenAI.Types.RequestCacheControlMode.Equals(Google.GenAI.Types.RequestCacheControlMode)
+  fullName: Google.GenAI.Types.RequestCacheControlMode.Equals(Google.GenAI.Types.RequestCacheControlMode)
+  nameWithType: RequestCacheControlMode.Equals(RequestCacheControlMode)
+- uid: Google.GenAI.Types.RequestCacheControlMode.Equals*
+  name: Equals
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_Equals_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.Equals
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.Equals
+  nameWithType: RequestCacheControlMode.Equals
+- uid: Google.GenAI.Types.RequestCacheControlMode.FromString(System.String)
+  name: FromString(string)
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_FromString_System_String_
+  commentId: M:Google.GenAI.Types.RequestCacheControlMode.FromString(System.String)
+  name.vb: FromString(String)
+  fullName: Google.GenAI.Types.RequestCacheControlMode.FromString(string)
+  fullName.vb: Google.GenAI.Types.RequestCacheControlMode.FromString(String)
+  nameWithType: RequestCacheControlMode.FromString(string)
+  nameWithType.vb: RequestCacheControlMode.FromString(String)
+- uid: Google.GenAI.Types.RequestCacheControlMode.FromString*
+  name: FromString
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_FromString_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.FromString
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.FromString
+  nameWithType: RequestCacheControlMode.FromString
+- uid: Google.GenAI.Types.RequestCacheControlMode.GetHashCode
+  name: GetHashCode()
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_GetHashCode
+  commentId: M:Google.GenAI.Types.RequestCacheControlMode.GetHashCode
+  fullName: Google.GenAI.Types.RequestCacheControlMode.GetHashCode()
+  nameWithType: RequestCacheControlMode.GetHashCode()
+- uid: Google.GenAI.Types.RequestCacheControlMode.GetHashCode*
+  name: GetHashCode
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_GetHashCode_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.GetHashCode
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.GetHashCode
+  nameWithType: RequestCacheControlMode.GetHashCode
+- uid: Google.GenAI.Types.RequestCacheControlMode.ModeUnspecified
+  name: ModeUnspecified
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_ModeUnspecified
+  commentId: P:Google.GenAI.Types.RequestCacheControlMode.ModeUnspecified
+  fullName: Google.GenAI.Types.RequestCacheControlMode.ModeUnspecified
+  nameWithType: RequestCacheControlMode.ModeUnspecified
+- uid: Google.GenAI.Types.RequestCacheControlMode.ModeUnspecified*
+  name: ModeUnspecified
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_ModeUnspecified_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.ModeUnspecified
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.ModeUnspecified
+  nameWithType: RequestCacheControlMode.ModeUnspecified
+- uid: Google.GenAI.Types.RequestCacheControlMode.Off
+  name: Off
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_Off
+  commentId: P:Google.GenAI.Types.RequestCacheControlMode.Off
+  fullName: Google.GenAI.Types.RequestCacheControlMode.Off
+  nameWithType: RequestCacheControlMode.Off
+- uid: Google.GenAI.Types.RequestCacheControlMode.Off*
+  name: Off
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_Off_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.Off
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.Off
+  nameWithType: RequestCacheControlMode.Off
+- uid: Google.GenAI.Types.RequestCacheControlMode.ToString
+  name: ToString()
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_ToString
+  commentId: M:Google.GenAI.Types.RequestCacheControlMode.ToString
+  fullName: Google.GenAI.Types.RequestCacheControlMode.ToString()
+  nameWithType: RequestCacheControlMode.ToString()
+- uid: Google.GenAI.Types.RequestCacheControlMode.ToString*
+  name: ToString
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_ToString_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.ToString
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.ToString
+  nameWithType: RequestCacheControlMode.ToString
+- uid: Google.GenAI.Types.RequestCacheControlMode.Value
+  name: Value
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_Value
+  commentId: P:Google.GenAI.Types.RequestCacheControlMode.Value
+  fullName: Google.GenAI.Types.RequestCacheControlMode.Value
+  nameWithType: RequestCacheControlMode.Value
+- uid: Google.GenAI.Types.RequestCacheControlMode.Value*
+  name: Value
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_Value_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.Value
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlMode.Value
+  nameWithType: RequestCacheControlMode.Value
+- uid: Google.GenAI.Types.RequestCacheControlMode.op_Implicit(System.String)~Google.GenAI.Types.RequestCacheControlMode
+  name: implicit operator RequestCacheControlMode(string)
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_op_Implicit_System_String__Google_GenAI_Types_RequestCacheControlMode
+  commentId: M:Google.GenAI.Types.RequestCacheControlMode.op_Implicit(System.String)~Google.GenAI.Types.RequestCacheControlMode
+  name.vb: CType(String)
+  fullName: Google.GenAI.Types.RequestCacheControlMode.implicit operator Google.GenAI.Types.RequestCacheControlMode(string)
+  fullName.vb: Google.GenAI.Types.RequestCacheControlMode.CType(String)
+  nameWithType: RequestCacheControlMode.implicit operator RequestCacheControlMode(string)
+  nameWithType.vb: RequestCacheControlMode.CType(String)
+- uid: Google.GenAI.Types.RequestCacheControlMode.op_Implicit*
+  name: implicit operator
+  href: api/Google.GenAI.Types.RequestCacheControlMode.html#Google_GenAI_Types_RequestCacheControlMode_op_Implicit_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlMode.op_Implicit
+  isSpec: "True"
+  name.vb: CType
+  fullName: Google.GenAI.Types.RequestCacheControlMode.implicit operator
+  fullName.vb: Google.GenAI.Types.RequestCacheControlMode.CType
+  nameWithType: RequestCacheControlMode.implicit operator
+  nameWithType.vb: RequestCacheControlMode.CType
+- uid: Google.GenAI.Types.RequestCacheControlModeConverter
+  name: RequestCacheControlModeConverter
+  href: api/Google.GenAI.Types.RequestCacheControlModeConverter.html
+  commentId: T:Google.GenAI.Types.RequestCacheControlModeConverter
+  fullName: Google.GenAI.Types.RequestCacheControlModeConverter
+  nameWithType: RequestCacheControlModeConverter
+- uid: Google.GenAI.Types.RequestCacheControlModeConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)
+  name: Read(ref Utf8JsonReader, Type, JsonSerializerOptions)
+  href: api/Google.GenAI.Types.RequestCacheControlModeConverter.html#Google_GenAI_Types_RequestCacheControlModeConverter_Read_System_Text_Json_Utf8JsonReader__System_Type_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.RequestCacheControlModeConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)
+  name.vb: Read(Utf8JsonReader, Type, JsonSerializerOptions)
+  fullName: Google.GenAI.Types.RequestCacheControlModeConverter.Read(ref System.Text.Json.Utf8JsonReader, System.Type, System.Text.Json.JsonSerializerOptions)
+  fullName.vb: Google.GenAI.Types.RequestCacheControlModeConverter.Read(System.Text.Json.Utf8JsonReader, System.Type, System.Text.Json.JsonSerializerOptions)
+  nameWithType: RequestCacheControlModeConverter.Read(ref Utf8JsonReader, Type, JsonSerializerOptions)
+  nameWithType.vb: RequestCacheControlModeConverter.Read(Utf8JsonReader, Type, JsonSerializerOptions)
+- uid: Google.GenAI.Types.RequestCacheControlModeConverter.Read*
+  name: Read
+  href: api/Google.GenAI.Types.RequestCacheControlModeConverter.html#Google_GenAI_Types_RequestCacheControlModeConverter_Read_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlModeConverter.Read
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlModeConverter.Read
+  nameWithType: RequestCacheControlModeConverter.Read
+- uid: Google.GenAI.Types.RequestCacheControlModeConverter.Write(System.Text.Json.Utf8JsonWriter,Google.GenAI.Types.RequestCacheControlMode,System.Text.Json.JsonSerializerOptions)
+  name: Write(Utf8JsonWriter, RequestCacheControlMode, JsonSerializerOptions)
+  href: api/Google.GenAI.Types.RequestCacheControlModeConverter.html#Google_GenAI_Types_RequestCacheControlModeConverter_Write_System_Text_Json_Utf8JsonWriter_Google_GenAI_Types_RequestCacheControlMode_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.RequestCacheControlModeConverter.Write(System.Text.Json.Utf8JsonWriter,Google.GenAI.Types.RequestCacheControlMode,System.Text.Json.JsonSerializerOptions)
+  fullName: Google.GenAI.Types.RequestCacheControlModeConverter.Write(System.Text.Json.Utf8JsonWriter, Google.GenAI.Types.RequestCacheControlMode, System.Text.Json.JsonSerializerOptions)
+  nameWithType: RequestCacheControlModeConverter.Write(Utf8JsonWriter, RequestCacheControlMode, JsonSerializerOptions)
+- uid: Google.GenAI.Types.RequestCacheControlModeConverter.Write*
+  name: Write
+  href: api/Google.GenAI.Types.RequestCacheControlModeConverter.html#Google_GenAI_Types_RequestCacheControlModeConverter_Write_
+  commentId: Overload:Google.GenAI.Types.RequestCacheControlModeConverter.Write
+  isSpec: "True"
+  fullName: Google.GenAI.Types.RequestCacheControlModeConverter.Write
+  nameWithType: RequestCacheControlModeConverter.Write
 - uid: Google.GenAI.Types.ResourceScope
   name: ResourceScope
   href: api/Google.GenAI.Types.ResourceScope.html

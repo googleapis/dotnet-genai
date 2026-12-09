@@ -268,6 +268,42 @@ public bool? AutomaticContinuation { get; set; }</code></pre>
 
 
 
+  <a id="Google_GenAI_Types_GenerateContentConfig_CacheControl_" data-uid="Google.GenAI.Types.GenerateContentConfig.CacheControl*" data-overload></a>
+
+  <h3 id="Google_GenAI_Types_GenerateContentConfig_CacheControl" data-uid="Google.GenAI.Types.GenerateContentConfig.CacheControl">
+    <span dir="auto">CacheControl</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentConfig.cs/#L444"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Request-level prefix caching controls. When omitted, the project or platform default
+applies. Cannot be combined with <code>cached_content</code> unless <code>mode</code> is <code>OFF</code>. This field is not
+supported in Gemini platform.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;cacheControl&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public RequestCacheControl? CacheControl { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Types.RequestCacheControl.html">RequestCacheControl</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="Google_GenAI_Types_GenerateContentConfig_CachedContent_" data-uid="Google.GenAI.Types.GenerateContentConfig.CachedContent*" data-overload></a>
 
   <h3 id="Google_GenAI_Types_GenerateContentConfig_CachedContent" data-uid="Google.GenAI.Types.GenerateContentConfig.CachedContent">
@@ -1470,7 +1506,7 @@ public double? TopP { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentConfig_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.GenerateContentConfig.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
     <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentConfig.cs/#L446"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentConfig.cs/#L458"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a GenerateContentConfig object.</p>
