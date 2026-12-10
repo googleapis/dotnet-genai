@@ -20,10 +20,8 @@
   <ItemGroup>
     <ProjectReference Include="../../Google.GenAI/Google.GenAI.csproj" />
     <!--
-      Analyze the whole AOT-compatible surface of Google.GenAI, not only the code paths this app
-      calls. Experimental APIs live in other namespaces and are not rooted: they are not AOT
-      compatible by design, and the members that expose them are annotated with
-      RequiresUnreferencedCode/RequiresDynamicCode.
+      Analyze all of Google.GenAI, including internal types, not only the code paths this app
+      calls.
     -->
     <TrimmerRootDescriptor Include="TrimmerRoots.xml" />
   </ItemGroup>

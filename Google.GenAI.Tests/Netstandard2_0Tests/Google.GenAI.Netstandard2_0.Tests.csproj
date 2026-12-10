@@ -6,8 +6,13 @@
     <Nullable>enable</Nullable>
     <warningLevel>1</warningLevel>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
-    <NoWarn>$(NoWarn);MEAI001;CS0618;GENAI_GAOS_001</NoWarn>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);MEAI001;GENAI_GAOS_001</NoWarn>
   </PropertyGroup>
+
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.Text.Json.JsonSerializer.IsReflectionEnabledByDefault" Value="false" />
+  </ItemGroup>
 
   <!-- Include all test source files from parent directory -->
   <ItemGroup>

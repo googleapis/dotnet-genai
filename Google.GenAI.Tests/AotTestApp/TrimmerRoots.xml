@@ -1,13 +1,7 @@
 <!--
-  Roots every type in the AOT-compatible namespaces of Google.GenAI so the AOT compiler analyzes
-  all of them, regardless of which members Program.cs happens to call.
-  Sub-namespaces are not included implicitly; list new public namespaces here.
+  Roots all of Google.GenAI, including internal types, so the AOT compiler analyzes every member,
+  regardless of which members Program.cs happens to call.
 -->
 <linker>
-  <assembly fullname="Google.GenAI">
-    <namespace fullname="Google.GenAI" />
-    <namespace fullname="Google.GenAI.Types" />
-    <namespace fullname="Google.GenAI.Serialization" />
-    <namespace fullname="Microsoft.Extensions.AI" />
-  </assembly>
+  <assembly fullname="Google.GenAI" preserve="all" />
 </linker>

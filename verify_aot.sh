@@ -14,8 +14,8 @@
 # limitations under the License.
 
 # Verifies that Google.GenAI is Native AOT compatible:
-#   1. Publishes Google.GenAI.Tests/AotTestApp with Native AOT. The app roots the whole
-#      AOT-compatible surface of Google.GenAI (see TrimmerRoots.xml).
+#   1. Publishes Google.GenAI.Tests/AotTestApp with Native AOT. The app roots all of
+#      Google.GenAI, including internal types (see TrimmerRoots.xml).
 #   2. Fails if the AOT compiler reports any trim or AOT warning in Google.GenAI.
 #   3. Runs the published app, which exercises the client end to end against a local server.
 # All steps run even if an earlier one fails, so every gap is reported at once.

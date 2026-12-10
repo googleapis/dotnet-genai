@@ -73,14 +73,16 @@ _ = Task.Run(async () =>
       {
         requests.Add((path, authorization, body));
       }
-      string response = path switch
+      bool stream = path.Contains(":streamGenerateContent");
+      (int status, string response) = path switch
       {
-        "/token" => $$"""{"access_token":"{{AccessToken}}","expires_in":3600,"token_type":"Bearer"}""",
-        _ when path.Contains(":streamGenerateContent") => "data: " + CannedResponse.ReplaceLineEndings("") + "\n\n",
-        _ when path.Contains(":generateContent") => CannedResponse,
-        _ => "{}",
+        "/token" => (200, $$"""{"access_token":"{{AccessToken}}","expires_in":3600,"token_type":"Bearer"}"""),
+        _ when path.Contains(":streamGenerateContent") => (200, "data: " + CannedResponse.ReplaceLineEndings("") + "\n\n"),
+        _ when path.Contains(":generateContent") => (200, CannedResponse),
+        _ => (200, "{}"),
       };
-      context.Response.ContentType = path.Contains(":streamGenerateContent") ? "text/event-stream" : "application/json";
+      context.Response.StatusCode = status;
+      context.Response.ContentType = stream ? "text/event-stream" : "application/json";
       await context.Response.OutputStream.WriteAsync(Encoding.UTF8.GetBytes(response));
       context.Response.Close();
     }
