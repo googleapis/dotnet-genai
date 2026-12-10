@@ -1,0 +1,126 @@
+name: API Compatibility Check
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  api-diff:
+    if: github.repository == 'googleapis/dotnet-genai'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout PR Branch
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          fetch-depth: 2
+          path: pr-branch
+          persist-credentials: false
+
+      - name: Resolve Base Commit
+        id: base
+        run: echo "sha=$(git -C pr-branch rev-parse HEAD^1)" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout Base Branch
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ steps.base.outputs.sha }}
+          path: base-branch
+          persist-credentials: false
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with:
+          dotnet-version: |
+            8.0.x
+
+      - name: Build and Pack Base NuGet Package
+        run: |
+          dotnet restore base-branch/Google.GenAI/Google.GenAI.csproj
+          dotnet build base-branch/Google.GenAI/Google.GenAI.csproj -c Release --no-restore -p:GeneratePackageOnBuild=false
+          dotnet pack base-branch/Google.GenAI/Google.GenAI.csproj -c Release --no-build -o /tmp/base-pkg
+
+      - name: Build and Pack PR NuGet Package
+        run: |
+          set -o pipefail
+          dotnet restore pr-branch/Google.GenAI/Google.GenAI.csproj
+          dotnet build pr-branch/Google.GenAI/Google.GenAI.csproj -c Release --no-restore -p:GeneratePackageOnBuild=false
+          dotnet pack pr-branch/Google.GenAI/Google.GenAI.csproj -c Release --no-restore -o /tmp/pr-pkg -v:normal -p:EnablePackageValidation=true 2>&1 | tee /tmp/apicompat-pr.log
+          if ! grep -q "APICompat ran successfully without finding any breaking changes\." /tmp/apicompat-pr.log; then
+            echo "::error::PR single-package ApiCompat validation did not confirm execution."
+            exit 1
+          fi
+
+      - name: Check .NET API compatibility
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          HAS_BREAKING_LABEL: ${{ contains(github.event.pull_request.labels.*.name, 'breaking change allowed') }}
+          IS_SAME_REPO: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+        run: |
+          BASE_NUPKG=$(find /tmp/base-pkg -maxdepth 1 -name 'Google.GenAI.*.nupkg' | head -n 1)
+          if [ -z "$BASE_NUPKG" ]; then
+            echo "::error::Failed to locate baseline .nupkg in /tmp/base-pkg."
+            exit 1
+          fi
+          echo "Validating PR package against baseline $BASE_NUPKG"
+
+          # Remove semaphore files from single-package validation so MSBuild always
+          # executes RunPackageValidation against the baseline package.
+          find pr-branch/Google.GenAI/obj -name '*ValidatePackage*.semaphore' -delete || true
+          rm -f /tmp/apicompat-baseline.semaphore
+          set +e
+          dotnet pack pr-branch/Google.GenAI/Google.GenAI.csproj \
+            -c Release \
+            --no-restore \
+            -o /tmp/pr-validated-pkg \
+            -v:normal \
+            -p:EnablePackageValidation=true \
+            -p:PackageValidationBaselinePath="$BASE_NUPKG" \
+            -p:ApiCompatValidatePackageSemaphoreFile=/tmp/apicompat-baseline.semaphore \
+            2>&1 | tee /tmp/apicompat.log
+          rc=${PIPESTATUS[0]}
+          set -e
+
+          if [ "$rc" -eq 0 ]; then
+            if ! grep -q "APICompat ran successfully without finding any breaking changes\." /tmp/apicompat.log; then
+              DIAG=$(grep -E '(RunPackageValidation|ValidatePackageTask|APICompat|skipped|error |warning )' /tmp/apicompat.log | tail -n 10 | tr '\n' ' ')
+              echo "::error::ApiCompat baseline validation did not confirm execution ($DIAG)."
+              exit 1
+            fi
+            echo "No breaking .NET API changes detected."
+            exit 0
+          fi
+
+          # Only allow breaking-change opt-in when every MSBuild error is an ApiCompat
+          # compatibility diagnostic (CP0### / PKV006 / PKV007) or its summary lines.
+          NON_APICOMPAT_ERRORS=$(
+            grep -E ':[[:space:]]*error([[:space:]]+[A-Za-z0-9_]+)?[[:space:]]*:' /tmp/apicompat.log \
+              | grep -vE ':[[:space:]]*error[[:space:]]+(CP0[0-9]{3}|PKV00[67]):' \
+              | grep -vE ':[[:space:]]*error[[:space:]]*:[[:space:]]*(API compatibility errors between |API breaking changes found\.)' \
+              || true
+          )
+          if grep -qE ':[[:space:]]*error[[:space:]]+(CP0[0-9]{3}|PKV00[67]):' /tmp/apicompat.log && [ -z "$NON_APICOMPAT_ERRORS" ]; then
+            PR_COMMIT_MSG=$(git -C pr-branch log -1 --format=%B HEAD^2 2>/dev/null || true)
+            PR_COMMIT_SUBJECT=$(printf '%s\n' "$PR_COMMIT_MSG" | head -n 1)
+            if [ "$HAS_BREAKING_LABEL" = "true" ] || \
+               { [ "$IS_SAME_REPO" = "true" ] && { \
+                 printf '%s\n' "$PR_TITLE" | grep -qE '^[a-z]+(\([^)]+\))?!:' || \
+                 printf '%s\n' "$PR_BODY" | grep -qE '^[[:space:]]*(BREAKING[ -]CHANGE|ALLOW_BREAKING_API):[[:space:]]*[^[:space:]]' || \
+                 printf '%s\n' "$PR_COMMIT_SUBJECT" | grep -qE '^[a-z]+(\([^)]+\))?!:' || \
+                 printf '%s\n' "$PR_COMMIT_MSG" | grep -qE '^[[:space:]]*(BREAKING[ -]CHANGE|ALLOW_BREAKING_API):[[:space:]]*[^[:space:]]'; \
+               }; }; then
+              echo "Breaking .NET API changes explicitly allowed via PR label or same-repo breaking-change marker."
+              exit 0
+            fi
+            echo "::error::Incompatible .NET API changes detected by EnablePackageValidation (ApiCompat). Fix the breaking change, or explicitly opt in with the 'breaking change allowed' label (same-repo/Copybara PRs may also use feat!: / BREAKING CHANGE: / ALLOW_BREAKING_API: <reason>)."
+            exit "$rc"
+          fi
+
+          echo "::error::dotnet pack package validation failed due to non-ApiCompat errors (see log above)."
+          exit "$rc"
