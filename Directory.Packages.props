@@ -15,7 +15,8 @@
     <PackageVersion Include="Moq" Version="4.20.70" />
     <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="10.6.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="17.10.1" />
-    <PackageVersion Include="System.Text.Json" Version="10.0.8" />
+    <!-- Bumped from 10.0.8 to 10.0.16 to resolve high-severity vulnerability GHSA-jhxf-6qff-p2jg (NU1903). -->
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
     <PackageVersion Include="Google.Apis.Auth" Version="1.69.0" />
     <PackageVersion Include="NAudio" Version="2.2.1" />
     <PackageVersion Include="TestServerSdk" Version="0.1.5" />
