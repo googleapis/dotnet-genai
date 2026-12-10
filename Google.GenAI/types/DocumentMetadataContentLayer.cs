@@ -46,14 +46,9 @@ namespace Google.GenAI.Types {
     /// </summary>
     public static DocumentMetadataContentLayer PageImage { get; } = new("PAGE_IMAGE");
 
-    /// <summary>
-    /// Extracted page text.
-    /// </summary>
-    public static DocumentMetadataContentLayer PageText { get; } = new("PAGE_TEXT");
-
     public static IReadOnlyList<DocumentMetadataContentLayer> AllValues {
       get;
-    } = new[] { ContentLayerUnspecified, PageImage, PageText };
+    } = new[] { ContentLayerUnspecified, PageImage };
 
     public static DocumentMetadataContentLayer FromString(string value) {
       if (string.IsNullOrEmpty(value)) {
