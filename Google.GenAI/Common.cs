@@ -325,6 +325,40 @@ namespace Google.GenAI
       return string.Join("&", queryParts);
     }
 
+    internal static void ValidateUrlPathParameter(string paramName, string? value)
+    {
+      if (value == null)
+      {
+        return;
+      }
+      foreach (char c in value)
+      {
+        if (c <= 0x20 || c == 0x7f || c == '?' || c == '#' || c == '&' || c == '\\' || c == '{' || c == '}')
+        {
+          throw new ArgumentException($"Invalid URL path parameter '{paramName}': contains disallowed character.");
+        }
+      }
+      string lower = value.ToLowerInvariant();
+      if (lower.Contains("%2f")
+          || lower.Contains("%5c")
+          || lower.Contains("%3f")
+          || lower.Contains("%23")
+          || lower.Contains("%00")
+          || lower.Contains("%25"))
+      {
+        throw new ArgumentException($"Invalid URL path parameter '{paramName}': contains disallowed percent-encoded sequence.");
+      }
+      foreach (string segment in lower.Split('/'))
+      {
+        int semicolonIdx = segment.IndexOf(';');
+        string baseSegment = (semicolonIdx >= 0 ? segment.Substring(0, semicolonIdx) : segment).Replace("%2e", ".");
+        if (baseSegment == "." || baseSegment == "..")
+        {
+          throw new ArgumentException($"Invalid URL path parameter '{paramName}': path traversal is not allowed.");
+        }
+      }
+    }
+
     internal static string FormatMap(string template, JsonNode? data)
     {
       if (data is not JsonObject jsonObject)
@@ -338,7 +372,9 @@ namespace Google.GenAI
         string placeholder = "{" + key + "}";
         if (template.Contains(placeholder))
         {
-          template = template.Replace(placeholder, field.Value?.GetValue<string>() ?? string.Empty);
+          string value = field.Value?.GetValue<string>() ?? string.Empty;
+          ValidateUrlPathParameter(key, value);
+          template = template.Replace(placeholder, value);
         }
       }
       return template;

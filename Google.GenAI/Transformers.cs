@@ -726,11 +726,17 @@ namespace Google.GenAI
       }
       else if (name.StartsWith("files/"))
       {
-#if NET
-        name = name.Split("files/")[1];
-#else
-        name = name.Split(new[] { "files/" }, StringSplitOptions.None)[1];
-#endif
+        name = name.Substring("files/".Length);
+      }
+
+      if (string.IsNullOrEmpty(name))
+      {
+        throw new ArgumentException($"Invalid file name: {name}");
+      }
+      Common.ValidateUrlPathParameter("file", name);
+      if (name.IndexOf('/') >= 0 || name.IndexOf('%') >= 0 || name.IndexOf(':') >= 0)
+      {
+        throw new ArgumentException($"Invalid file name: {name}");
       }
 
       return name;

@@ -324,5 +324,48 @@ namespace Google.GenAI.Tests
             Assert.IsFalse(Transformers.TIsVertexMaasModel(
                 "projects/my-maas-app/locations/us-central1/publishers/google/models/gemini-embedding-001"));
         }
+
+        [TestMethod]
+        public void TFileName_ValidInputs()
+        {
+            Assert.IsNull(Transformers.TFileName(null));
+            Assert.AreEqual("abc123", Transformers.TFileName("abc123"));
+            Assert.AreEqual("abc123", Transformers.TFileName("files/abc123"));
+            Assert.AreEqual(
+                "abc123",
+                Transformers.TFileName("https://generativelanguage.googleapis.com/v1beta/files/abc123:download?alt=media"));
+        }
+
+        [TestMethod]
+        public void TFileName_RejectsPathTraversalAndInjection()
+        {
+            string[] invalidNames = new[]
+            {
+                "",
+                "files/",
+                "../models",
+                "files/../models",
+                "files/a/b",
+                "a/b",
+                "..",
+                ".",
+                "..;x",
+                "abc?foo=bar",
+                "abc#frag",
+                "abc&foo=bar",
+                "abc%2fdef",
+                "abc%252e",
+                "abc:download",
+                ".. ",
+                "a\rb"
+            };
+
+            foreach (string invalid in invalidNames)
+            {
+                Assert.ThrowsException<ArgumentException>(
+                    () => Transformers.TFileName(invalid),
+                    $"Expected rejection for file name: {invalid}");
+            }
+        }
     }
 }

@@ -15,6 +15,7 @@
  */
 
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
 using System.Collections.Generic;
 using System.Text.Json.Nodes;
 using Google.GenAI;
@@ -399,6 +400,86 @@ namespace Google.GenAI.Tests
             Assert.AreEqual("second", requests[1]["content"]["text"].GetValue<string>());
             Assert.AreEqual(10, requests[0]["embedContentConfig"]["outputDimensionality"].GetValue<int>());
             Assert.AreEqual(10, requests[1]["embedContentConfig"]["outputDimensionality"].GetValue<int>());
+        }
+
+        [TestMethod]
+        public void FormatMap_ValidResourcePaths()
+        {
+            string[] validValues = new[]
+            {
+                "models/gemini-2.5-flash",
+                "projects/p/locations/l/cachedContents/123",
+                "publishers/google/models/textembedding-gecko@003",
+                "fileSearchStores/store-1/media/genai-api/blobref/global::0000:0001::abcd",
+                "team..gemini-3.1-pro",
+                "a$1"
+            };
+
+            foreach (string value in validValues)
+            {
+                var data = new JsonObject { ["name"] = value };
+                Assert.AreEqual(value + ":generateContent", Common.FormatMap("{name}:generateContent", data));
+            }
+        }
+
+        [TestMethod]
+        public void FormatMap_PreservesUnmatchedApiVersionPlaceholder()
+        {
+            var data = new JsonObject { ["file_search_store_name"] = "fileSearchStores/store-1" };
+            Assert.AreEqual(
+                "upload/{api_version}/fileSearchStores/store-1:uploadToFileSearchStore",
+                Common.FormatMap("upload/{api_version}/{file_search_store_name}:uploadToFileSearchStore", data));
+        }
+
+        [TestMethod]
+        public void FormatMap_RejectsPathTraversalAndInjection()
+        {
+            string[] invalidValues = new[]
+            {
+                "../models",
+                "a/../b",
+                "a/..",
+                "..",
+                ".",
+                "./a",
+                "a/.",
+                "..;foo/models",
+                "a/..;v=1/b",
+                "..\\models",
+                ".\\",
+                ".. ",
+                "x/.. ",
+                " ",
+                ".\t.",
+                "a\r\nb",
+                "a\0b",
+                "%2e%2e/models",
+                "%2E%2E/models",
+                ".%2e/models",
+                "%2e./models",
+                "%2e",
+                "..%2fmodels",
+                "..%2Fmodels",
+                "..%5cmodels",
+                "%252e%252e/models",
+                "abc?foo=bar",
+                "abc#frag",
+                "abc&foo=bar",
+                "abc%3fbar",
+                "abc%23bar",
+                "abc%00",
+                "{api_version}",
+                "upload/{api_version}/files",
+                "a{b}c"
+            };
+
+            foreach (string invalid in invalidValues)
+            {
+                var data = new JsonObject { ["file"] = invalid };
+                Assert.ThrowsException<ArgumentException>(
+                    () => Common.FormatMap("files/{file}", data),
+                    $"Expected rejection for input: {invalid}");
+            }
         }
     }
 }
