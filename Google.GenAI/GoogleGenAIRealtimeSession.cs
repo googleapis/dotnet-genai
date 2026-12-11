@@ -920,6 +920,16 @@ public sealed class GoogleGenAIRealtimeSession : IRealtimeClientSession
       };
     }
 
+    // Interim (low-latency) input transcription, updated while the user is still speaking
+    if (serverContent.InterimInputTranscription is { Text: not null } interimInputTranscription)
+    {
+      yield return new InputAudioTranscriptionRealtimeServerMessage(RealtimeServerMessageType.InputAudioTranscriptionDelta)
+      {
+        Transcription = interimInputTranscription.Text,
+        RawRepresentation = rawMessage,
+      };
+    }
+
     // Output transcription
     if (serverContent.OutputTranscription is { Text: not null } outputTranscription)
     {
@@ -930,12 +940,23 @@ public sealed class GoogleGenAIRealtimeSession : IRealtimeClientSession
       };
     }
 
-    // Turn complete or generation complete — reset response tracking and emit ResponseDone
+    // Turn complete or generation complete — reset response tracking and emit ResponseDone.
+    // InteractionStatus is always sent alongside TurnComplete, so it is surfaced via RawRepresentation here.
     if (serverContent.TurnComplete == true || serverContent.GenerationComplete == true)
     {
       _responseInProgress = false;
       yield return new ResponseCreatedRealtimeServerMessage(RealtimeServerMessageType.ResponseDone)
       {
+        RawRepresentation = rawMessage,
+      };
+    }
+    // Waiting for input — the model is idle because it expects the user to continue.
+    // Surfaced as RawContentOnly; skipped when ResponseDone above already carries the raw message.
+    else if (serverContent.WaitingForInput == true)
+    {
+      yield return new RealtimeServerMessage
+      {
+        Type = RealtimeServerMessageType.RawContentOnly,
         RawRepresentation = rawMessage,
       };
     }
