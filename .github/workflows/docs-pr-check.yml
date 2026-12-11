@@ -27,6 +27,10 @@ jobs:
         if: github.repository == 'googleapis/dotnet-genai'
         run: cp README.md index.md
 
+      - name: Build source generators
+        if: github.repository == 'googleapis/dotnet-genai'
+        run: dotnet build Google.GenAI.Interactions.Generators/Google.GenAI.Interactions.Generators.csproj -c Release -p:RestoreLockedMode=true
+
       - name: Generate DocFx metadata
         if: github.repository == 'googleapis/dotnet-genai'
         run: docfx metadata docfx.json
