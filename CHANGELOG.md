@@ -1,5 +1,18 @@
 # Changelog
 
+## Version 2.6.0, released 2026-12-11
+
+
+### New features
+
+* sync Speakeasy OpenAPI generator to v2.973.0 and regenerate SDKs ([9dd31ea](https://github.com/googleapis/dotnet-genai/commit/9dd31ea0fd448e3dacec9ed3d155c61bd0a3209c))
+
+
+### Bug fixes
+
+* bump System.Text.Json from 10.0.8 to 10.0.16 ([ed2c88c](https://github.com/googleapis/dotnet-genai/commit/ed2c88c4de4cc6f70caabb200e8b48bcdf7b6d40))
+* validate URL path parameters in template formatting, Files, and downloadMedia ([094719b](https://github.com/googleapis/dotnet-genai/commit/094719bdd1022db156a2a8c3316d102ebbf91be3))
+
 ## Version 2.5.0, released 2026-12-09
 
 
