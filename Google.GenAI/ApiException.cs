@@ -21,7 +21,7 @@ namespace Google.GenAI
   /// <summary>
   /// Base exception for API errors. Root of the unified error hierarchy: both the
   /// native <see cref="ClientError"/>/<see cref="ServerError"/> tree (model calls)
-  /// and the embedded gaos error tree derive from it, so a single
+  /// and the embedded Interactions error tree derive from it, so a single
   /// <c>catch (ApiException)</c> covers every API error.
   /// </summary>
   public class ApiException : System.Net.Http.HttpRequestException
