@@ -47,6 +47,12 @@ namespace Google.GenAI
     /// </param>
     /// <param name="cancellationToken">The cancellation token to use for the connection.</param>
     /// <returns> <see cref="AsyncSession"/> </returns>
+    /// <exception cref="WebSocketException">
+    /// Thrown when the connection cannot be established. When the application targets .NET 8 or
+    /// later and the server rejects the handshake with an HTTP error status, the
+    /// <see cref="Exception.InnerException"/> is a <see cref="ClientError"/> (4xx) or a
+    /// <see cref="ServerError"/> (5xx) whose <see cref="ApiException.StatusCode"/> is that status.
+    /// </exception>
     public async Task<AsyncSession> ConnectAsync(string model, LiveConnectConfig config, CancellationToken cancellationToken = default)
     {
       var clientWebSocket = new ClientWebSocket();
@@ -55,7 +61,23 @@ namespace Google.GenAI
       {
         await SetRequestHeadersAsync(clientWebSocket, cancellationToken);
         Uri serverUri = GetServerUri();
+#if NET8_0_OR_GREATER
+        // Keep the handshake response so that a rejected connection can report its HTTP status.
+        clientWebSocket.Options.CollectHttpResponseDetails = true;
+        try
+        {
+          await clientWebSocket.ConnectAsync(serverUri, cancellationToken);
+        }
+        catch (WebSocketException e) when (CreateHandshakeError(clientWebSocket.HttpStatusCode, e) is ApiException handshakeError)
+        {
+          // Still throw a WebSocketException so that existing handlers keep catching the failure.
+          throw new WebSocketException(e.WebSocketErrorCode, handshakeError.Message, handshakeError);
+        }
+        // The handshake succeeded, so release the collected response headers.
+        clientWebSocket.HttpResponseHeaders = null;
+#else
         await clientWebSocket.ConnectAsync(serverUri, cancellationToken);
+#endif
         string setupClientMessage = getSetupMessage(model, config);
         byte[] buffer = Encoding.UTF8.GetBytes(setupClientMessage);
 
@@ -74,6 +96,21 @@ namespace Google.GenAI
         }
       }
     }
+
+#if NET8_0_OR_GREATER
+    /// <summary>
+    /// Returns the API error for a handshake that the server answered with an HTTP error status,
+    /// or null when the server did not answer with one.
+    /// </summary>
+    private static ApiException? CreateHandshakeError(System.Net.HttpStatusCode httpStatusCode, WebSocketException cause)
+    {
+      int statusCode = (int)httpStatusCode;
+      string message = $"WebSocket handshake failed with HTTP status code {statusCode} ({httpStatusCode}).";
+      if (statusCode >= 400 && statusCode < 500) return new ClientError(message, statusCode, innerException: cause);
+      if (statusCode >= 500 && statusCode < 600) return new ServerError(message, statusCode, innerException: cause);
+      return null;
+    }
+#endif
 
     internal async Task SetRequestHeadersAsync(ClientWebSocket clientWebSocket, CancellationToken cancellationToken = default)
     {

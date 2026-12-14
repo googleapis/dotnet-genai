@@ -16,9 +16,13 @@
 
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Net;
+using System.Net.Sockets;
 using System.Net.WebSockets;
 using System.Reflection;
+using System.Runtime.Versioning;
+using System.Text;
 using System.Threading.Tasks;
 
 using Google.Apis.Auth.OAuth2;
@@ -154,6 +158,58 @@ namespace Google.GenAI.Tests
       Assert.AreEqual(
           "wss://us-central1-aiplatform.googleapis.com/ws/google.cloud.aiplatform.v1beta1.LlmBidiService/BidiGenerateContent",
           InvokeGetServerUri(client.Live).ToString());
+    }
+
+    // Answers the next connection on the listener with an HTTP response that has the given
+    // status instead of upgrading it to a WebSocket.
+    private static async Task RejectHandshakeAsync(TcpListener listener, int statusCode)
+    {
+      using TcpClient tcpClient = await listener.AcceptTcpClientAsync();
+      using NetworkStream stream = tcpClient.GetStream();
+      using var reader = new StreamReader(stream, Encoding.ASCII);
+      while (!string.IsNullOrEmpty(await reader.ReadLineAsync()))
+      {
+        // Read the request headers up to the blank line that ends them.
+      }
+      byte[] response = Encoding.ASCII.GetBytes(
+          $"HTTP/1.1 {statusCode} Rejected\r\nContent-Length: 0\r\nConnection: close\r\n\r\n");
+      await stream.WriteAsync(response, 0, response.Length);
+    }
+
+    [DataTestMethod]
+    [DataRow(429, typeof(ClientError))]
+    [DataRow(503, typeof(ServerError))]
+    public async Task ConnectAsync_HandshakeRejected_ReportsHttpStatus(int statusCode, System.Type expectedErrorType)
+    {
+      var listener = new TcpListener(IPAddress.Loopback, 0);
+      listener.Start();
+      try
+      {
+        int port = ((IPEndPoint)listener.LocalEndpoint).Port;
+        Task serverTask = RejectHandshakeAsync(listener, statusCode);
+        using var client = new Client(vertexAI: false, apiKey: "test-api-key", httpOptions: new HttpOptions { BaseUrl = $"http://127.0.0.1:{port}" });
+
+        var exception = await Assert.ThrowsExceptionAsync<WebSocketException>(
+            () => client.Live.ConnectAsync("test-model", new LiveConnectConfig()));
+        await serverTask;
+
+        // The netstandard2.0 build cannot read the handshake response, so it reports no status.
+        string? sdkFramework = typeof(Live).Assembly.GetCustomAttribute<TargetFrameworkAttribute>()?.FrameworkName;
+        if (sdkFramework == ".NETStandard,Version=v2.0")
+        {
+          Assert.IsNotInstanceOfType(exception.InnerException, typeof(ApiException));
+          return;
+        }
+
+        Assert.IsInstanceOfType(exception.InnerException, expectedErrorType);
+        var apiException = (ApiException)exception.InnerException!;
+        Assert.AreEqual(statusCode, apiException.StatusCode);
+        Assert.IsInstanceOfType(apiException.InnerException, typeof(WebSocketException));
+      }
+      finally
+      {
+        listener.Stop();
+      }
     }
   }
 }
