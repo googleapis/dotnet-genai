@@ -196,7 +196,7 @@ Use <a class="xref" href="Google.GenAI.Live.html#Google_GenAI_Live_ConnectAsync_
 
   <h3 id="Google_GenAI_Live_ConnectAsync_System_String_Google_GenAI_Types_LiveConnectConfig_System_Threading_CancellationToken_" data-uid="Google.GenAI.Live.ConnectAsync(System.String,Google.GenAI.Types.LiveConnectConfig,System.Threading.CancellationToken)">
     <span dir="auto">ConnectAsync(string, LiveConnectConfig, CancellationToken)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Live.cs/#L50"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Live.cs/#L56"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Establishes a websocket connection to the specified model with the given configuration.</p>
@@ -234,6 +234,15 @@ Use <a class="xref" href="Google.GenAI.Live.html#Google_GenAI_Live_ConnectAsync_
 
 
 
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.websockets.websocketexception">WebSocketException</a></dt>
+    <dd><p>Thrown when the connection cannot be established. When the application targets .NET 8 or
+later and the server rejects the handshake with an HTTP error status, the
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="Google.GenAI.ClientError.html">ClientError</a> (4xx) or a
+<a class="xref" href="Google.GenAI.ServerError.html">ServerError</a> (5xx) whose <a class="xref" href="Google.GenAI.ApiException.html#Google_GenAI_ApiException_StatusCode">StatusCode</a> is that status.</p>
+</dd>
+  </dl>
 
 
 
