@@ -71,6 +71,7 @@ namespace Google.GenAI.Interactions.Models.Interactions
         public static readonly Model GeminiRoboticsEr16Preview = new Model("gemini-robotics-er-1.6-preview");
         public static readonly Model GeminiRoboticsEr2Preview = new Model("gemini-robotics-er-2-preview");
         public static readonly Model Lyria35 = new Model("lyria-3.5");
+        public static readonly Model Lyria4 = new Model("lyria-4");
         public static readonly Model GeminiOmni12Flash = new Model("gemini-omni-1.2-flash");
         public static readonly Model GeminiOmni11Flash = new Model("gemini-omni-1.1-flash");
         public static readonly Model GeminiOmniFlashPreview = new Model("gemini-omni-flash-preview");
@@ -114,6 +115,7 @@ namespace Google.GenAI.Interactions.Models.Interactions
                 ["gemini-robotics-er-1.6-preview"] = GeminiRoboticsEr16Preview,
                 ["gemini-robotics-er-2-preview"] = GeminiRoboticsEr2Preview,
                 ["lyria-3.5"] = Lyria35,
+                ["lyria-4"] = Lyria4,
                 ["gemini-omni-1.2-flash"] = GeminiOmni12Flash,
                 ["gemini-omni-1.1-flash"] = GeminiOmni11Flash,
                 ["gemini-omni-flash-preview"] = GeminiOmniFlashPreview
