@@ -756,7 +756,6 @@ internal static class JsonOptions
             [typeof(global::Google.GenAI.Interactions.Models.Interactions.Interaction)] = new[] {
                 ("agent", false),
                 ("agent_config", false),
-                ("cache_control", false),
                 ("cached_content", false),
                 ("continuation_ids", false),
                 ("continuation_token", false),
@@ -876,9 +875,6 @@ internal static class JsonOptions
                 ("task", false),
             },
 #pragma warning restore 0618
-            [typeof(global::Google.GenAI.Interactions.Models.Interactions.RequestCacheControl)] = new[] {
-                ("mode", true),
-            },
             [typeof(global::Google.GenAI.Interactions.Models.Interactions.CodeMenderAgentConfig)] = new[] {
                 ("find_request", false),
                 ("fix_request", false),
@@ -951,6 +947,9 @@ internal static class JsonOptions
                 ("system_instruction", false),
                 ("tools", false),
                 ("webhook_config", false),
+            },
+            [typeof(global::Google.GenAI.Interactions.Models.Interactions.RequestCacheControl)] = new[] {
+                ("mode", true),
             },
             [typeof(global::Google.GenAI.Interactions.Models.Agents.AgentListResponse)] = new[] {
                 ("agents", false),

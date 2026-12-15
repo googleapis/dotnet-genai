@@ -69,15 +69,6 @@ namespace Google.GenAI.Interactions.Models.Interactions
         }
 
         /// <summary>
-        /// Input only. Request-level prefix caching controls for this turn. When omitted, the<br/>
-        /// project or platform default applies. Not stored or inherited across<br/>
-        /// `previous_interaction_id` turns.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("cache_control")]
-        [global::System.Text.Json.Serialization.JsonIgnore(Condition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
-        public global::Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl? CacheControl { get; set; }
-
-        /// <summary>
         /// The name of the cached content used as context to serve the prediction. Note: only used in explicit caching, where users can have control over caching (e.g. what content to cache) and enjoy guaranteed cost savings. Format: cachedContents/{cachedContent}
         /// </summary>
         [global::System.Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible")]

@@ -232,8 +232,6 @@ namespace Google.GenAI.Interactions.Utils.Json;
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.StepStart), TypeInfoPropertyName = "InteractionsStepStart")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.StepStop), TypeInfoPropertyName = "InteractionsStepStop")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.InteractionAgentConfig), TypeInfoPropertyName = "InteractionsInteractionAgentConfig")]
-[JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlEnum), TypeInfoPropertyName = "InteractionsInteractionCacheControlEnum")]
-[JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl), TypeInfoPropertyName = "InteractionsInteractionCacheControl")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.InteractionEnvironment), TypeInfoPropertyName = "InteractionsInteractionEnvironment")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.InteractionResponseFormat), TypeInfoPropertyName = "InteractionsInteractionResponseFormat")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.InteractionStatus), TypeInfoPropertyName = "InteractionsInteractionStatus")]
@@ -286,8 +284,6 @@ namespace Google.GenAI.Interactions.Utils.Json;
 #pragma warning disable 0618
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.ImageConfig), TypeInfoPropertyName = "InteractionsImageConfig")]
 #pragma warning restore 0618
-[JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.RequestCacheControlMode), TypeInfoPropertyName = "InteractionsRequestCacheControlMode")]
-[JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.RequestCacheControl), TypeInfoPropertyName = "InteractionsRequestCacheControl")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.CodeMenderAgentConfig), TypeInfoPropertyName = "InteractionsCodeMenderAgentConfig")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.SessionConfig), TypeInfoPropertyName = "InteractionsSessionConfig")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.FixRequest), TypeInfoPropertyName = "InteractionsFixRequest")]
@@ -307,6 +303,8 @@ namespace Google.GenAI.Interactions.Utils.Json;
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.CreateModelInteractionEnvironment), TypeInfoPropertyName = "InteractionsCreateModelInteractionEnvironment")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.CreateModelInteractionResponseFormat), TypeInfoPropertyName = "InteractionsCreateModelInteractionResponseFormat")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction), TypeInfoPropertyName = "InteractionsCreateModelInteraction")]
+[JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.RequestCacheControlMode), TypeInfoPropertyName = "InteractionsRequestCacheControlMode")]
+[JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Interactions.RequestCacheControl), TypeInfoPropertyName = "InteractionsRequestCacheControl")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Agents.AgentListResponse), TypeInfoPropertyName = "AgentsAgentListResponse")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Agents.Agent), TypeInfoPropertyName = "AgentsAgent")]
 [JsonSerializable(typeof(global::Google.GenAI.Interactions.Models.Agents.AgentTool), TypeInfoPropertyName = "AgentsAgentTool")]
