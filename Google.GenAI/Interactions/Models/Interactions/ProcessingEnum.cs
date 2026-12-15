@@ -33,11 +33,13 @@ namespace Google.GenAI.Interactions.Models.Interactions
     {
         public static readonly ProcessingEnum Static = new ProcessingEnum("static");
         public static readonly ProcessingEnum Agentic = new ProcessingEnum("agentic");
+        public static readonly ProcessingEnum Auto = new ProcessingEnum("auto");
 
         private static readonly Dictionary<string, ProcessingEnum> _knownValues =
             new Dictionary<string, ProcessingEnum>() {
                 ["static"] = Static,
-                ["agentic"] = Agentic
+                ["agentic"] = Agentic,
+                ["auto"] = Auto
             };
 
         private ProcessingEnum(string value)
