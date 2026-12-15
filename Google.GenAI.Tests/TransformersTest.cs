@@ -367,5 +367,49 @@ namespace Google.GenAI.Tests
                     $"Expected rejection for file name: {invalid}");
             }
         }
+
+        [TestMethod]
+        public void TLiveSpeechConfig_MultiSpeakerVoiceConfig_ReturnsSpeechConfig()
+        {
+            var speechConfig = new SpeechConfig
+            {
+                MultiSpeakerVoiceConfig = new MultiSpeakerVoiceConfig
+                {
+                    SpeakerVoiceConfigs = new List<SpeakerVoiceConfig>
+                    {
+                        new SpeakerVoiceConfig
+                        {
+                            Speaker = "Alice",
+                            VoiceConfig = new VoiceConfig
+                            {
+                                PrebuiltVoiceConfig = new PrebuiltVoiceConfig { VoiceName = "kore" }
+                            }
+                        },
+                        new SpeakerVoiceConfig
+                        {
+                            Speaker = "Bob",
+                            VoiceConfig = new VoiceConfig
+                            {
+                                PrebuiltVoiceConfig = new PrebuiltVoiceConfig { VoiceName = "puck" }
+                            }
+                        }
+                    }
+                }
+            };
+
+            var result = Transformers.TLiveSpeechConfig(speechConfig);
+            Assert.IsNotNull(result);
+            Assert.IsNotNull(result.MultiSpeakerVoiceConfig);
+            Assert.AreEqual(2, result.MultiSpeakerVoiceConfig.SpeakerVoiceConfigs?.Count);
+            Assert.AreEqual("Alice", result.MultiSpeakerVoiceConfig.SpeakerVoiceConfigs?[0].Speaker);
+            Assert.AreEqual("puck", result.MultiSpeakerVoiceConfig.SpeakerVoiceConfigs?[1].VoiceConfig?.PrebuiltVoiceConfig?.VoiceName);
+
+            var jsonNode = JsonNode.Parse(
+                "{\"multiSpeakerVoiceConfig\":{\"speakerVoiceConfigs\":[{\"speaker\":\"Alice\",\"voiceConfig\":{\"prebuiltVoiceConfig\":{\"voiceName\":\"kore\"}}}]}}");
+            var fromJson = Transformers.TLiveSpeechConfig(jsonNode!);
+            Assert.IsNotNull(fromJson);
+            Assert.AreEqual("Alice", fromJson.MultiSpeakerVoiceConfig?.SpeakerVoiceConfigs?[0].Speaker);
+            Assert.AreEqual("kore", fromJson.MultiSpeakerVoiceConfig?.SpeakerVoiceConfigs?[0].VoiceConfig?.PrebuiltVoiceConfig?.VoiceName);
+        }
     }
 }

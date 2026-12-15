@@ -881,12 +881,11 @@ namespace Google.GenAI
     }
 
     /// <summary>
-    /// Transforms a SpeechConfig object for the live API, validating it.
+    /// Transforms a SpeechConfig object for the live API.
     /// </summary>
     /// <param name="origin">The object to transform, can be a SpeechConfig or a JsonNode.</param>
     /// <returns>The transformed SpeechConfig.</returns>
     /// <exception cref="ArgumentException">If the object is not a supported type.</exception>
-    /// <exception cref="NotSupportedException">If multiSpeakerVoiceConfig is present (as it's not supported in the live API).</exception>
     internal static SpeechConfig? TLiveSpeechConfig(object origin)
     {
       SpeechConfig? speechConfig;
@@ -905,11 +904,6 @@ namespace Google.GenAI
       else
       {
         throw new ArgumentException($"Unsupported speechConfig type: {origin.GetType()}");
-      }
-
-      if (speechConfig?.MultiSpeakerVoiceConfig != null)
-      {
-        throw new NotSupportedException("multiSpeakerVoiceConfig parameter is not supported in the live API.");
       }
 
       return speechConfig;
