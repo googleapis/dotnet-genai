@@ -172,11 +172,13 @@
 
   <h3 id="Google_GenAI_Types_ThinkingConfig_IncludeThoughts" data-uid="Google.GenAI.Types.ThinkingConfig.IncludeThoughts">
     <span dir="auto">IncludeThoughts</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L34"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L36"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Indicates whether to include thoughts in the response. If true, thoughts are returned only
-if the model supports thought and thoughts are available.</p>
+  <div class="markdown level1 summary"><p>Optional. If true, the model will include its thoughts in the response. &quot;Thoughts&quot; are the
+intermediate steps the model takes to arrive at the final response. They can provide
+insights into the model's reasoning process and help with debugging. If this is true,
+thoughts are returned only when available.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -207,7 +209,7 @@ public bool? IncludeThoughts { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ThinkingConfig_ThinkingBudget" data-uid="Google.GenAI.Types.ThinkingConfig.ThinkingBudget">
     <span dir="auto">ThinkingBudget</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L42"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L44"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Indicates the thinking budget in tokens. 0 is DISABLED. -1 is AUTOMATIC. The default values
@@ -242,7 +244,7 @@ public int? ThinkingBudget { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ThinkingConfig_ThinkingLevel" data-uid="Google.GenAI.Types.ThinkingConfig.ThinkingLevel">
     <span dir="auto">ThinkingLevel</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L52"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Optional. The number of thoughts tokens that the model should generate.</p>
@@ -280,7 +282,7 @@ public ThinkingLevel? ThinkingLevel { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_ThinkingConfig_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.ThinkingConfig.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
     <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L65"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/ThinkingConfig.cs/#L67"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a ThinkingConfig object.</p>

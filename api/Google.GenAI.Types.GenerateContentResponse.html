@@ -200,7 +200,7 @@ public List&lt;Candidate&gt;? Candidates { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_CodeExecutionResult" data-uid="Google.GenAI.Types.GenerateContentResponse.CodeExecutionResult">
     <span dir="auto">CodeExecutionResult</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L166"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L167"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the code execution result output from the first candidate's first result part.
@@ -233,10 +233,11 @@ Returns null if no code execution result parts are present.</p>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_CreateTime" data-uid="Google.GenAI.Types.GenerateContentResponse.CreateTime">
     <span dir="auto">CreateTime</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L50"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L51"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Timestamp when the request is made to the server.</p>
+  <div class="markdown level1 summary"><p>Output only. Timestamp when the request is made to the server. This field is not supported
+in Gemini API.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -267,7 +268,7 @@ public DateTime? CreateTime { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_ExecutableCode" data-uid="Google.GenAI.Types.GenerateContentResponse.ExecutableCode">
     <span dir="auto">ExecutableCode</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L159"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L160"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the executable code string from the first candidate's first executable code part.
@@ -300,7 +301,7 @@ Returns null if no executable code parts are present.</p>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_FunctionCalls" data-uid="Google.GenAI.Types.GenerateContentResponse.FunctionCalls">
     <span dir="auto">FunctionCalls</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L147"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L148"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the list of function calls from the first candidate.
@@ -333,7 +334,7 @@ Returns null if no function call parts are present.</p>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_InitialPromptTokenCount" data-uid="Google.GenAI.Types.GenerateContentResponse.InitialPromptTokenCount">
     <span dir="auto">InitialPromptTokenCount</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L179"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the prompt token count from the initial request prior to any continuation hops.</p>
@@ -366,11 +367,11 @@ public int? InitialPromptTokenCount { get; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_ModelStatus" data-uid="Google.GenAI.Types.GenerateContentResponse.ModelStatus">
     <span dir="auto">ModelStatus</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L104"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L105"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Output only. The current model status of this model. This field is not supported in Vertex
-AI.</p>
+  <div class="markdown level1 summary"><p>Output only. The current model status of this model. This field is not supported in Gemini
+platform.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -401,7 +402,7 @@ public ModelStatus? ModelStatus { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_ModelVersion" data-uid="Google.GenAI.Types.GenerateContentResponse.ModelVersion">
     <span dir="auto">ModelVersion</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L60"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L61"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. The model version used to generate the response.</p>
@@ -435,7 +436,7 @@ public string? ModelVersion { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_Parts" data-uid="Google.GenAI.Types.GenerateContentResponse.Parts">
     <span dir="auto">Parts</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L173"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L174"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the parts from the first candidate's content.
@@ -468,7 +469,7 @@ Returns null if there are no candidates or no content.</p>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_PromptFeedback" data-uid="Google.GenAI.Types.GenerateContentResponse.PromptFeedback">
     <span dir="auto">PromptFeedback</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L72"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L73"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Content filter results for a prompt sent in the request. Note: Sent only in the
@@ -504,7 +505,7 @@ public GenerateContentResponsePromptFeedback? PromptFeedback { get; set; }</code
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_ResponseId" data-uid="Google.GenAI.Types.GenerateContentResponse.ResponseId">
     <span dir="auto">ResponseId</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L83"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L84"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. response_id is used to identify each response. It is the encoding of the
@@ -573,7 +574,7 @@ public HttpResponse? SdkHttpResponse { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_Text" data-uid="Google.GenAI.Types.GenerateContentResponse.Text">
     <span dir="auto">Text</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L133"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L134"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns the concatenation of all text parts from the first candidate.
@@ -606,7 +607,7 @@ Non-text parts are ignored. Returns null if no text parts are present.</p>
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_UsageMetadata" data-uid="Google.GenAI.Types.GenerateContentResponse.UsageMetadata">
     <span dir="auto">UsageMetadata</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L93"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L94"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Usage metadata about the response(s).</p>
@@ -644,7 +645,7 @@ public GenerateContentResponseUsageMetadata? UsageMetadata { get; set; }</code><
 
   <h3 id="Google_GenAI_Types_GenerateContentResponse_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.GenerateContentResponse.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
     <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L118"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/GenerateContentResponse.cs/#L119"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a GenerateContentResponse object.</p>

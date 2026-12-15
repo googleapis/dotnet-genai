@@ -235,10 +235,12 @@ public ReplicatedVoiceConfig? ReplicatedVoiceConfig { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_VoiceConfig_Voice" data-uid="Google.GenAI.Types.VoiceConfig.Voice">
     <span dir="auto">Voice</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/VoiceConfig.cs/#L51"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/VoiceConfig.cs/#L53"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>The speaker identifier for synthesis.</p>
+  <div class="markdown level1 summary"><p>Optional. The speaker identifier for synthesis. Supported formats: * Speaker name for
+prebuilt voices (for example, <code>Orus</code> or <code>Kore</code>). * Voice ID for stored voices (for example,
+<code>voice_xxx</code>). * Voice replication key (for example, <code>voicekey_xxx</code>).</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -273,7 +275,7 @@ public string? Voice { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Types_VoiceConfig_FromJson_System_String_System_Text_Json_JsonSerializerOptions_" data-uid="Google.GenAI.Types.VoiceConfig.FromJson(System.String,System.Text.Json.JsonSerializerOptions)">
     <span dir="auto">FromJson(string, JsonSerializerOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/VoiceConfig.cs/#L64"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/VoiceConfig.cs/#L66"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Deserializes a JSON string to a VoiceConfig object.</p>

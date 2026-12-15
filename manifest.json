@@ -557,7 +557,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.AudioMetadata",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"1\">Metadata describes the input audio content.  Set this in <code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"1\">Part.audio_metadata</code> or\n<code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"2\">FunctionResponsePart.audio_metadata</code> when <code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"2\">inline_data</code> or <code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"2\">file_data</code> contains audio to\nconfigure static audio preprocessing.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"1\">Metadata describes the input audio content. Set this in <code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"1\">Part.audio_metadata</code> or\n<code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"2\">FunctionResponsePart.audio_metadata</code> when <code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"2\">inline_data</code> or <code sourcefile=\"api/Google.GenAI.Types.AudioMetadata.yml\" sourcestartlinenumber=\"2\">file_data</code> contains audio to\nconfigure static audio preprocessing.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1047,7 +1047,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.Checkpoint",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.Checkpoint.yml\" sourcestartlinenumber=\"1\">Describes the machine learning model version checkpoint.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.Checkpoint.yml\" sourcestartlinenumber=\"1\">Describes the machine learning model version checkpoint. This data type is not supported in\nGemini API.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -2293,7 +2293,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.FileSearch",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.FileSearch.yml\" sourcestartlinenumber=\"1\">The FileSearch tool that retrieves knowledge from Semantic Retrieval corpora. Files are\nimported to Semantic Retrieval corpora using the ImportFile API. This data type is not\nsupported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.FileSearch.yml\" sourcestartlinenumber=\"1\">The FileSearch tool that retrieves knowledge from Semantic Retrieval corpora. Files are\nimported to Semantic Retrieval corpora using the ImportFile API. This data type is not\nsupported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -3091,7 +3091,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.GroundingChunkCustomMetadata",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.GroundingChunkCustomMetadata.yml\" sourcestartlinenumber=\"1\">User provided metadata about the GroundingFact. This data type is not supported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.GroundingChunkCustomMetadata.yml\" sourcestartlinenumber=\"1\">User provided metadata about the GroundingFact. This data type is not supported in Gemini\nplatform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -3203,7 +3203,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.GroundingChunkStringList",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.GroundingChunkStringList.yml\" sourcestartlinenumber=\"1\">A list of string values. This data type is not supported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.GroundingChunkStringList.yml\" sourcestartlinenumber=\"1\">A list of string values. This data type is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -4001,7 +4001,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ListCachedContentsResponse",
-      "Summary": null
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ListCachedContentsResponse.yml\" sourcestartlinenumber=\"1\">Response for caches.list method.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -4505,7 +4505,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.McpServer",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.McpServer.yml\" sourcestartlinenumber=\"1\">A MCPServer is a server that can be called by the model to perform actions. It is a server\nthat implements the MCP protocol. This data type is not supported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.McpServer.yml\" sourcestartlinenumber=\"1\">A MCPServer is a server that can be called by the model to perform actions. It is a server\nthat implements the MCP protocol. This data type is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -4687,7 +4687,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ModelStage",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ModelStage.yml\" sourcestartlinenumber=\"1\">The stage of the underlying model. This enum is not supported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ModelStage.yml\" sourcestartlinenumber=\"1\">The stage of the underlying model. This enum is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -4715,7 +4715,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.ModelStatus",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ModelStatus.yml\" sourcestartlinenumber=\"1\">The status of the underlying model. This is used to indicate the stage of the underlying model\nand the retirement time if applicable. This data type is not supported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.ModelStatus.yml\" sourcestartlinenumber=\"1\">The status of the underlying model. This is used to indicate the stage of the underlying model\nand the retirement time if applicable. This data type is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6199,7 +6199,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.SpreadsheetMetadata",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"1\">Metadata describes the input spreadsheet content.  Set this in <code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"1\">Part.spreadsheet_metadata</code> or\n<code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"2\">FunctionResponsePart.spreadsheet_metadata</code> when <code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"2\">inline_data</code> or <code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"2\">file_data</code> contains a\nspreadsheet to configure static spreadsheet preprocessing.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"1\">Metadata describes the input spreadsheet content. Set this in <code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"1\">Part.spreadsheet_metadata</code> or\n<code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"2\">FunctionResponsePart.spreadsheet_metadata</code> when <code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"2\">inline_data</code> or <code sourcefile=\"api/Google.GenAI.Types.SpreadsheetMetadata.yml\" sourcestartlinenumber=\"2\">file_data</code> contains a\nspreadsheet to configure static spreadsheet preprocessing.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6269,7 +6269,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.StreamableHttpTransport",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.StreamableHttpTransport.yml\" sourcestartlinenumber=\"1\">A transport that can stream HTTP requests and responses. This data type is not supported in\nVertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.StreamableHttpTransport.yml\" sourcestartlinenumber=\"1\">A transport that can stream HTTP requests and responses. This data type is not supported in\nGemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6759,7 +6759,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.TunedModelCheckpoint",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.TunedModelCheckpoint.yml\" sourcestartlinenumber=\"1\">TunedModelCheckpoint for the Tuned Model of a Tuning Job.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.TunedModelCheckpoint.yml\" sourcestartlinenumber=\"1\">TunedModelCheckpoint for the Tuned Model of a Tuning Job. This data type is not supported in\nGemini API.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6815,7 +6815,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.TuningExample",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.TuningExample.yml\" sourcestartlinenumber=\"1\">A single example for tuning. This data type is not supported in Vertex AI.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.TuningExample.yml\" sourcestartlinenumber=\"1\">A single example for tuning. This data type is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",

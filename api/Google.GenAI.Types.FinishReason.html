@@ -152,7 +152,7 @@ public readonly record struct FinishReason : IEquatable&lt;FinishReason&gt;</cod
 
   <h3 id="Google_GenAI_Types_FinishReason_AllValues" data-uid="Google.GenAI.Types.FinishReason.AllValues">
     <span dir="auto">AllValues</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L170"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L172"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -216,7 +216,7 @@ blocklist.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_Continuation" data-uid="Google.GenAI.Types.FinishReason.Continuation">
     <span dir="auto">Continuation</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L162"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L164"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Token generation was stopped because the response reached the per-request token limit, but
@@ -250,10 +250,11 @@ using the returned <code>continuation_token</code>.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_Escalation" data-uid="Google.GenAI.Types.FinishReason.Escalation">
     <span dir="auto">Escalation</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L149"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L150"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><p>Request was filtered by an escalation rule. This enum value is not supported in Vertex AI.</p>
+  <div class="markdown level1 summary"><p>Request was filtered by an escalation rule. This enum value is not supported in Gemini
+platform.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -446,7 +447,7 @@ using the returned <code>continuation_token</code>.</p>
   </h3>
 
   <div class="markdown level1 summary"><p>The response candidate content was flagged for using an unsupported language. This enum
-value is not supported in Vertex AI.</p>
+value is not supported in Gemini platform.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -576,7 +577,7 @@ parameter.</p>
   </h3>
 
   <div class="markdown level1 summary"><p>Request has at least one thought signature missing. This enum value is not supported in
-Vertex AI.</p>
+Gemini platform.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -605,7 +606,7 @@ Vertex AI.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_ModelArmor" data-uid="Google.GenAI.Types.FinishReason.ModelArmor">
     <span dir="auto">ModelArmor</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L168"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L170"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The model response was blocked by Model Armor. This enum value is not supported in Gemini
@@ -734,11 +735,12 @@ API.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_PupLimitedDisabled" data-uid="Google.GenAI.Types.FinishReason.PupLimitedDisabled">
     <span dir="auto">PupLimitedDisabled</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L155"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L157"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Indicates that token generation stopped because the user account is limited or disabled due
-to Prohibited Use Policy (PUP) violations. This enum value is not supported in Vertex AI.</p>
+to Prohibited Use Policy (PUP) violations. This enum value is not supported in Gemini
+platform.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -999,7 +1001,7 @@ declaration.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_Equals_Google_GenAI_Types_FinishReason_" data-uid="Google.GenAI.Types.FinishReason.Equals(Google.GenAI.Types.FinishReason)">
     <span dir="auto">Equals(FinishReason)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L215"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L217"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1035,7 +1037,7 @@ declaration.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_FromString_System_String_" data-uid="Google.GenAI.Types.FinishReason.FromString(System.String)">
     <span dir="auto">FromString(string)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L197"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L199"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1071,7 +1073,7 @@ declaration.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_GetHashCode" data-uid="Google.GenAI.Types.FinishReason.GetHashCode">
     <span dir="auto">GetHashCode()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L217"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L219"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1102,7 +1104,7 @@ declaration.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_ToString" data-uid="Google.GenAI.Types.FinishReason.ToString">
     <span dir="auto">ToString()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L211"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L213"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1137,7 +1139,7 @@ declaration.</p>
 
   <h3 id="Google_GenAI_Types_FinishReason_op_Implicit_System_String__Google_GenAI_Types_FinishReason" data-uid="Google.GenAI.Types.FinishReason.op_Implicit(System.String)~Google.GenAI.Types.FinishReason">
     <span dir="auto">implicit operator FinishReason(string)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L213"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/types/FinishReason.cs/#L215"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
