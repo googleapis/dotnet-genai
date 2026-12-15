@@ -1,0 +1,22 @@
+apiRules:
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.Hooks(\.|$)
+    type: Namespace
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.Utils(\.|$)
+    type: Namespace
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.Models\.Components(\.|$)
+    type: Namespace
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.Models\.(Credentials|Decisions|Voices)(\.|$)
+    type: Namespace
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.(GenAI|IGenAI|SDKConfig|SDKConfiguration|Internal|IInternal|Credentials|ICredentials|Decisions|IDecisions|Voices|IVoices)(\.|$)
+    type: Type
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.Models\..*(Converter|ConverterFactory|OpenEnumConverter)$
+    type: Type
+- exclude:
+    uidRegex: ^Google\.GenAI\.Interactions\.Models\.Requests\.((Create|Get|List|Update|Delete)(Credential|Credentials|Decision|Voice|Voices)|StartEnvironmentFileUpload)(Request|Response|Options)(\.|$)
+    type: Type
