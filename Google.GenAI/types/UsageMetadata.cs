@@ -142,7 +142,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Output only. Service tier of the request. This field is not supported in Vertex AI.
+    /// Output only. Service tier of the request. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("serviceTier")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

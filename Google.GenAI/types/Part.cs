@@ -170,7 +170,7 @@ namespace Google.GenAI.Types {
     /// Custom metadata associated with the Part. Agents using genai.Part as content representation
     /// may need to keep track of the additional information. For example it can be name of a
     /// file/source from which the Part originates or a way to multiplex multiple Part streams. This
-    /// field is not supported in Vertex AI.
+    /// field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("partMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -202,8 +202,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Extra metadata associated with the part for speech synthesis, such as speaker and style.
-    /// Only valid when `Part.data` is set to `text`.
+    /// Optional. Turn-level metadata for speech generation, such as speaker and style. May be set
+    /// alongside `text` to attach speaker and style information to a text part.
     /// </summary>
     [JsonPropertyName("speechMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -213,8 +213,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Document metadata. The metadata should only be specified while the document data is
-    /// presented in inline_data or file_data.
+    /// Optional. Document metadata. The metadata should only be specified while the document data
+    /// is presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("documentMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -224,8 +224,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Spreadsheet metadata. The metadata should only be specified while the spreadsheet data is
-    /// presented in inline_data or file_data.
+    /// Optional. Spreadsheet metadata. The metadata should only be specified while the spreadsheet
+    /// data is presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("spreadsheetMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -235,8 +235,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Audio metadata. The metadata should only be specified while the audio data is presented in
-    /// inline_data or file_data.
+    /// Optional. Audio metadata. The metadata should only be specified while the audio data is
+    /// presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("audioMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

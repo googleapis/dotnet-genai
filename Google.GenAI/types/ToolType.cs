@@ -59,7 +59,8 @@ namespace Google.GenAI.Types {
     public static ToolType GoogleMaps { get; } = new("GOOGLE_MAPS");
 
     /// <summary>
-    /// File search tool, maps to Tool.file_search. This enum value is not supported in Vertex AI.
+    /// File search tool, maps to Tool.file_search. This enum value is not supported in Gemini
+    /// platform.
     /// </summary>
     public static ToolType FileSearch { get; } = new("FILE_SEARCH");
 

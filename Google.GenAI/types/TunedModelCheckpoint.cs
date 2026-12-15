@@ -23,7 +23,8 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// TunedModelCheckpoint for the Tuned Model of a Tuning Job.
+  /// TunedModelCheckpoint for the Tuned Model of a Tuning Job. This data type is not supported in
+  /// Gemini API.
   /// </summary>
 
   public record TunedModelCheckpoint {

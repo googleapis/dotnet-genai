@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// A list of string values. This data type is not supported in Vertex AI.
+  /// A list of string values. This data type is not supported in Gemini platform.
   /// </summary>
 
   public record GroundingChunkStringList {

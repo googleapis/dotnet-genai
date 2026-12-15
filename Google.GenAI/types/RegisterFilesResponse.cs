@@ -35,7 +35,7 @@ namespace Google.GenAI.Types {
     public HttpResponse ? SdkHttpResponse { get; set; }
 
     /// <summary>
-    /// The registered files.
+    /// The registered files to be used when calling GenerateContent.
     /// </summary>
     [JsonPropertyName("files")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

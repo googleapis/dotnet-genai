@@ -22,7 +22,7 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// The stage of the underlying model. This enum is not supported in Vertex AI.
+  /// The stage of the underlying model. This enum is not supported in Gemini platform.
   /// </summary>
 
   [JsonConverter(typeof(ModelStageConverter))]

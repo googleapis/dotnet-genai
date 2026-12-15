@@ -45,7 +45,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Describes the reason the model stopped generating tokens.
+    /// Output only. Describes the reason the model stopped generating tokens in more detail. This
+    /// field is returned only when `finish_reason` is set.
     /// </summary>
     [JsonPropertyName("finishMessage")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -55,7 +56,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Number of tokens for this candidate.
+    /// Output only. Token count for this candidate. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("tokenCount")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -65,8 +66,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// The reason why the model stopped generating tokens. If empty, the model has not stopped
-    /// generating the tokens.
+    /// Output only. The reason why the model stopped generating tokens. If empty, the model has not
+    /// stopped generating.
     /// </summary>
     [JsonPropertyName("finishReason")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

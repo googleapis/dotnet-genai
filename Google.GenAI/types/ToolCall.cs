@@ -59,7 +59,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Optional. The name of the tool that was called. This field is not supported in Vertex AI.
+    /// Optional. The name of the tool that was called. This field is not supported in Gemini
+    /// platform.
     /// </summary>
     [JsonPropertyName("toolName")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

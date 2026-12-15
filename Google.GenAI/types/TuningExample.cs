@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// A single example for tuning. This data type is not supported in Vertex AI.
+  /// A single example for tuning. This data type is not supported in Gemini platform.
   /// </summary>
 
   public record TuningExample {

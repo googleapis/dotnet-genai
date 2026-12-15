@@ -45,7 +45,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Timestamp when the request is made to the server.
+    /// Output only. Timestamp when the request is made to the server. This field is not supported
+    /// in Gemini API.
     /// </summary>
     [JsonPropertyName("createTime")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -98,8 +99,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Output only. The current model status of this model. This field is not supported in Vertex
-    /// AI.
+    /// Output only. The current model status of this model. This field is not supported in Gemini
+    /// platform.
     /// </summary>
     [JsonPropertyName("modelStatus")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

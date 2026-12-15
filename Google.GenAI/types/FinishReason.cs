@@ -63,7 +63,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// The response candidate content was flagged for using an unsupported language. This enum
-    /// value is not supported in Vertex AI.
+    /// value is not supported in Gemini platform.
     /// </summary>
     public static FinishReason Language { get; } = new("LANGUAGE");
 
@@ -134,7 +134,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Request has at least one thought signature missing. This enum value is not supported in
-    /// Vertex AI.
+    /// Gemini platform.
     /// </summary>
     public static FinishReason MissingThoughtSignature { get; } = new("MISSING_THOUGHT_SIGNATURE");
 
@@ -144,13 +144,15 @@ namespace Google.GenAI.Types {
     public static FinishReason MalformedResponse { get; } = new("MALFORMED_RESPONSE");
 
     /// <summary>
-    /// Request was filtered by an escalation rule. This enum value is not supported in Vertex AI.
+    /// Request was filtered by an escalation rule. This enum value is not supported in Gemini
+    /// platform.
     /// </summary>
     public static FinishReason Escalation { get; } = new("ESCALATION");
 
     /// <summary>
     /// Indicates that token generation stopped because the user account is limited or disabled due
-    /// to Prohibited Use Policy (PUP) violations. This enum value is not supported in Vertex AI.
+    /// to Prohibited Use Policy (PUP) violations. This enum value is not supported in Gemini
+    /// platform.
     /// </summary>
     public static FinishReason PupLimitedDisabled { get; } = new("PUP_LIMITED_DISABLED");
 

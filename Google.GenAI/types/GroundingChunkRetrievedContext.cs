@@ -82,7 +82,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. User-provided metadata about the retrieved context. This field is not supported in
-    /// Vertex AI.
+    /// Gemini platform.
     /// </summary>
     [JsonPropertyName("customMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -93,7 +93,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. Name of the `FileSearchStore` containing the document. Example:
-    /// `fileSearchStores/123`. This field is not supported in Vertex AI.
+    /// `fileSearchStores/123`. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("fileSearchStore")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -104,7 +104,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. Page number of the retrieved context, if applicable. This field is not supported
-    /// in Vertex AI.
+    /// in Gemini platform.
     /// </summary>
     [JsonPropertyName("pageNumber")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -116,7 +116,7 @@ namespace Google.GenAI.Types {
     /// <summary>
     /// Optional. The media blob resource name for multimodal file search results. Format:
     /// fileSearchStores/{file_search_store_id}/media/{blob_id}. This field is not supported in
-    /// Vertex AI.
+    /// Gemini platform.
     /// </summary>
     [JsonPropertyName("mediaId")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

@@ -24,7 +24,7 @@ using Google.GenAI.Serialization;
 namespace Google.GenAI.Types {
   /// <summary>
   /// A transport that can stream HTTP requests and responses. This data type is not supported in
-  /// Vertex AI.
+  /// Gemini platform.
   /// </summary>
 
   public record StreamableHttpTransport {

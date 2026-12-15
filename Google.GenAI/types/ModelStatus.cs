@@ -24,7 +24,7 @@ using Google.GenAI.Serialization;
 namespace Google.GenAI.Types {
   /// <summary>
   /// The status of the underlying model. This is used to indicate the stage of the underlying model
-  /// and the retirement time if applicable. This data type is not supported in Vertex AI.
+  /// and the retirement time if applicable. This data type is not supported in Gemini platform.
   /// </summary>
 
   public record ModelStatus {

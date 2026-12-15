@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Metadata describes the input spreadsheet content.  Set this in `Part.spreadsheet_metadata` or
+  /// Metadata describes the input spreadsheet content. Set this in `Part.spreadsheet_metadata` or
   /// `FunctionResponsePart.spreadsheet_metadata` when `inline_data` or `file_data` contains a
   /// spreadsheet to configure static spreadsheet preprocessing.
   /// </summary>
@@ -49,8 +49,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Content layers to return. If empty, defaults to [DATA, FORMULAS] when SpreadsheetMetadata is
-    /// set.
+    /// Optional. Content layers to return. If empty, defaults to [DATA, FORMULAS] when
+    /// SpreadsheetMetadata is set.
     /// </summary>
     [JsonPropertyName("contentLayers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

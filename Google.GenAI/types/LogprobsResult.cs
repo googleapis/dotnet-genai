@@ -52,7 +52,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Sum of log probabilities for all tokens. This field is not supported in Vertex AI.
+    /// Sum of log probabilities for all tokens. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("logProbabilitySum")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

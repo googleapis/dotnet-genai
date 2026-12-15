@@ -22,6 +22,9 @@ using System.Text.Json.Serialization;
 using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
+  /// <summary>
+  /// Response for caches.list method.
+  /// </summary>
 
   public record ListCachedContentsResponse {
     /// <summary>
@@ -32,7 +35,8 @@ namespace Google.GenAI.Types {
     public HttpResponse ? SdkHttpResponse { get; set; }
 
     /// <summary>
-    ///
+    /// A token, which can be sent as `page_token` to retrieve the next page. If this field is
+    /// omitted, there are no subsequent pages.
     /// </summary>
     [JsonPropertyName("nextPageToken")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

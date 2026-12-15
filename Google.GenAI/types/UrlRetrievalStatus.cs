@@ -56,7 +56,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Url retrieval is failed because the content is behind paywall. This enum value is not
-    /// supported in Vertex AI.
+    /// supported in Gemini platform.
     /// </summary>
     public static UrlRetrievalStatus UrlRetrievalStatusPaywall {
       get;
@@ -64,7 +64,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Url retrieval is failed because the content is unsafe. This enum value is not supported in
-    /// Vertex AI.
+    /// Gemini platform.
     /// </summary>
     public static UrlRetrievalStatus UrlRetrievalStatusUnsafe {
       get;

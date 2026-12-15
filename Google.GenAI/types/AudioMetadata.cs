@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Metadata describes the input audio content.  Set this in `Part.audio_metadata` or
+  /// Metadata describes the input audio content. Set this in `Part.audio_metadata` or
   /// `FunctionResponsePart.audio_metadata` when `inline_data` or `file_data` contains audio to
   /// configure static audio preprocessing.
   /// </summary>

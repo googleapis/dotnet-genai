@@ -23,7 +23,8 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Describes the machine learning model version checkpoint.
+  /// Describes the machine learning model version checkpoint. This data type is not supported in
+  /// Gemini API.
   /// </summary>
 
   public record Checkpoint {

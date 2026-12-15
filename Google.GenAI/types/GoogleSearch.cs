@@ -58,7 +58,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. Filter search results to a specific time range. If customers set a start time,
-    /// they must set an end time (and vice versa). This field is not supported in Vertex AI.
+    /// they must set an end time (and vice versa). This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("timeRangeFilter")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

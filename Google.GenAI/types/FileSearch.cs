@@ -25,7 +25,7 @@ namespace Google.GenAI.Types {
   /// <summary>
   /// The FileSearch tool that retrieves knowledge from Semantic Retrieval corpora. Files are
   /// imported to Semantic Retrieval corpora using the ImportFile API. This data type is not
-  /// supported in Vertex AI.
+  /// supported in Gemini platform.
   /// </summary>
 
   public record FileSearch {

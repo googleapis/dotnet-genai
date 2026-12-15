@@ -36,7 +36,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// A token that can be sent as a `page_token` into a subsequent `ListFiles` call. This field is
-    /// not supported in Vertex AI.
+    /// not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("nextPageToken")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -46,7 +46,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// The list of `File`s. This field is not supported in Vertex AI.
+    /// The list of `File`s. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("files")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

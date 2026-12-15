@@ -57,7 +57,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Content layers to return. If empty, defaults to [FRAMES, AUDIO].
+    /// Optional. Content layers to return. If empty, defaults to [FRAMES, AUDIO].
     /// </summary>
     [JsonPropertyName("contentLayers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

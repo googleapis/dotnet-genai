@@ -49,7 +49,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. FileSearch tool type. Tool to retrieve knowledge from Semantic Retrieval corpora.
-    /// This field is not supported in Vertex AI.
+    /// This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("fileSearch")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -147,7 +147,7 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Optional. MCP Servers to connect to. This field is not supported in Vertex AI.
+    /// Optional. MCP Servers to connect to. This field is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("mcpServers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

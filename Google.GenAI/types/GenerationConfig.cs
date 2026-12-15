@@ -297,7 +297,7 @@ namespace Google.GenAI.Types {
 
     /// <summary>
     /// Optional. Enables enhanced civic answers. It may not be available for all models. This field
-    /// is not supported in Vertex AI.
+    /// is not supported in Gemini platform.
     /// </summary>
     [JsonPropertyName("enableEnhancedCivicAnswers")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

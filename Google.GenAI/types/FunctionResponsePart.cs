@@ -72,8 +72,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Video metadata. The metadata should only be specified while the video data is presented in
-    /// inline_data or file_data.
+    /// Optional. Video metadata. The metadata should only be specified while the video data is
+    /// presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("videoMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -83,8 +83,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Document metadata. The metadata should only be specified while the document data is
-    /// presented in inline_data or file_data.
+    /// Optional. Document metadata. The metadata should only be specified while the document data
+    /// is presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("documentMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -94,8 +94,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Spreadsheet metadata. The metadata should only be specified while the spreadsheet data is
-    /// presented in inline_data or file_data.
+    /// Optional. Spreadsheet metadata. The metadata should only be specified while the spreadsheet
+    /// data is presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("spreadsheetMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -105,8 +105,8 @@ namespace Google.GenAI.Types {
           }
 
     /// <summary>
-    /// Audio metadata. The metadata should only be specified while the audio data is presented in
-    /// inline_data or file_data.
+    /// Optional. Audio metadata. The metadata should only be specified while the audio data is
+    /// presented in inline_data or file_data.
     /// </summary>
     [JsonPropertyName("audioMetadata")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

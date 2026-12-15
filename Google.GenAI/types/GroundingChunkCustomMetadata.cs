@@ -23,7 +23,8 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// User provided metadata about the GroundingFact. This data type is not supported in Vertex AI.
+  /// User provided metadata about the GroundingFact. This data type is not supported in Gemini
+  /// platform.
   /// </summary>
 
   public record GroundingChunkCustomMetadata {
