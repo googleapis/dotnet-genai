@@ -54,9 +54,15 @@ namespace Google.GenAI.Types {
     /// </summary>
     public static MediaProcessing Agentic { get; } = new("AGENTIC");
 
+    /// <summary>
+    /// The server picks STATIC or AGENTIC for each video based on its duration. Short videos are
+    /// processed statically and long videos agentically.
+    /// </summary>
+    public static MediaProcessing Auto { get; } = new("AUTO");
+
     public static IReadOnlyList<MediaProcessing> AllValues {
       get;
-    } = new[] { MediaProcessingUnspecified, Static, Agentic };
+    } = new[] { MediaProcessingUnspecified, Static, Agentic, Auto };
 
     public static MediaProcessing FromString(string value) {
       if (string.IsNullOrEmpty(value)) {
