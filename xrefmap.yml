@@ -82268,6 +82268,19 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.MediaProcessing.AllValues
   nameWithType: MediaProcessing.AllValues
+- uid: Google.GenAI.Types.MediaProcessing.Auto
+  name: Auto
+  href: api/Google.GenAI.Types.MediaProcessing.html#Google_GenAI_Types_MediaProcessing_Auto
+  commentId: P:Google.GenAI.Types.MediaProcessing.Auto
+  fullName: Google.GenAI.Types.MediaProcessing.Auto
+  nameWithType: MediaProcessing.Auto
+- uid: Google.GenAI.Types.MediaProcessing.Auto*
+  name: Auto
+  href: api/Google.GenAI.Types.MediaProcessing.html#Google_GenAI_Types_MediaProcessing_Auto_
+  commentId: Overload:Google.GenAI.Types.MediaProcessing.Auto
+  isSpec: "True"
+  fullName: Google.GenAI.Types.MediaProcessing.Auto
+  nameWithType: MediaProcessing.Auto
 - uid: Google.GenAI.Types.MediaProcessing.Equals(Google.GenAI.Types.MediaProcessing)
   name: Equals(MediaProcessing)
   href: api/Google.GenAI.Types.MediaProcessing.html#Google_GenAI_Types_MediaProcessing_Equals_Google_GenAI_Types_MediaProcessing_
