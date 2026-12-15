@@ -31538,6 +31538,12 @@ references:
   commentId: F:Google.GenAI.Interactions.Models.Interactions.Model.Lyria3ProPreview
   fullName: Google.GenAI.Interactions.Models.Interactions.Model.Lyria3ProPreview
   nameWithType: Model.Lyria3ProPreview
+- uid: Google.GenAI.Interactions.Models.Interactions.Model.Lyria4
+  name: Lyria4
+  href: api/Google.GenAI.Interactions.Models.Interactions.Model.html#Google_GenAI_Interactions_Models_Interactions_Model_Lyria4
+  commentId: F:Google.GenAI.Interactions.Models.Interactions.Model.Lyria4
+  fullName: Google.GenAI.Interactions.Models.Interactions.Model.Lyria4
+  nameWithType: Model.Lyria4
 - uid: Google.GenAI.Interactions.Models.Interactions.Model.NanoBananaProPreview
   name: NanoBananaProPreview
   href: api/Google.GenAI.Interactions.Models.Interactions.Model.html#Google_GenAI_Interactions_Models_Interactions_Model_NanoBananaProPreview
