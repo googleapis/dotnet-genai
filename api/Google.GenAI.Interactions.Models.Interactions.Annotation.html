@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Annotation | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Annotation | Google GenAI .NET SDK ">
+      
+      <meta name="description" content="Citation information for model-generated content.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_Models_Interactions_Annotation.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.Models.Interactions.Annotation%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation">
+
+
+
+  <h1 id="Google_GenAI_Interactions_Models_Interactions_Annotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation" class="text-break">
+    <span dir="auto">Class Annotation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L98"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a>.<a class="xref" href="Google.GenAI.Interactions.Models.html">Models</a>.<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Citation information for model-generated content.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonConverter(typeof(AnnotationConverterFactory))]
+public class Annotation : IOpenUnion</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">Annotation</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Google.GenAI.Interactions.Models.IOpenUnion.html">IOpenUnion</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation__ctor_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.#ctor*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation__ctor_Google_GenAI_Interactions_Models_Interactions_AnnotationType_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.#ctor(Google.GenAI.Interactions.Models.Interactions.AnnotationType)">
+    <span dir="auto">Annotation(AnnotationType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L102"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Annotation(AnnotationType type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.AnnotationType.html">AnnotationType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_FileCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.FileCitation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_FileCitation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.FileCitation">
+    <span dir="auto">FileCitation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L107"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FileCitation? FileCitation { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileCitation.html">FileCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_PlaceCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.PlaceCitation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_PlaceCitation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.PlaceCitation">
+    <span dir="auto">PlaceCitation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L111"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public PlaceCitation? PlaceCitation { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.PlaceCitation.html">PlaceCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_SpeechAnnotation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.SpeechAnnotation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_SpeechAnnotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.SpeechAnnotation">
+    <span dir="auto">SpeechAnnotation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L115"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SpeechAnnotation? SpeechAnnotation { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SpeechAnnotation.html">SpeechAnnotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_Type_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.Type*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_Type" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.Type">
+    <span dir="auto">Type</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L127"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AnnotationType Type { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.AnnotationType.html">AnnotationType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_UnknownRaw_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.UnknownRaw*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_UnknownRaw" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.UnknownRaw">
+    <span dir="auto">UnknownRaw</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L129"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonIgnore]
+public JsonElement? UnknownRaw { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_URLCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.URLCitation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_URLCitation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.URLCitation">
+    <span dir="auto">URLCitation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L119"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public URLCitation? URLCitation { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLCitation.html">URLCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_WordInfo_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.WordInfo*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_WordInfo" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.WordInfo">
+    <span dir="auto">WordInfo</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L123"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public WordInfo? WordInfo { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.WordInfo.html">WordInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateFileCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateFileCitation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateFileCitation_Google_GenAI_Interactions_Models_Interactions_FileCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateFileCitation(Google.GenAI.Interactions.Models.Interactions.FileCitation)">
+    <span dir="auto">CreateFileCitation(FileCitation)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L146"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Annotation CreateFileCitation(FileCitation fileCitation)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fileCitation</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileCitation.html">FileCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreatePlaceCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreatePlaceCitation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreatePlaceCitation_Google_GenAI_Interactions_Models_Interactions_PlaceCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreatePlaceCitation(Google.GenAI.Interactions.Models.Interactions.PlaceCitation)">
+    <span dir="auto">CreatePlaceCitation(PlaceCitation)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L154"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Annotation CreatePlaceCitation(PlaceCitation placeCitation)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>placeCitation</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.PlaceCitation.html">PlaceCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateSpeechMetadata_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateSpeechMetadata*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateSpeechMetadata_Google_GenAI_Interactions_Models_Interactions_SpeechAnnotation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateSpeechMetadata(Google.GenAI.Interactions.Models.Interactions.SpeechAnnotation)">
+    <span dir="auto">CreateSpeechMetadata(SpeechAnnotation)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L162"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Annotation CreateSpeechMetadata(SpeechAnnotation speechMetadata)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>speechMetadata</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SpeechAnnotation.html">SpeechAnnotation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateUnknown_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateUnknown_System_Text_Json_JsonElement_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateUnknown(System.Text.Json.JsonElement)">
+    <span dir="auto">CreateUnknown(JsonElement)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L132"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Annotation CreateUnknown(JsonElement raw)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>raw</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateUrlCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateUrlCitation*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateUrlCitation_Google_GenAI_Interactions_Models_Interactions_URLCitation_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateUrlCitation(Google.GenAI.Interactions.Models.Interactions.URLCitation)">
+    <span dir="auto">CreateUrlCitation(URLCitation)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L170"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Annotation CreateUrlCitation(URLCitation urlCitation)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>urlCitation</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLCitation.html">URLCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateWordInfo_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateWordInfo*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_CreateWordInfo_Google_GenAI_Interactions_Models_Interactions_WordInfo_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.CreateWordInfo(Google.GenAI.Interactions.Models.Interactions.WordInfo)">
+    <span dir="auto">CreateWordInfo(WordInfo)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Annotation CreateWordInfo(WordInfo wordInfo)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>wordInfo</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.WordInfo.html">WordInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_IsUnknown_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.IsUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_IsUnknown" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.IsUnknown">
+    <span dir="auto">IsUnknown()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L137"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsUnknown()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="operators">Operators
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FileCitation__Google_GenAI_Interactions_Models_Interactions_Annotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FileCitation)~Google.GenAI.Interactions.Models.Interactions.Annotation">
+    <span dir="auto">implicit operator Annotation?(FileCitation?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L190"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a>. Equivalent to <code>CreateFileCitation(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Annotation?(FileCitation? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileCitation.html">FileCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_Google_GenAI_Interactions_Models_Interactions_PlaceCitation__Google_GenAI_Interactions_Models_Interactions_Annotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit(Google.GenAI.Interactions.Models.Interactions.PlaceCitation)~Google.GenAI.Interactions.Models.Interactions.Annotation">
+    <span dir="auto">implicit operator Annotation?(PlaceCitation?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L197"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a>. Equivalent to <code>CreatePlaceCitation(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Annotation?(PlaceCitation? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.PlaceCitation.html">PlaceCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_Google_GenAI_Interactions_Models_Interactions_SpeechAnnotation__Google_GenAI_Interactions_Models_Interactions_Annotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit(Google.GenAI.Interactions.Models.Interactions.SpeechAnnotation)~Google.GenAI.Interactions.Models.Interactions.Annotation">
+    <span dir="auto">implicit operator Annotation?(SpeechAnnotation?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L204"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a>. Equivalent to <code>CreateSpeechMetadata(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Annotation?(SpeechAnnotation? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SpeechAnnotation.html">SpeechAnnotation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_Google_GenAI_Interactions_Models_Interactions_URLCitation__Google_GenAI_Interactions_Models_Interactions_Annotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit(Google.GenAI.Interactions.Models.Interactions.URLCitation)~Google.GenAI.Interactions.Models.Interactions.Annotation">
+    <span dir="auto">implicit operator Annotation?(URLCitation?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L211"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a>. Equivalent to <code>CreateUrlCitation(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Annotation?(URLCitation? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLCitation.html">URLCitation</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Annotation_op_Implicit_Google_GenAI_Interactions_Models_Interactions_WordInfo__Google_GenAI_Interactions_Models_Interactions_Annotation" data-uid="Google.GenAI.Interactions.Models.Interactions.Annotation.op_Implicit(Google.GenAI.Interactions.Models.Interactions.WordInfo)~Google.GenAI.Interactions.Models.Interactions.Annotation">
+    <span dir="auto">implicit operator Annotation?(WordInfo?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L218"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a>. Equivalent to <code>CreateWordInfo(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Annotation?(WordInfo? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.WordInfo.html">WordInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Annotation.html">Annotation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Annotation.cs/#L98" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

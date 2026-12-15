@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class CreateModelInteraction | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class CreateModelInteraction | Google GenAI .NET SDK ">
+      
+      <meta name="description" content="Interaction for generating the completion using models.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction">
+
+
+
+  <h1 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction" class="text-break">
+    <span dir="auto">Class CreateModelInteraction</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a>.<a class="xref" href="Google.GenAI.Interactions.Models.html">Models</a>.<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Interaction for generating the completion using models.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class CreateModelInteraction</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">CreateModelInteraction</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Background_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Background*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Background" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Background">
+    <span dir="auto">Background</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L40"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Input only. Whether to run the model interaction in the background.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;background&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public bool? Background { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_CacheControl_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.CacheControl*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_CacheControl" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.CacheControl">
+    <span dir="auto">CacheControl</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L49"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Input only. Request-level prefix caching controls for this turn. When omitted, the<br>
+project or platform default applies. Not stored or inherited across<br>
+<code>previous_interaction_id</code> turns.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;cache_control&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public CreateModelInteractionCacheControl? CacheControl { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CreateModelInteractionCacheControl.html">CreateModelInteractionCacheControl</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_CachedContent_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.CachedContent*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_CachedContent" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.CachedContent">
+    <span dir="auto">CachedContent</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L56"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The name of the cached content used as context to serve the prediction. Note: only used in explicit caching, where users can have control over caching (e.g. what content to cache) and enjoy guaranteed cost savings. Format: cachedContents/{cachedContent}</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Obsolete(&quot;This field will be removed in a future release, please migrate away from it as soon as possible&quot;)]
+[JsonPropertyName(&quot;cached_content&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public string? CachedContent { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ContinuationToken_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ContinuationToken*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ContinuationToken" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ContinuationToken">
+    <span dir="auto">ContinuationToken</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L67"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Opaque token to resume a long decode. Output: set when status is<br>
+REQUIRES_CONTINUATION and decoding can be resumed. Input: pass the latest<br>
+token back unchanged when creating the next interaction to continue<br>
+decoding.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;continuation_token&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public string? ContinuationToken { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Environment_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Environment*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Environment" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Environment">
+    <span dir="auto">Environment</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L76"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The environment configuration for the interaction. Can be an object<br>
+specifying remote environment sources or a string referencing an existing<br>
+environment ID.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;environment&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public CreateModelInteractionEnvironment? Environment { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CreateModelInteractionEnvironment.html">CreateModelInteractionEnvironment</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_GenerationConfig_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.GenerationConfig*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_GenerationConfig" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.GenerationConfig">
+    <span dir="auto">GenerationConfig</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L83"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Configuration parameters for model interactions.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;generation_config&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public GenerationConfig? GenerationConfig { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GenerationConfig.html">GenerationConfig</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Input_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Input*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Input" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Input">
+    <span dir="auto">Input</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L90"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The input for the interaction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;input&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public InteractionsInput? Input { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.InteractionsInput.html">InteractionsInput</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Labels_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Labels*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Labels" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Labels">
+    <span dir="auto">Labels</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L102"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The labels with user-defined metadata for the request.<br>
+<br>
+Label keys and values can be no longer than 63 characters<br>
+(Unicode codepoints) and can only contain lowercase letters, numeric<br>
+characters, underscores, and dashes. International characters are allowed.<br>
+Label values are optional. Label keys must start with a letter.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;labels&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public Dictionary&lt;string, string&gt;? Labels { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Model_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Model*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Model" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Model">
+    <span dir="auto">Model</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L109"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The model that will complete your prompt.\n\nSee <a href="https://aistudio.google.com/docs/models">models</a> for additional details.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;model&quot;)]
+[JsonRequired]
+public Model Model { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Model.html">Model</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_PreviousInteractionId_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PreviousInteractionId*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_PreviousInteractionId" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PreviousInteractionId">
+    <span dir="auto">PreviousInteractionId</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L116"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The ID of the previous interaction, if any.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;previous_interaction_id&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public string? PreviousInteractionId { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseFormat_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseFormat*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseFormat" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseFormat">
+    <span dir="auto">ResponseFormat</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Enforces that the generated response is a JSON object that complies with<br>
+the JSON schema specified in this field.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;response_format&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public CreateModelInteractionResponseFormat? ResponseFormat { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CreateModelInteractionResponseFormat.html">CreateModelInteractionResponseFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseMimeType_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseMimeType*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseMimeType" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseMimeType">
+    <span dir="auto">ResponseMimeType</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L131"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The mime type of the response. This is required if response_format is set.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Obsolete(&quot;This field will be removed in a future release, please migrate away from it as soon as possible&quot;)]
+[JsonPropertyName(&quot;response_mime_type&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public string? ResponseMimeType { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseModalities_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseModalities*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseModalities" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseModalities">
+    <span dir="auto">ResponseModalities</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L139"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The requested modalities of the response (TEXT, IMAGE, AUDIO).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Obsolete(&quot;This field will be removed in a future release, please migrate away from it as soon as possible&quot;)]
+[JsonPropertyName(&quot;response_modalities&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public List&lt;ResponseModality&gt;? ResponseModalities { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ResponseModality.html">ResponseModality</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_SafetySettings_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.SafetySettings*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_SafetySettings" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.SafetySettings">
+    <span dir="auto">SafetySettings</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L147"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Safety settings for the interaction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;safety_settings&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public List&lt;SafetySetting&gt;? SafetySettings { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SafetySetting.html">SafetySetting</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ServiceTier_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ServiceTier*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ServiceTier" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ServiceTier">
+    <span dir="auto">ServiceTier</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L151"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;service_tier&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public ServiceTier? ServiceTier { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ServiceTier.html">ServiceTier</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Store_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Store*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Store" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Store">
+    <span dir="auto">Store</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L158"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Input only. Whether to store the response and request for later retrieval.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;store&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public bool? Store { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Stream_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Stream*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Stream" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Stream">
+    <span dir="auto">Stream</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L165"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Input only. Whether the interaction will be streamed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;stream&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public bool? Stream { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_SystemInstruction_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.SystemInstruction*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_SystemInstruction" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.SystemInstruction">
+    <span dir="auto">SystemInstruction</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L172"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>System instruction for the interaction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;system_instruction&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public string? SystemInstruction { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Tools_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Tools*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Tools" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Tools">
+    <span dir="auto">Tools</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>A list of tool declarations the model may call during interaction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;tools&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public List&lt;Tool&gt;? Tools { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Tool.html">Tool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_UnknownFields_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.UnknownFields*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_UnknownFields" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.UnknownFields">
+    <span dir="auto">UnknownFields</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L193"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>JSON fields received for this object that its schema does not declare. They are written back when the object is serialized.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonExtensionData]
+public Dictionary&lt;string, JsonElement&gt;? UnknownFields { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_WebhookConfig_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.WebhookConfig*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_WebhookConfig" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.WebhookConfig">
+    <span dir="auto">WebhookConfig</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L186"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Message for configuring webhook events for a request.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;webhook_config&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public WebhookConfig? WebhookConfig { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.WebhookConfig.html">WebhookConfig</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L35" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

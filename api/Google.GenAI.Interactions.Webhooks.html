@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Webhooks | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Webhooks | Google GenAI .NET SDK ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_Webhooks.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.Webhooks%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.Webhooks">
+
+
+
+  <h1 id="Google_GenAI_Interactions_Webhooks" data-uid="Google.GenAI.Interactions.Webhooks" class="text-break">
+    <span dir="auto">Class Webhooks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L171"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Webhooks : IWebhooks</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">Webhooks</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Google.GenAI.Interactions.IWebhooks.html">IWebhooks</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Webhooks__ctor_" data-uid="Google.GenAI.Interactions.Webhooks.#ctor*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks__ctor_Google_GenAI_Interactions_SDKConfiguration_" data-uid="Google.GenAI.Interactions.Webhooks.#ctor(Google.GenAI.Interactions.SDKConfiguration)">
+    <span dir="auto">Webhooks(SDKConfiguration)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Webhooks(SDKConfiguration config)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>config</code> <span class="xref">SDKConfiguration</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_SDKConfiguration_" data-uid="Google.GenAI.Interactions.Webhooks.SDKConfiguration*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_SDKConfiguration" data-uid="Google.GenAI.Interactions.Webhooks.SDKConfiguration">
+    <span dir="auto">SDKConfiguration</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L177"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>SDK Configuration.
+<span class="xref">Google.GenAI.Interactions.SDKConfiguration</span></p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SDKConfiguration SDKConfiguration { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">SDKConfiguration</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_CreateAsync_" data-uid="Google.GenAI.Interactions.Webhooks.CreateAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_CreateAsync_Google_GenAI_Interactions_Models_Webhooks_WebhookInput_Google_GenAI_Interactions_Models_Requests_CreateWebhookOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.CreateAsync(Google.GenAI.Interactions.Models.Webhooks.WebhookInput,Google.GenAI.Interactions.Models.Requests.CreateWebhookOptions,System.Threading.CancellationToken)">
+    <span dir="auto">CreateAsync(WebhookInput, CreateWebhookOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L383"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a new Webhook.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;CreateWebhookResponse&gt; CreateAsync(WebhookInput body, CreateWebhookOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="Google.GenAI.Interactions.Models.Webhooks.WebhookInput.html">WebhookInput</a></dt>
+    <dd><p>Required. The request body.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.CreateWebhookOptions.html">CreateWebhookOptions</a></dt>
+    <dd><p>Optional parameters, see <code>CreateWebhookOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.CreateWebhookResponse.html">CreateWebhookResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.CreateWebhookResponse.html">CreateWebhookResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">body</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_DeleteAsync_" data-uid="Google.GenAI.Interactions.Webhooks.DeleteAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_DeleteAsync_System_String_Google_GenAI_Interactions_Models_Requests_DeleteWebhookOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.DeleteAsync(System.String,Google.GenAI.Interactions.Models.Requests.DeleteWebhookOptions,System.Threading.CancellationToken)">
+    <span dir="auto">DeleteAsync(string, DeleteWebhookOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L573"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes a Webhook.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;DeleteWebhookResponse&gt; DeleteAsync(string id, DeleteWebhookOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. The ID of the webhook to delete.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.DeleteWebhookOptions.html">DeleteWebhookOptions</a></dt>
+    <dd><p>Optional parameters, see <code>DeleteWebhookOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.DeleteWebhookResponse.html">DeleteWebhookResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.DeleteWebhookResponse.html">DeleteWebhookResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">id</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_GetAsync_" data-uid="Google.GenAI.Interactions.Webhooks.GetAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_GetAsync_System_String_Google_GenAI_Interactions_Models_Requests_GetWebhookOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.GetAsync(System.String,Google.GenAI.Interactions.Models.Requests.GetWebhookOptions,System.Threading.CancellationToken)">
+    <span dir="auto">GetAsync(string, GetWebhookOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L756"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a specific Webhook.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;GetWebhookResponse&gt; GetAsync(string id, GetWebhookOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. The ID of the webhook to retrieve.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetWebhookOptions.html">GetWebhookOptions</a></dt>
+    <dd><p>Optional parameters, see <code>GetWebhookOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetWebhookResponse.html">GetWebhookResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetWebhookResponse.html">GetWebhookResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">id</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_ListAsync_" data-uid="Google.GenAI.Interactions.Webhooks.ListAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_ListAsync_Google_GenAI_Interactions_Models_Requests_ListWebhooksOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.ListAsync(Google.GenAI.Interactions.Models.Requests.ListWebhooksOptions,System.Threading.CancellationToken)">
+    <span dir="auto">ListAsync(ListWebhooksOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L194"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Lists all Webhooks.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;ListWebhooksResponse&gt; ListAsync(ListWebhooksOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListWebhooksOptions.html">ListWebhooksOptions</a></dt>
+    <dd><p>Optional parameters, see <code>ListWebhooksOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListWebhooksResponse.html">ListWebhooksResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListWebhooksResponse.html">ListWebhooksResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_PingAsync_" data-uid="Google.GenAI.Interactions.Webhooks.PingAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_PingAsync_System_String_Google_GenAI_Interactions_Models_Requests_PingWebhookOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.PingAsync(System.String,Google.GenAI.Interactions.Models.Requests.PingWebhookOptions,System.Threading.CancellationToken)">
+    <span dir="auto">PingAsync(string, PingWebhookOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L1138"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sends a ping event to a Webhook.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;PingWebhookResponse&gt; PingAsync(string id, PingWebhookOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. The ID of the webhook to ping.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.PingWebhookOptions.html">PingWebhookOptions</a></dt>
+    <dd><p>Optional parameters, see <code>PingWebhookOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.PingWebhookResponse.html">PingWebhookResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.PingWebhookResponse.html">PingWebhookResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">id</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_RotateSigningSecretAsync_" data-uid="Google.GenAI.Interactions.Webhooks.RotateSigningSecretAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_RotateSigningSecretAsync_System_String_Google_GenAI_Interactions_Models_Webhooks_RotateSigningSecretRequest_Google_GenAI_Interactions_Models_Requests_RotateSigningSecretOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.RotateSigningSecretAsync(System.String,Google.GenAI.Interactions.Models.Webhooks.RotateSigningSecretRequest,Google.GenAI.Interactions.Models.Requests.RotateSigningSecretOptions,System.Threading.CancellationToken)">
+    <span dir="auto">RotateSigningSecretAsync(string, RotateSigningSecretRequest, RotateSigningSecretOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L1332"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Generates a new signing secret for a Webhook.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;RotateSigningSecretResponse&gt; RotateSigningSecretAsync(string id, RotateSigningSecretRequest body, RotateSigningSecretOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. The ID of the webhook for which to generate a signing secret.</p>
+</dd>
+    <dt><code>body</code> <a class="xref" href="Google.GenAI.Interactions.Models.Webhooks.RotateSigningSecretRequest.html">RotateSigningSecretRequest</a></dt>
+    <dd><p>Required. The request body.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.RotateSigningSecretOptions.html">RotateSigningSecretOptions</a></dt>
+    <dd><p>Optional parameters, see <code>RotateSigningSecretOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.RotateSigningSecretResponse.html">RotateSigningSecretResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.RotateSigningSecretResponse.html">RotateSigningSecretResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>One of <code class="paramref">id</code> or <code class="paramref">body</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_Webhooks_UpdateAsync_" data-uid="Google.GenAI.Interactions.Webhooks.UpdateAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Webhooks_UpdateAsync_System_String_Google_GenAI_Interactions_Models_Webhooks_WebhookUpdate_Google_GenAI_Interactions_Models_Requests_UpdateWebhookOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.Webhooks.UpdateAsync(System.String,Google.GenAI.Interactions.Models.Webhooks.WebhookUpdate,Google.GenAI.Interactions.Models.Requests.UpdateWebhookOptions,System.Threading.CancellationToken)">
+    <span dir="auto">UpdateAsync(string, WebhookUpdate, UpdateWebhookOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L940"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates an existing Webhook.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;UpdateWebhookResponse&gt; UpdateAsync(string id, WebhookUpdate body, UpdateWebhookOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. The ID of the webhook to update.</p>
+</dd>
+    <dt><code>body</code> <a class="xref" href="Google.GenAI.Interactions.Models.Webhooks.WebhookUpdate.html">WebhookUpdate</a></dt>
+    <dd><p>Required. The request body.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UpdateWebhookOptions.html">UpdateWebhookOptions</a></dt>
+    <dd><p>Optional parameters, see <code>UpdateWebhookOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.UpdateWebhookResponse.html">UpdateWebhookResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UpdateWebhookResponse.html">UpdateWebhookResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>One of <code class="paramref">id</code> or <code class="paramref">body</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Webhooks.cs/#L171" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

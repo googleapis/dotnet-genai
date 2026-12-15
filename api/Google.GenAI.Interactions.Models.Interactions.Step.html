@@ -1,0 +1,2883 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class Step | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class Step | Google GenAI .NET SDK ">
+      
+      <meta name="description" content="A step in the interaction.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_Models_Interactions_Step.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.Models.Interactions.Step%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.Models.Interactions.Step">
+
+
+
+  <h1 id="Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step" class="text-break">
+    <span dir="auto">Class Step</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a>.<a class="xref" href="Google.GenAI.Interactions.Models.html">Models</a>.<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A step in the interaction.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonConverter(typeof(StepConverterFactory))]
+public class Step : IOpenUnion</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">Step</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Google.GenAI.Interactions.Models.IOpenUnion.html">IOpenUnion</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step__ctor_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.#ctor*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step__ctor_Google_GenAI_Interactions_Models_Interactions_StepType_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.#ctor(Google.GenAI.Interactions.Models.Interactions.StepType)">
+    <span dir="auto">Step(StepType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Step(StepType type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepType.html">StepType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CodeExecutionCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CodeExecutionCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CodeExecutionCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CodeExecutionCallStep">
+    <span dir="auto">CodeExecutionCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L183"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CodeExecutionCallStep? CodeExecutionCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallStep.html">CodeExecutionCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CodeExecutionResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CodeExecutionResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CodeExecutionResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CodeExecutionResultStep">
+    <span dir="auto">CodeExecutionResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L187"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CodeExecutionResultStep? CodeExecutionResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultStep.html">CodeExecutionResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_FileSearchCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FileSearchCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_FileSearchCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FileSearchCallStep">
+    <span dir="auto">FileSearchCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L191"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FileSearchCallStep? FileSearchCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchCallStep.html">FileSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_FileSearchResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FileSearchResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_FileSearchResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FileSearchResultStep">
+    <span dir="auto">FileSearchResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L195"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FileSearchResultStep? FileSearchResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchResultStep.html">FileSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_FunctionCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FunctionCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_FunctionCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FunctionCallStep">
+    <span dir="auto">FunctionCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L199"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FunctionCallStep? FunctionCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionCallStep.html">FunctionCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_FunctionResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FunctionResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_FunctionResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.FunctionResultStep">
+    <span dir="auto">FunctionResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L203"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FunctionResultStep? FunctionResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionResultStep.html">FunctionResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleMapsCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleMapsCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleMapsCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleMapsCallStep">
+    <span dir="auto">GoogleMapsCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L207"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleMapsCallStep? GoogleMapsCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallStep.html">GoogleMapsCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleMapsResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleMapsResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleMapsResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleMapsResultStep">
+    <span dir="auto">GoogleMapsResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L211"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleMapsResultStep? GoogleMapsResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultStep.html">GoogleMapsResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleSearchCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleSearchCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleSearchCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleSearchCallStep">
+    <span dir="auto">GoogleSearchCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L215"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleSearchCallStep? GoogleSearchCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallStep.html">GoogleSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleSearchResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleSearchResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_GoogleSearchResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.GoogleSearchResultStep">
+    <span dir="auto">GoogleSearchResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L219"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleSearchResultStep? GoogleSearchResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultStep.html">GoogleSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_MCPServerToolCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.MCPServerToolCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_MCPServerToolCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.MCPServerToolCallStep">
+    <span dir="auto">MCPServerToolCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L223"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MCPServerToolCallStep? MCPServerToolCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallStep.html">MCPServerToolCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_MCPServerToolResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.MCPServerToolResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_MCPServerToolResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.MCPServerToolResultStep">
+    <span dir="auto">MCPServerToolResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L227"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MCPServerToolResultStep? MCPServerToolResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultStep.html">MCPServerToolResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_ModelOutputStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ModelOutputStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_ModelOutputStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ModelOutputStep">
+    <span dir="auto">ModelOutputStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L231"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ModelOutputStep? ModelOutputStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ModelOutputStep.html">ModelOutputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_ProcessingCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ProcessingCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_ProcessingCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ProcessingCallStep">
+    <span dir="auto">ProcessingCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L235"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ProcessingCallStep? ProcessingCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingCallStep.html">ProcessingCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_ProcessingResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ProcessingResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_ProcessingResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ProcessingResultStep">
+    <span dir="auto">ProcessingResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L239"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ProcessingResultStep? ProcessingResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingResultStep.html">ProcessingResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_RetrievalCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.RetrievalCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_RetrievalCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.RetrievalCallStep">
+    <span dir="auto">RetrievalCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L243"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RetrievalCallStep? RetrievalCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalCallStep.html">RetrievalCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_RetrievalResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.RetrievalResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_RetrievalResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.RetrievalResultStep">
+    <span dir="auto">RetrievalResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L247"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RetrievalResultStep? RetrievalResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalResultStep.html">RetrievalResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_SystemInputStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.SystemInputStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_SystemInputStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.SystemInputStep">
+    <span dir="auto">SystemInputStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L251"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SystemInputStep? SystemInputStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SystemInputStep.html">SystemInputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_ThoughtStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ThoughtStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_ThoughtStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ThoughtStep">
+    <span dir="auto">ThoughtStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L255"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ThoughtStep? ThoughtStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtStep.html">ThoughtStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_ToolSearchCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ToolSearchCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_ToolSearchCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ToolSearchCallStep">
+    <span dir="auto">ToolSearchCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L259"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToolSearchCallStep? ToolSearchCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchCallStep.html">ToolSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_ToolSearchResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ToolSearchResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_ToolSearchResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.ToolSearchResultStep">
+    <span dir="auto">ToolSearchResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L263"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToolSearchResultStep? ToolSearchResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchResultStep.html">ToolSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_Type_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.Type*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_Type" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.Type">
+    <span dir="auto">Type</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L279"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StepType Type { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepType.html">StepType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_UnknownRaw_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.UnknownRaw*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_UnknownRaw" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.UnknownRaw">
+    <span dir="auto">UnknownRaw</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L281"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonIgnore]
+public JsonElement? UnknownRaw { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_URLContextCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.URLContextCallStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_URLContextCallStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.URLContextCallStep">
+    <span dir="auto">URLContextCallStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L267"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public URLContextCallStep? URLContextCallStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextCallStep.html">URLContextCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_URLContextResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.URLContextResultStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_URLContextResultStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.URLContextResultStep">
+    <span dir="auto">URLContextResultStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L271"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public URLContextResultStep? URLContextResultStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextResultStep.html">URLContextResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_UserInputStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.UserInputStep*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_UserInputStep" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.UserInputStep">
+    <span dir="auto">UserInputStep</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L275"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public UserInputStep? UserInputStep { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.UserInputStep.html">UserInputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateCodeExecutionCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateCodeExecutionCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateCodeExecutionCall_Google_GenAI_Interactions_Models_Interactions_CodeExecutionCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateCodeExecutionCall(Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallStep)">
+    <span dir="auto">CreateCodeExecutionCall(CodeExecutionCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L298"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateCodeExecutionCall(CodeExecutionCallStep codeExecutionCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codeExecutionCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallStep.html">CodeExecutionCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateCodeExecutionResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateCodeExecutionResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateCodeExecutionResult_Google_GenAI_Interactions_Models_Interactions_CodeExecutionResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateCodeExecutionResult(Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultStep)">
+    <span dir="auto">CreateCodeExecutionResult(CodeExecutionResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L306"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateCodeExecutionResult(CodeExecutionResultStep codeExecutionResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codeExecutionResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultStep.html">CodeExecutionResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFileSearchCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFileSearchCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFileSearchCall_Google_GenAI_Interactions_Models_Interactions_FileSearchCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFileSearchCall(Google.GenAI.Interactions.Models.Interactions.FileSearchCallStep)">
+    <span dir="auto">CreateFileSearchCall(FileSearchCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L314"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateFileSearchCall(FileSearchCallStep fileSearchCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fileSearchCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchCallStep.html">FileSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFileSearchResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFileSearchResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFileSearchResult_Google_GenAI_Interactions_Models_Interactions_FileSearchResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFileSearchResult(Google.GenAI.Interactions.Models.Interactions.FileSearchResultStep)">
+    <span dir="auto">CreateFileSearchResult(FileSearchResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L322"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateFileSearchResult(FileSearchResultStep fileSearchResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fileSearchResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchResultStep.html">FileSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFunctionCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFunctionCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFunctionCall_Google_GenAI_Interactions_Models_Interactions_FunctionCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFunctionCall(Google.GenAI.Interactions.Models.Interactions.FunctionCallStep)">
+    <span dir="auto">CreateFunctionCall(FunctionCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L330"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateFunctionCall(FunctionCallStep functionCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>functionCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionCallStep.html">FunctionCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFunctionResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFunctionResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateFunctionResult_Google_GenAI_Interactions_Models_Interactions_FunctionResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateFunctionResult(Google.GenAI.Interactions.Models.Interactions.FunctionResultStep)">
+    <span dir="auto">CreateFunctionResult(FunctionResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L338"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateFunctionResult(FunctionResultStep functionResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>functionResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionResultStep.html">FunctionResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleMapsCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleMapsCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleMapsCall_Google_GenAI_Interactions_Models_Interactions_GoogleMapsCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleMapsCall(Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallStep)">
+    <span dir="auto">CreateGoogleMapsCall(GoogleMapsCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L346"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateGoogleMapsCall(GoogleMapsCallStep googleMapsCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleMapsCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallStep.html">GoogleMapsCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleMapsResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleMapsResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleMapsResult_Google_GenAI_Interactions_Models_Interactions_GoogleMapsResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleMapsResult(Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultStep)">
+    <span dir="auto">CreateGoogleMapsResult(GoogleMapsResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L354"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateGoogleMapsResult(GoogleMapsResultStep googleMapsResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleMapsResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultStep.html">GoogleMapsResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleSearchCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleSearchCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleSearchCall_Google_GenAI_Interactions_Models_Interactions_GoogleSearchCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleSearchCall(Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallStep)">
+    <span dir="auto">CreateGoogleSearchCall(GoogleSearchCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L362"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateGoogleSearchCall(GoogleSearchCallStep googleSearchCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleSearchCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallStep.html">GoogleSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleSearchResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleSearchResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateGoogleSearchResult_Google_GenAI_Interactions_Models_Interactions_GoogleSearchResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateGoogleSearchResult(Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultStep)">
+    <span dir="auto">CreateGoogleSearchResult(GoogleSearchResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L370"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateGoogleSearchResult(GoogleSearchResultStep googleSearchResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleSearchResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultStep.html">GoogleSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateMcpServerToolCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateMcpServerToolCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateMcpServerToolCall_Google_GenAI_Interactions_Models_Interactions_MCPServerToolCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateMcpServerToolCall(Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallStep)">
+    <span dir="auto">CreateMcpServerToolCall(MCPServerToolCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L378"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateMcpServerToolCall(MCPServerToolCallStep mcpServerToolCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mcpServerToolCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallStep.html">MCPServerToolCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateMcpServerToolResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateMcpServerToolResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateMcpServerToolResult_Google_GenAI_Interactions_Models_Interactions_MCPServerToolResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateMcpServerToolResult(Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultStep)">
+    <span dir="auto">CreateMcpServerToolResult(MCPServerToolResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L386"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateMcpServerToolResult(MCPServerToolResultStep mcpServerToolResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mcpServerToolResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultStep.html">MCPServerToolResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateModelOutput_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateModelOutput*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateModelOutput_Google_GenAI_Interactions_Models_Interactions_ModelOutputStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateModelOutput(Google.GenAI.Interactions.Models.Interactions.ModelOutputStep)">
+    <span dir="auto">CreateModelOutput(ModelOutputStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L394"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateModelOutput(ModelOutputStep modelOutput)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>modelOutput</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ModelOutputStep.html">ModelOutputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateProcessingCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateProcessingCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateProcessingCall_Google_GenAI_Interactions_Models_Interactions_ProcessingCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateProcessingCall(Google.GenAI.Interactions.Models.Interactions.ProcessingCallStep)">
+    <span dir="auto">CreateProcessingCall(ProcessingCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L402"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateProcessingCall(ProcessingCallStep processingCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>processingCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingCallStep.html">ProcessingCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateProcessingResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateProcessingResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateProcessingResult_Google_GenAI_Interactions_Models_Interactions_ProcessingResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateProcessingResult(Google.GenAI.Interactions.Models.Interactions.ProcessingResultStep)">
+    <span dir="auto">CreateProcessingResult(ProcessingResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L410"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateProcessingResult(ProcessingResultStep processingResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>processingResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingResultStep.html">ProcessingResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateRetrievalCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateRetrievalCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateRetrievalCall_Google_GenAI_Interactions_Models_Interactions_RetrievalCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateRetrievalCall(Google.GenAI.Interactions.Models.Interactions.RetrievalCallStep)">
+    <span dir="auto">CreateRetrievalCall(RetrievalCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L418"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateRetrievalCall(RetrievalCallStep retrievalCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>retrievalCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalCallStep.html">RetrievalCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateRetrievalResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateRetrievalResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateRetrievalResult_Google_GenAI_Interactions_Models_Interactions_RetrievalResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateRetrievalResult(Google.GenAI.Interactions.Models.Interactions.RetrievalResultStep)">
+    <span dir="auto">CreateRetrievalResult(RetrievalResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L426"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateRetrievalResult(RetrievalResultStep retrievalResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>retrievalResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalResultStep.html">RetrievalResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateSystemInput_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateSystemInput*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateSystemInput_Google_GenAI_Interactions_Models_Interactions_SystemInputStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateSystemInput(Google.GenAI.Interactions.Models.Interactions.SystemInputStep)">
+    <span dir="auto">CreateSystemInput(SystemInputStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L434"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateSystemInput(SystemInputStep systemInput)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>systemInput</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SystemInputStep.html">SystemInputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateThought_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateThought*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateThought_Google_GenAI_Interactions_Models_Interactions_ThoughtStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateThought(Google.GenAI.Interactions.Models.Interactions.ThoughtStep)">
+    <span dir="auto">CreateThought(ThoughtStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L442"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateThought(ThoughtStep thought)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thought</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtStep.html">ThoughtStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateToolSearchCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateToolSearchCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateToolSearchCall_Google_GenAI_Interactions_Models_Interactions_ToolSearchCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateToolSearchCall(Google.GenAI.Interactions.Models.Interactions.ToolSearchCallStep)">
+    <span dir="auto">CreateToolSearchCall(ToolSearchCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L450"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateToolSearchCall(ToolSearchCallStep toolSearchCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toolSearchCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchCallStep.html">ToolSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateToolSearchResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateToolSearchResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateToolSearchResult_Google_GenAI_Interactions_Models_Interactions_ToolSearchResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateToolSearchResult(Google.GenAI.Interactions.Models.Interactions.ToolSearchResultStep)">
+    <span dir="auto">CreateToolSearchResult(ToolSearchResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L458"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateToolSearchResult(ToolSearchResultStep toolSearchResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toolSearchResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchResultStep.html">ToolSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUnknown_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUnknown_System_Text_Json_JsonElement_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUnknown(System.Text.Json.JsonElement)">
+    <span dir="auto">CreateUnknown(JsonElement)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L284"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateUnknown(JsonElement raw)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>raw</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUrlContextCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUrlContextCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUrlContextCall_Google_GenAI_Interactions_Models_Interactions_URLContextCallStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUrlContextCall(Google.GenAI.Interactions.Models.Interactions.URLContextCallStep)">
+    <span dir="auto">CreateUrlContextCall(URLContextCallStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L466"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateUrlContextCall(URLContextCallStep urlContextCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>urlContextCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextCallStep.html">URLContextCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUrlContextResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUrlContextResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUrlContextResult_Google_GenAI_Interactions_Models_Interactions_URLContextResultStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUrlContextResult(Google.GenAI.Interactions.Models.Interactions.URLContextResultStep)">
+    <span dir="auto">CreateUrlContextResult(URLContextResultStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L474"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateUrlContextResult(URLContextResultStep urlContextResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>urlContextResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextResultStep.html">URLContextResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUserInput_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUserInput*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_CreateUserInput_Google_GenAI_Interactions_Models_Interactions_UserInputStep_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.CreateUserInput(Google.GenAI.Interactions.Models.Interactions.UserInputStep)">
+    <span dir="auto">CreateUserInput(UserInputStep)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L482"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Step CreateUserInput(UserInputStep userInput)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>userInput</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.UserInputStep.html">UserInputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_IsUnknown_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.IsUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_IsUnknown" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.IsUnknown">
+    <span dir="auto">IsUnknown()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L289"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsUnknown()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="operators">Operators
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_CodeExecutionCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(CodeExecutionCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L494"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateCodeExecutionCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(CodeExecutionCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallStep.html">CodeExecutionCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_CodeExecutionResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(CodeExecutionResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L501"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateCodeExecutionResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(CodeExecutionResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultStep.html">CodeExecutionResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FileSearchCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FileSearchCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(FileSearchCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L508"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateFileSearchCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(FileSearchCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchCallStep.html">FileSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FileSearchResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FileSearchResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(FileSearchResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L515"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateFileSearchResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(FileSearchResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchResultStep.html">FileSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FunctionCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FunctionCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(FunctionCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L522"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateFunctionCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(FunctionCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionCallStep.html">FunctionCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FunctionResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FunctionResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(FunctionResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L529"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateFunctionResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(FunctionResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionResultStep.html">FunctionResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleMapsCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(GoogleMapsCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L536"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateGoogleMapsCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(GoogleMapsCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallStep.html">GoogleMapsCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleMapsResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(GoogleMapsResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L543"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateGoogleMapsResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(GoogleMapsResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultStep.html">GoogleMapsResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleSearchCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(GoogleSearchCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L550"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateGoogleSearchCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(GoogleSearchCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallStep.html">GoogleSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleSearchResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(GoogleSearchResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L557"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateGoogleSearchResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(GoogleSearchResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultStep.html">GoogleSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_MCPServerToolCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(MCPServerToolCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L564"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateMcpServerToolCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(MCPServerToolCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallStep.html">MCPServerToolCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_MCPServerToolResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(MCPServerToolResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L571"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateMcpServerToolResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(MCPServerToolResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultStep.html">MCPServerToolResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ModelOutputStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ModelOutputStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(ModelOutputStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L578"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateModelOutput(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(ModelOutputStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ModelOutputStep.html">ModelOutputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ProcessingCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ProcessingCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(ProcessingCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L585"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateProcessingCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(ProcessingCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingCallStep.html">ProcessingCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ProcessingResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ProcessingResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(ProcessingResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L592"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateProcessingResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(ProcessingResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingResultStep.html">ProcessingResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_RetrievalCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.RetrievalCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(RetrievalCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L599"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateRetrievalCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(RetrievalCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalCallStep.html">RetrievalCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_RetrievalResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.RetrievalResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(RetrievalResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L606"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateRetrievalResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(RetrievalResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalResultStep.html">RetrievalResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_SystemInputStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.SystemInputStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(SystemInputStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L613"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateSystemInput(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(SystemInputStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.SystemInputStep.html">SystemInputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ThoughtStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ThoughtStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(ThoughtStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L620"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateThought(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(ThoughtStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtStep.html">ThoughtStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ToolSearchCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ToolSearchCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(ToolSearchCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L627"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateToolSearchCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(ToolSearchCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchCallStep.html">ToolSearchCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ToolSearchResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ToolSearchResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(ToolSearchResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L634"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateToolSearchResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(ToolSearchResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchResultStep.html">ToolSearchResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_URLContextCallStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.URLContextCallStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(URLContextCallStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L641"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateUrlContextCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(URLContextCallStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextCallStep.html">URLContextCallStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_URLContextResultStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.URLContextResultStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(URLContextResultStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L648"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateUrlContextResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(URLContextResultStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextResultStep.html">URLContextResultStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_Step_op_Implicit_Google_GenAI_Interactions_Models_Interactions_UserInputStep__Google_GenAI_Interactions_Models_Interactions_Step" data-uid="Google.GenAI.Interactions.Models.Interactions.Step.op_Implicit(Google.GenAI.Interactions.Models.Interactions.UserInputStep)~Google.GenAI.Interactions.Models.Interactions.Step">
+    <span dir="auto">implicit operator Step?(UserInputStep?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L655"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a>. Equivalent to <code>CreateUserInput(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Step?(UserInputStep? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.UserInputStep.html">UserInputStep</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Step.html">Step</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Step.cs/#L174" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

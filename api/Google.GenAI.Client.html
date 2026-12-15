@@ -92,7 +92,7 @@
 
   <h1 id="Google_GenAI_Client" data-uid="Google.GenAI.Client" class="text-break">
     <span dir="auto">Class Client</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L25"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L28"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -184,7 +184,7 @@ Using this client to make a request to Gemini Developer API or Vertex AI API.</p
 
   <h3 id="Google_GenAI_Client__ctor_System_Nullable_System_Boolean__System_Nullable_System_Boolean__System_String_Google_Apis_Auth_OAuth2_ICredential_System_String_System_String_Google_GenAI_Types_HttpOptions_Google_GenAI_Types_ClientOptions_" data-uid="Google.GenAI.Client.#ctor(System.Nullable{System.Boolean},System.Nullable{System.Boolean},System.String,Google.Apis.Auth.OAuth2.ICredential,System.String,System.String,Google.GenAI.Types.HttpOptions,Google.GenAI.Types.ClientOptions)">
     <span dir="auto">Client(bool?, bool?, string?, ICredential?, string?, string?, HttpOptions?, ClientOptions?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L65"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L144"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Constructs a Client instance with the given parameters.</p>
@@ -256,11 +256,50 @@ project/location and API key are set together.</p>
 </h2>
 
 
+  <a id="Google_GenAI_Client_Agents_" data-uid="Google.GenAI.Client.Agents*" data-overload></a>
+
+  <h3 id="Google_GenAI_Client_Agents" data-uid="Google.GenAI.Client.Agents">
+    <span dir="auto">Agents</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L82"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The agents service.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IAgents Agents { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.IAgents.html">IAgents</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Client_Agents_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>WARNING: EXPERIMENTAL PREVIEW</b><br>
+The Agents API is an experimental preview. While high-level method signatures
+are intended to remain stable, underlying serialization models and converters may change
+in upcoming releases.<br>
+Tracking issue: <a href="https://github.com/googleapis/dotnet-genai/issues/159">https://github.com/googleapis/dotnet-genai/issues/159</a></p>
+</div>
+
+
+
+
   <a id="Google_GenAI_Client_Batches_" data-uid="Google.GenAI.Client.Batches*" data-overload></a>
 
   <h3 id="Google_GenAI_Client_Batches" data-uid="Google.GenAI.Client.Batches">
     <span dir="auto">Batches</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L34"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L37"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -291,7 +330,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_Caches" data-uid="Google.GenAI.Client.Caches">
     <span dir="auto">Caches</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L33"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L36"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -318,11 +357,50 @@ project/location and API key are set together.</p>
 
 
 
+  <a id="Google_GenAI_Client_Environments_" data-uid="Google.GenAI.Client.Environments*" data-overload></a>
+
+  <h3 id="Google_GenAI_Client_Environments" data-uid="Google.GenAI.Client.Environments">
+    <span dir="auto">Environments</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L97"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The environments service.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnvironments Environments { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.IEnvironments.html">IEnvironments</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Client_Environments_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>WARNING: EXPERIMENTAL PREVIEW</b><br>
+The Environments API is an experimental preview. While high-level method signatures
+are intended to remain stable, underlying serialization models and converters may change
+in upcoming releases.<br>
+Tracking issue: <a href="https://github.com/googleapis/dotnet-genai/issues/159">https://github.com/googleapis/dotnet-genai/issues/159</a></p>
+</div>
+
+
+
+
   <a id="Google_GenAI_Client_Files_" data-uid="Google.GenAI.Client.Files*" data-overload></a>
 
   <h3 id="Google_GenAI_Client_Files" data-uid="Google.GenAI.Client.Files">
     <span dir="auto">Files</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L36"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L39"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -349,11 +427,50 @@ project/location and API key are set together.</p>
 
 
 
+  <a id="Google_GenAI_Client_Interactions_" data-uid="Google.GenAI.Client.Interactions*" data-overload></a>
+
+  <h3 id="Google_GenAI_Client_Interactions" data-uid="Google.GenAI.Client.Interactions">
+    <span dir="auto">Interactions</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L52"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The interactions service.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IInteractions Interactions { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.IInteractions.html">IInteractions</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Client_Interactions_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>WARNING: EXPERIMENTAL PREVIEW</b><br>
+The Interactions API is an experimental preview. While high-level method signatures
+are intended to remain stable, underlying serialization models and converters may change
+in upcoming releases.<br>
+Tracking issue: <a href="https://github.com/googleapis/dotnet-genai/issues/159">https://github.com/googleapis/dotnet-genai/issues/159</a></p>
+</div>
+
+
+
+
   <a id="Google_GenAI_Client_Live_" data-uid="Google.GenAI.Client.Live*" data-overload></a>
 
   <h3 id="Google_GenAI_Client_Live" data-uid="Google.GenAI.Client.Live">
     <span dir="auto">Live</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L30"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L33"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -384,7 +501,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_Models" data-uid="Google.GenAI.Client.Models">
     <span dir="auto">Models</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L31"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L34"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -415,7 +532,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_Operations" data-uid="Google.GenAI.Client.Operations">
     <span dir="auto">Operations</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L38"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -446,7 +563,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_Tokens" data-uid="Google.GenAI.Client.Tokens">
     <span dir="auto">Tokens</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L37"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L40"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -473,11 +590,50 @@ project/location and API key are set together.</p>
 
 
 
+  <a id="Google_GenAI_Client_Triggers_" data-uid="Google.GenAI.Client.Triggers*" data-overload></a>
+
+  <h3 id="Google_GenAI_Client_Triggers" data-uid="Google.GenAI.Client.Triggers">
+    <span dir="auto">Triggers</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L112"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The triggers service.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ITriggers Triggers { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.ITriggers.html">ITriggers</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Client_Triggers_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>WARNING: EXPERIMENTAL PREVIEW</b><br>
+The Triggers API is an experimental preview. While high-level method signatures
+are intended to remain stable, underlying serialization models and converters may change
+in upcoming releases.<br>
+Tracking issue: <a href="https://github.com/googleapis/dotnet-genai/issues/159">https://github.com/googleapis/dotnet-genai/issues/159</a></p>
+</div>
+
+
+
+
   <a id="Google_GenAI_Client_Tunings_" data-uid="Google.GenAI.Client.Tunings*" data-overload></a>
 
   <h3 id="Google_GenAI_Client_Tunings" data-uid="Google.GenAI.Client.Tunings">
     <span dir="auto">Tunings</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L32"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L35"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -504,6 +660,45 @@ project/location and API key are set together.</p>
 
 
 
+  <a id="Google_GenAI_Client_Webhooks_" data-uid="Google.GenAI.Client.Webhooks*" data-overload></a>
+
+  <h3 id="Google_GenAI_Client_Webhooks" data-uid="Google.GenAI.Client.Webhooks">
+    <span dir="auto">Webhooks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L67"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The webhooks service.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IWebhooks Webhooks { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.IWebhooks.html">IWebhooks</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Client_Webhooks_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>WARNING: EXPERIMENTAL PREVIEW</b><br>
+The Webhooks API is an experimental preview. While high-level method signatures
+are intended to remain stable, underlying serialization models and converters may change
+in upcoming releases.<br>
+Tracking issue: <a href="https://github.com/googleapis/dotnet-genai/issues/159">https://github.com/googleapis/dotnet-genai/issues/159</a></p>
+</div>
+
+
+
+
   <h2 class="section" id="methods">Methods
 </h2>
 
@@ -512,7 +707,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_Dispose" data-uid="Google.GenAI.Client.Dispose">
     <span dir="auto">Dispose()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L155"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L341"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Disposes the client and its underlying resources.</p>
@@ -539,7 +734,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_DisposeAsync" data-uid="Google.GenAI.Client.DisposeAsync">
     <span dir="auto">DisposeAsync()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L364"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Asynchronously disposes the client and its underlying resources.</p>
@@ -572,7 +767,7 @@ project/location and API key are set together.</p>
 
   <h3 id="Google_GenAI_Client_setDefaultBaseUrl_System_String_System_String_" data-uid="Google.GenAI.Client.setDefaultBaseUrl(System.String,System.String)">
     <span dir="auto">setDefaultBaseUrl(string?, string?)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L146"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L332"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -605,7 +800,7 @@ project/location and API key are set together.</p>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L25" class="edit-link">Edit this page</a>
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Client.cs/#L28" class="edit-link">Edit this page</a>
         </div>
 
 

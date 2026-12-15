@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ITriggers | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ITriggers | Google GenAI .NET SDK ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_ITriggers.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.ITriggers%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.ITriggers">
+
+
+
+  <h1 id="Google_GenAI_Interactions_ITriggers" data-uid="Google.GenAI.Interactions.ITriggers" class="text-break">
+    <span dir="auto">Interface ITriggers</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L41"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface ITriggers</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_CreateAsync_" data-uid="Google.GenAI.Interactions.ITriggers.CreateAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_CreateAsync_Google_GenAI_Interactions_Models_Triggers_TriggerCreateParams_Google_GenAI_Interactions_Models_Requests_CreateTriggerOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.CreateAsync(Google.GenAI.Interactions.Models.Triggers.TriggerCreateParams,Google.GenAI.Interactions.Models.Requests.CreateTriggerOptions,System.Threading.CancellationToken)">
+    <span dir="auto">CreateAsync(TriggerCreateParams, CreateTriggerOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L74"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a new trigger that will invoke the specified agent on the given<br>
+cron schedule.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;CreateTriggerResponse&gt; CreateAsync(TriggerCreateParams body, CreateTriggerOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>body</code> <a class="xref" href="Google.GenAI.Interactions.Models.Triggers.TriggerCreateParams.html">TriggerCreateParams</a></dt>
+    <dd><p>Required. The trigger configuration to create.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.CreateTriggerOptions.html">CreateTriggerOptions</a></dt>
+    <dd><p>Optional parameters, see <code>CreateTriggerOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.CreateTriggerResponse.html">CreateTriggerResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.CreateTriggerResponse.html">CreateTriggerResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">body</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_DeleteAsync_" data-uid="Google.GenAI.Interactions.ITriggers.DeleteAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_DeleteAsync_System_String_Google_GenAI_Interactions_Models_Requests_DeleteTriggerOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.DeleteAsync(System.String,Google.GenAI.Interactions.Models.Requests.DeleteTriggerOptions,System.Threading.CancellationToken)">
+    <span dir="auto">DeleteAsync(string, DeleteTriggerOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L93"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes a trigger.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;DeleteTriggerResponse&gt; DeleteAsync(string id, DeleteTriggerOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. Resource name of the trigger.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.DeleteTriggerOptions.html">DeleteTriggerOptions</a></dt>
+    <dd><p>Optional parameters, see <code>DeleteTriggerOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.DeleteTriggerResponse.html">DeleteTriggerResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.DeleteTriggerResponse.html">DeleteTriggerResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">id</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_GetAsync_" data-uid="Google.GenAI.Interactions.ITriggers.GetAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_GetAsync_System_String_Google_GenAI_Interactions_Models_Requests_GetTriggerOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.GetAsync(System.String,Google.GenAI.Interactions.Models.Requests.GetTriggerOptions,System.Threading.CancellationToken)">
+    <span dir="auto">GetAsync(string, GetTriggerOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L112"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets details of a single trigger.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;GetTriggerResponse&gt; GetAsync(string id, GetTriggerOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. Resource name of the trigger.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetTriggerOptions.html">GetTriggerOptions</a></dt>
+    <dd><p>Optional parameters, see <code>GetTriggerOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetTriggerResponse.html">GetTriggerResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetTriggerResponse.html">GetTriggerResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">id</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_ListAsync_" data-uid="Google.GenAI.Interactions.ITriggers.ListAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_ListAsync_Google_GenAI_Interactions_Models_Requests_ListTriggersOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.ListAsync(Google.GenAI.Interactions.Models.Requests.ListTriggersOptions,System.Threading.CancellationToken)">
+    <span dir="auto">ListAsync(ListTriggersOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Lists triggers for a project.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;ListTriggersResponse&gt; ListAsync(ListTriggersOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListTriggersOptions.html">ListTriggersOptions</a></dt>
+    <dd><p>Optional parameters, see <code>ListTriggersOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListTriggersResponse.html">ListTriggersResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListTriggersResponse.html">ListTriggersResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_ListExecutionsAsync_" data-uid="Google.GenAI.Interactions.ITriggers.ListExecutionsAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_ListExecutionsAsync_System_String_Google_GenAI_Interactions_Models_Requests_ListTriggerExecutionsOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.ListExecutionsAsync(System.String,Google.GenAI.Interactions.Models.Requests.ListTriggerExecutionsOptions,System.Threading.CancellationToken)">
+    <span dir="auto">ListExecutionsAsync(string, ListTriggerExecutionsOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L153"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Lists executions for a trigger.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;ListTriggerExecutionsResponse&gt; ListExecutionsAsync(string triggerId, ListTriggerExecutionsOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>triggerId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. The trigger ID to list executions from.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListTriggerExecutionsOptions.html">ListTriggerExecutionsOptions</a></dt>
+    <dd><p>Optional parameters, see <code>ListTriggerExecutionsOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListTriggerExecutionsResponse.html">ListTriggerExecutionsResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.ListTriggerExecutionsResponse.html">ListTriggerExecutionsResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">triggerId</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_RunAsync_" data-uid="Google.GenAI.Interactions.ITriggers.RunAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_RunAsync_System_String_Google_GenAI_Interactions_Models_Requests_RunTriggerOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.RunAsync(System.String,Google.GenAI.Interactions.Models.Requests.RunTriggerOptions,System.Threading.CancellationToken)">
+    <span dir="auto">RunAsync(string, RunTriggerOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L171"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Runs a trigger immediately.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;RunTriggerResponse&gt; RunAsync(string triggerId, RunTriggerOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>triggerId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. Resource name of the trigger.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.RunTriggerOptions.html">RunTriggerOptions</a></dt>
+    <dd><p>Optional parameters, see <code>RunTriggerOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.RunTriggerResponse.html">RunTriggerResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.RunTriggerResponse.html">RunTriggerResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">triggerId</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_ITriggers_UpdateAsync_" data-uid="Google.GenAI.Interactions.ITriggers.UpdateAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_ITriggers_UpdateAsync_System_String_Google_GenAI_Interactions_Models_Triggers_TriggerUpdate_Google_GenAI_Interactions_Models_Requests_UpdateTriggerOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.ITriggers.UpdateAsync(System.String,Google.GenAI.Interactions.Models.Triggers.TriggerUpdate,Google.GenAI.Interactions.Models.Requests.UpdateTriggerOptions,System.Threading.CancellationToken)">
+    <span dir="auto">UpdateAsync(string, TriggerUpdate, UpdateTriggerOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L133"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Updates a trigger.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;UpdateTriggerResponse&gt; UpdateAsync(string id, TriggerUpdate body, UpdateTriggerOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>Required. Resource name of the trigger.</p>
+</dd>
+    <dt><code>body</code> <a class="xref" href="Google.GenAI.Interactions.Models.Triggers.TriggerUpdate.html">TriggerUpdate</a></dt>
+    <dd><p>Required. The trigger with updated fields.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UpdateTriggerOptions.html">UpdateTriggerOptions</a></dt>
+    <dd><p>Optional parameters, see <code>UpdateTriggerOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.UpdateTriggerResponse.html">UpdateTriggerResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UpdateTriggerResponse.html">UpdateTriggerResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>One of <code class="paramref">id</code> or <code class="paramref">body</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Triggers.cs/#L41" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

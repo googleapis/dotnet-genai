@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IFiles | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IFiles | Google GenAI .NET SDK ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_IFiles.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.IFiles%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.IFiles">
+
+
+
+  <h1 id="Google_GenAI_Interactions_IFiles" data-uid="Google.GenAI.Interactions.IFiles" class="text-break">
+    <span dir="auto">Interface IFiles</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L37"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface IFiles</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_IFiles_DownloadAsync_" data-uid="Google.GenAI.Interactions.IFiles.DownloadAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_IFiles_DownloadAsync_System_String_System_String_Google_GenAI_Interactions_Models_Requests_DownloadEnvironmentFileOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.IFiles.DownloadAsync(System.String,System.String,Google.GenAI.Interactions.Models.Requests.DownloadEnvironmentFileOptions,System.Threading.CancellationToken)">
+    <span dir="auto">DownloadAsync(string, string, DownloadEnvironmentFileOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L78"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Downloads binary file content from an environment workspace.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;byte[]&gt; DownloadAsync(string environment, string path, DownloadEnvironmentFileOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>environment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.DownloadEnvironmentFileOptions.html">DownloadEnvironmentFileOptions</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_IFiles_DownloadStreamAsync_" data-uid="Google.GenAI.Interactions.IFiles.DownloadStreamAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_IFiles_DownloadStreamAsync_System_String_System_String_Google_GenAI_Interactions_Models_Requests_DownloadEnvironmentFileOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.IFiles.DownloadStreamAsync(System.String,System.String,Google.GenAI.Interactions.Models.Requests.DownloadEnvironmentFileOptions,System.Threading.CancellationToken)">
+    <span dir="auto">DownloadStreamAsync(string, string, DownloadEnvironmentFileOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L93"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Downloads binary file content as a stream from an environment workspace.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;Stream&gt; DownloadStreamAsync(string environment, string path, DownloadEnvironmentFileOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>environment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.DownloadEnvironmentFileOptions.html">DownloadEnvironmentFileOptions</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a>&gt;</dt>
+    <dd><p>A stream that owns the HTTP response. Dispose it when finished reading. The configured timeout and
+<code class="paramref">cancellationToken</code> also bound reads of the stream: asynchronous reads observe them,
+synchronous reads check them before starting, and a synchronous read already blocked is not interrupted.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_IFiles_ListAsync_" data-uid="Google.GenAI.Interactions.IFiles.ListAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_IFiles_ListAsync_System_String_Google_GenAI_Interactions_Models_Requests_GetEnvironmentFilesOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.IFiles.ListAsync(System.String,Google.GenAI.Interactions.Models.Requests.GetEnvironmentFilesOptions,System.Threading.CancellationToken)">
+    <span dir="auto">ListAsync(string, GetEnvironmentFilesOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.cs/#L55"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Retrieves file metadata or directory contents from an environment's snapshot. To download file content, use the download URL returned in the response.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;GetEnvironmentFilesResponse&gt; ListAsync(string environment, GetEnvironmentFilesOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>environment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The ID of the environment whose snapshot to read.</p>
+</dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetEnvironmentFilesOptions.html">GetEnvironmentFilesOptions</a></dt>
+    <dd><p>Optional parameters, see <code>GetEnvironmentFilesOptions</code>.</p>
+</dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>An optional cancellation token to signal when the operation should be aborted.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetEnvironmentFilesResponse.html">GetEnvironmentFilesResponse</a>&gt;</dt>
+    <dd><p>An awaitable task that returns a <a class="xref" href="Google.GenAI.Interactions.Models.Requests.GetEnvironmentFilesResponse.html">GetEnvironmentFilesResponse</a> response envelope when completed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>The required parameter <code class="paramref">environment</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A path parameter value forms a <code>.</code> or <code>..</code> path segment.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p><code class="paramref">environment</code> is empty or not a single path segment after the optional <code>environments/</code> prefix, or <code>options.Path</code> has empty or dot segments or reserved URL delimiters.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.operationcanceledexception">OperationCanceledException</a></dt>
+    <dd><p>The operation was aborted via the provided cancellation token, or an attempt exceeded its timeout: a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.taskcanceledexception">TaskCanceledException</a> whose <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.http.httprequestexception">HttpRequestException</a></dt>
+    <dd><p>The HTTP request failed due to network issues.</p>
+</dd>
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Errors.InteractionsApiException.html">InteractionsApiException</a></dt>
+    <dd><p>Default API Exception. Thrown when the response body could not be deserialized. Thrown when the API returns a 4XX or 5XX response.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Google_GenAI_Interactions_IFiles_UploadAsync_" data-uid="Google.GenAI.Interactions.IFiles.UploadAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_IFiles_UploadAsync_System_String_System_String_System_Byte___Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.IFiles.UploadAsync(System.String,System.String,System.Byte[],Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions,System.Threading.CancellationToken)">
+    <span dir="auto">UploadAsync(string, string, byte[], UploadEnvironmentFileOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L55"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Uploads in-memory byte content into an environment workspace using the resumable upload protocol.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;UploadEnvironmentFileResponse&gt; UploadAsync(string environment, string path, byte[] content, UploadEnvironmentFileOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>environment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>content</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions.html">UploadEnvironmentFileOptions</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileResponse.html">UploadEnvironmentFileResponse</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Interactions_IFiles_UploadAsync_System_String_System_String_System_Byte___Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The session start request honors <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions.html#Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_RetryConfig">RetryConfig</a> or the SDK retry configuration; each chunk is sent once.</p>
+</div>
+
+
+
+
+  <a id="Google_GenAI_Interactions_IFiles_UploadAsync_" data-uid="Google.GenAI.Interactions.IFiles.UploadAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_IFiles_UploadAsync_System_String_System_String_System_IO_Stream_Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.IFiles.UploadAsync(System.String,System.String,System.IO.Stream,Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions,System.Threading.CancellationToken)">
+    <span dir="auto">UploadAsync(string, string, Stream, UploadEnvironmentFileOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L67"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Uploads a stream of data into an environment workspace using the resumable upload protocol.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;UploadEnvironmentFileResponse&gt; UploadAsync(string environment, string path, Stream stream, UploadEnvironmentFileOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>environment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>stream</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions.html">UploadEnvironmentFileOptions</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileResponse.html">UploadEnvironmentFileResponse</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Interactions_IFiles_UploadAsync_System_String_System_String_System_IO_Stream_Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The session start request honors <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions.html#Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_RetryConfig">RetryConfig</a> or the SDK retry configuration; each chunk is sent once.</p>
+</div>
+
+
+
+
+  <a id="Google_GenAI_Interactions_IFiles_UploadAsync_" data-uid="Google.GenAI.Interactions.IFiles.UploadAsync*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_IFiles_UploadAsync_System_String_System_String_System_String_Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_System_Threading_CancellationToken_" data-uid="Google.GenAI.Interactions.IFiles.UploadAsync(System.String,System.String,System.String,Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions,System.Threading.CancellationToken)">
+    <span dir="auto">UploadAsync(string, string, string, UploadEnvironmentFileOptions?, CancellationToken)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L43"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Uploads a local file into an environment workspace using the resumable upload protocol.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task&lt;UploadEnvironmentFileResponse&gt; UploadAsync(string environment, string path, string localFilePath, UploadEnvironmentFileOptions? options = null, CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>environment</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>localFilePath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions.html">UploadEnvironmentFileOptions</a></dt>
+    <dd></dd>
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileResponse.html">UploadEnvironmentFileResponse</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="Google_GenAI_Interactions_IFiles_UploadAsync_System_String_System_String_System_String_Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The session start request honors <a class="xref" href="Google.GenAI.Interactions.Models.Requests.UploadEnvironmentFileOptions.html#Google_GenAI_Interactions_Models_Requests_UploadEnvironmentFileOptions_RetryConfig">RetryConfig</a> or the SDK retry configuration; each chunk is sent once.</p>
+</div>
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Files.Custom.cs/#L37" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

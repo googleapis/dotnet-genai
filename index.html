@@ -79,6 +79,7 @@ Google's generative models into their .NET applications. It supports the
 <a href="https://ai.google.dev/gemini-api/docs">Gemini Developer API</a> and
 <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform">Gemini platform</a>
 APIs.</p>
+<p>New: The GenAI SDK now includes experimental support for the <a href="#interactions">Interactions API</a>!</p>
 <h2 id="supported-net-version">Supported .NET version</h2>
 <p>This library is built for net8.0 and netstandard2.0.</p>
 <h2 id="full-api-reference">Full API Reference</h2>
@@ -1590,6 +1591,34 @@ public class Files {
 
   }
 }
+</code></pre>
+<h2 id="interactions">Interactions</h2>
+<div class="WARNING">
+<h5>Warning</h5>
+<p><strong>Interactions API is Experimental</strong></p>
+<p>The Interactions API (<code>client.Interactions</code>, <code>client.Agents</code>, <code>client.Environments</code>, <code>client.Triggers</code>, <code>client.Webhooks</code>) is currently an experimental preview.
+Method signatures, serialization models, and internal converters may change in upcoming releases.</p>
+</div>
+<p>The Interactions API allows you to create and manage interactions with models.</p>
+<h3 id="create-an-interaction">Create an Interaction</h3>
+<pre><code class="lang-csharp">using Google.GenAI;
+using Google.GenAI.Interactions.Models.Interactions;
+
+// Create a client (Gemini API or Vertex AI)
+var client = new Client();
+
+var parameters = new CreateModelInteraction
+{
+    Input = &quot;What is your name?&quot;,
+    Model = &quot;gemini-3.8-flash&quot;,
+};
+
+var response = await client.Interactions.CreateAsync(parameters);
+var interaction = response.Interaction;
+
+Console.WriteLine($&quot;Interaction ID: {interaction?.Id}&quot;);
+Console.WriteLine($&quot;Status: {interaction?.Status}&quot;);
+Console.WriteLine($&quot;Output: {interaction?.OutputText}&quot;);
 </code></pre>
 
 </article>

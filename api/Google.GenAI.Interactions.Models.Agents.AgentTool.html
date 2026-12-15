@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AgentTool | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AgentTool | Google GenAI .NET SDK ">
+      
+      <meta name="description" content="A tool that the agent can use.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_Models_Agents_AgentTool.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.Models.Agents.AgentTool%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool">
+
+
+
+  <h1 id="Google_GenAI_Interactions_Models_Agents_AgentTool" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool" class="text-break">
+    <span dir="auto">Class AgentTool</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L99"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a>.<a class="xref" href="Google.GenAI.Interactions.Models.html">Models</a>.<a class="xref" href="Google.GenAI.Interactions.Models.Agents.html">Agents</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A tool that the agent can use.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonConverter(typeof(AgentToolConverterFactory))]
+public class AgentTool : IOpenUnion</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AgentTool</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Google.GenAI.Interactions.Models.IOpenUnion.html">IOpenUnion</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool__ctor_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.#ctor*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool__ctor_Google_GenAI_Interactions_Models_Agents_AgentToolType_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.#ctor(Google.GenAI.Interactions.Models.Agents.AgentToolType)">
+    <span dir="auto">AgentTool(AgentToolType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L103"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AgentTool(AgentToolType type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentToolType.html">AgentToolType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CodeExecution_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CodeExecution*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CodeExecution" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CodeExecution">
+    <span dir="auto">CodeExecution</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L108"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CodeExecution? CodeExecution { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecution.html">CodeExecution</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_Function_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.Function*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_Function" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.Function">
+    <span dir="auto">Function</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L112"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Function? Function { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Function.html">Function</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_GoogleSearch_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.GoogleSearch*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_GoogleSearch" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.GoogleSearch">
+    <span dir="auto">GoogleSearch</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L116"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleSearch? GoogleSearch { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearch.html">GoogleSearch</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_MCPServer_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.MCPServer*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_MCPServer" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.MCPServer">
+    <span dir="auto">MCPServer</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L120"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MCPServer? MCPServer { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServer.html">MCPServer</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_Type_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.Type*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_Type" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.Type">
+    <span dir="auto">Type</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L128"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AgentToolType Type { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentToolType.html">AgentToolType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_UnknownRaw_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.UnknownRaw*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_UnknownRaw" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.UnknownRaw">
+    <span dir="auto">UnknownRaw</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L130"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonIgnore]
+public JsonElement? UnknownRaw { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_URLContext_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.URLContext*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_URLContext" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.URLContext">
+    <span dir="auto">URLContext</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public URLContext? URLContext { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContext.html">URLContext</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateCodeExecution_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateCodeExecution*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateCodeExecution_Google_GenAI_Interactions_Models_Interactions_CodeExecution_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateCodeExecution(Google.GenAI.Interactions.Models.Interactions.CodeExecution)">
+    <span dir="auto">CreateCodeExecution(CodeExecution)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L147"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AgentTool CreateCodeExecution(CodeExecution codeExecution)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codeExecution</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecution.html">CodeExecution</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateFunction_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateFunction*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateFunction_Google_GenAI_Interactions_Models_Interactions_Function_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateFunction(Google.GenAI.Interactions.Models.Interactions.Function)">
+    <span dir="auto">CreateFunction(Function)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L155"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AgentTool CreateFunction(Function function)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>function</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Function.html">Function</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateGoogleSearch_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateGoogleSearch*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateGoogleSearch_Google_GenAI_Interactions_Models_Interactions_GoogleSearch_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateGoogleSearch(Google.GenAI.Interactions.Models.Interactions.GoogleSearch)">
+    <span dir="auto">CreateGoogleSearch(GoogleSearch)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L163"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AgentTool CreateGoogleSearch(GoogleSearch googleSearch)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleSearch</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearch.html">GoogleSearch</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateMcpServer_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateMcpServer*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateMcpServer_Google_GenAI_Interactions_Models_Interactions_MCPServer_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateMcpServer(Google.GenAI.Interactions.Models.Interactions.MCPServer)">
+    <span dir="auto">CreateMcpServer(MCPServer)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L171"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AgentTool CreateMcpServer(MCPServer mcpServer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mcpServer</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServer.html">MCPServer</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateUnknown_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateUnknown_System_Text_Json_JsonElement_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateUnknown(System.Text.Json.JsonElement)">
+    <span dir="auto">CreateUnknown(JsonElement)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L133"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AgentTool CreateUnknown(JsonElement raw)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>raw</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateUrlContext_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateUrlContext*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_CreateUrlContext_Google_GenAI_Interactions_Models_Interactions_URLContext_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.CreateUrlContext(Google.GenAI.Interactions.Models.Interactions.URLContext)">
+    <span dir="auto">CreateUrlContext(URLContext)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AgentTool CreateUrlContext(URLContext urlContext)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>urlContext</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContext.html">URLContext</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_IsUnknown_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.IsUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_IsUnknown" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.IsUnknown">
+    <span dir="auto">IsUnknown()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L138"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsUnknown()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="operators">Operators
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_Google_GenAI_Interactions_Models_Interactions_CodeExecution__Google_GenAI_Interactions_Models_Agents_AgentTool" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit(Google.GenAI.Interactions.Models.Interactions.CodeExecution)~Google.GenAI.Interactions.Models.Agents.AgentTool">
+    <span dir="auto">implicit operator AgentTool?(CodeExecution?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L191"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a>. Equivalent to <code>CreateCodeExecution(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator AgentTool?(CodeExecution? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecution.html">CodeExecution</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_Google_GenAI_Interactions_Models_Interactions_Function__Google_GenAI_Interactions_Models_Agents_AgentTool" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit(Google.GenAI.Interactions.Models.Interactions.Function)~Google.GenAI.Interactions.Models.Agents.AgentTool">
+    <span dir="auto">implicit operator AgentTool?(Function?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L198"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a>. Equivalent to <code>CreateFunction(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator AgentTool?(Function? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.Function.html">Function</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleSearch__Google_GenAI_Interactions_Models_Agents_AgentTool" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleSearch)~Google.GenAI.Interactions.Models.Agents.AgentTool">
+    <span dir="auto">implicit operator AgentTool?(GoogleSearch?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L205"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a>. Equivalent to <code>CreateGoogleSearch(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator AgentTool?(GoogleSearch? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearch.html">GoogleSearch</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_Google_GenAI_Interactions_Models_Interactions_MCPServer__Google_GenAI_Interactions_Models_Agents_AgentTool" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit(Google.GenAI.Interactions.Models.Interactions.MCPServer)~Google.GenAI.Interactions.Models.Agents.AgentTool">
+    <span dir="auto">implicit operator AgentTool?(MCPServer?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L212"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a>. Equivalent to <code>CreateMcpServer(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator AgentTool?(MCPServer? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServer.html">MCPServer</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Agents_AgentTool_op_Implicit_Google_GenAI_Interactions_Models_Interactions_URLContext__Google_GenAI_Interactions_Models_Agents_AgentTool" data-uid="Google.GenAI.Interactions.Models.Agents.AgentTool.op_Implicit(Google.GenAI.Interactions.Models.Interactions.URLContext)~Google.GenAI.Interactions.Models.Agents.AgentTool">
+    <span dir="auto">implicit operator AgentTool?(URLContext?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L219"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a>. Equivalent to <code>CreateUrlContext(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator AgentTool?(URLContext? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContext.html">URLContext</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Agents.AgentTool.html">AgentTool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Agents/AgentTool.cs/#L99" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

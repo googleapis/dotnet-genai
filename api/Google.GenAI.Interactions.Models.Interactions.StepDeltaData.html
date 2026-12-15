@@ -1,0 +1,3407 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class StepDeltaData | Google GenAI .NET SDK </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class StepDeltaData | Google GenAI .NET SDK ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/googleapis/dotnet-genai/new/main/apiSpec/new?filename=Google_GenAI_Interactions_Models_Interactions_StepDeltaData.md&amp;value=---%0Auid%3A%20Google.GenAI.Interactions.Models.Interactions.StepDeltaData%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+
+
+
+  <h1 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData" class="text-break">
+    <span dir="auto">Class StepDeltaData</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L191"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Google</span>.<a class="xref" href="Google.GenAI.html">GenAI</a>.<a class="xref" href="Google.GenAI.Interactions.html">Interactions</a>.<a class="xref" href="Google.GenAI.Interactions.Models.html">Models</a>.<a class="xref" href="Google.GenAI.Interactions.Models.Interactions.html">Interactions</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Google.GenAI.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonConverter(typeof(StepDeltaDataConverterFactory))]
+public class StepDeltaData : IOpenUnion</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">StepDeltaData</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="Google.GenAI.Interactions.Models.IOpenUnion.html">IOpenUnion</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData__ctor_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.#ctor*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData__ctor_Google_GenAI_Interactions_Models_Interactions_StepDeltaDataType_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.#ctor(Google.GenAI.Interactions.Models.Interactions.StepDeltaDataType)">
+    <span dir="auto">StepDeltaData(StepDeltaDataType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L195"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StepDeltaData(StepDeltaDataType type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaDataType.html">StepDeltaDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ArgumentsDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ArgumentsDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ArgumentsDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ArgumentsDelta">
+    <span dir="auto">ArgumentsDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L200"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ArgumentsDelta? ArgumentsDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ArgumentsDelta.html">ArgumentsDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_AudioDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.AudioDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_AudioDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.AudioDelta">
+    <span dir="auto">AudioDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L204"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AudioDelta? AudioDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.AudioDelta.html">AudioDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CodeExecutionCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CodeExecutionCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CodeExecutionCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CodeExecutionCallDelta">
+    <span dir="auto">CodeExecutionCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L208"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CodeExecutionCallDelta? CodeExecutionCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallDelta.html">CodeExecutionCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CodeExecutionResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CodeExecutionResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CodeExecutionResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CodeExecutionResultDelta">
+    <span dir="auto">CodeExecutionResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L212"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public CodeExecutionResultDelta? CodeExecutionResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultDelta.html">CodeExecutionResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_DocumentDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.DocumentDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_DocumentDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.DocumentDelta">
+    <span dir="auto">DocumentDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L216"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DocumentDelta? DocumentDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.DocumentDelta.html">DocumentDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_FileSearchCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.FileSearchCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_FileSearchCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.FileSearchCallDelta">
+    <span dir="auto">FileSearchCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L220"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FileSearchCallDelta? FileSearchCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchCallDelta.html">FileSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_FileSearchResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.FileSearchResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_FileSearchResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.FileSearchResultDelta">
+    <span dir="auto">FileSearchResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L224"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FileSearchResultDelta? FileSearchResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchResultDelta.html">FileSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_FunctionResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.FunctionResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_FunctionResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.FunctionResultDelta">
+    <span dir="auto">FunctionResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L228"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FunctionResultDelta? FunctionResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionResultDelta.html">FunctionResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleMapsCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleMapsCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleMapsCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleMapsCallDelta">
+    <span dir="auto">GoogleMapsCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L232"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleMapsCallDelta? GoogleMapsCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallDelta.html">GoogleMapsCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleMapsResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleMapsResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleMapsResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleMapsResultDelta">
+    <span dir="auto">GoogleMapsResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L236"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleMapsResultDelta? GoogleMapsResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultDelta.html">GoogleMapsResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleSearchCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleSearchCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleSearchCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleSearchCallDelta">
+    <span dir="auto">GoogleSearchCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L240"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleSearchCallDelta? GoogleSearchCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallDelta.html">GoogleSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleSearchResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleSearchResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_GoogleSearchResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.GoogleSearchResultDelta">
+    <span dir="auto">GoogleSearchResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L244"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GoogleSearchResultDelta? GoogleSearchResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultDelta.html">GoogleSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ImageAnnotationDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ImageAnnotationDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ImageAnnotationDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ImageAnnotationDelta">
+    <span dir="auto">ImageAnnotationDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L248"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ImageAnnotationDelta? ImageAnnotationDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ImageAnnotationDelta.html">ImageAnnotationDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ImageDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ImageDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ImageDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ImageDelta">
+    <span dir="auto">ImageDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L252"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ImageDelta? ImageDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ImageDelta.html">ImageDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_MCPServerToolCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.MCPServerToolCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_MCPServerToolCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.MCPServerToolCallDelta">
+    <span dir="auto">MCPServerToolCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L256"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MCPServerToolCallDelta? MCPServerToolCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallDelta.html">MCPServerToolCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_MCPServerToolResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.MCPServerToolResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_MCPServerToolResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.MCPServerToolResultDelta">
+    <span dir="auto">MCPServerToolResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L260"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MCPServerToolResultDelta? MCPServerToolResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultDelta.html">MCPServerToolResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ProcessingCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ProcessingCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ProcessingCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ProcessingCallDelta">
+    <span dir="auto">ProcessingCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L264"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ProcessingCallDelta? ProcessingCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingCallDelta.html">ProcessingCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ProcessingResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ProcessingResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ProcessingResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ProcessingResultDelta">
+    <span dir="auto">ProcessingResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L268"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ProcessingResultDelta? ProcessingResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingResultDelta.html">ProcessingResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_RetrievalCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.RetrievalCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_RetrievalCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.RetrievalCallDelta">
+    <span dir="auto">RetrievalCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L272"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RetrievalCallDelta? RetrievalCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalCallDelta.html">RetrievalCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_RetrievalResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.RetrievalResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_RetrievalResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.RetrievalResultDelta">
+    <span dir="auto">RetrievalResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L276"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RetrievalResultDelta? RetrievalResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalResultDelta.html">RetrievalResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_TextAnnotationDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.TextAnnotationDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_TextAnnotationDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.TextAnnotationDelta">
+    <span dir="auto">TextAnnotationDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L280"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TextAnnotationDelta? TextAnnotationDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.TextAnnotationDelta.html">TextAnnotationDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_TextDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.TextDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_TextDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.TextDelta">
+    <span dir="auto">TextDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L284"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TextDelta? TextDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.TextDelta.html">TextDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ThoughtSignatureDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ThoughtSignatureDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ThoughtSignatureDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ThoughtSignatureDelta">
+    <span dir="auto">ThoughtSignatureDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L288"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ThoughtSignatureDelta? ThoughtSignatureDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtSignatureDelta.html">ThoughtSignatureDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ThoughtSummaryDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ThoughtSummaryDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ThoughtSummaryDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ThoughtSummaryDelta">
+    <span dir="auto">ThoughtSummaryDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L292"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ThoughtSummaryDelta? ThoughtSummaryDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtSummaryDelta.html">ThoughtSummaryDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ToolSearchCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ToolSearchCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ToolSearchCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ToolSearchCallDelta">
+    <span dir="auto">ToolSearchCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L296"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToolSearchCallDelta? ToolSearchCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchCallDelta.html">ToolSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ToolSearchResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ToolSearchResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_ToolSearchResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.ToolSearchResultDelta">
+    <span dir="auto">ToolSearchResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L300"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ToolSearchResultDelta? ToolSearchResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchResultDelta.html">ToolSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_Type_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.Type*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_Type" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.Type">
+    <span dir="auto">Type</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L316"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StepDeltaDataType Type { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaDataType.html">StepDeltaDataType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_UnknownRaw_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.UnknownRaw*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_UnknownRaw" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.UnknownRaw">
+    <span dir="auto">UnknownRaw</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L318"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonIgnore]
+public JsonElement? UnknownRaw { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_URLContextCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.URLContextCallDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_URLContextCallDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.URLContextCallDelta">
+    <span dir="auto">URLContextCallDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L304"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public URLContextCallDelta? URLContextCallDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextCallDelta.html">URLContextCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_URLContextResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.URLContextResultDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_URLContextResultDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.URLContextResultDelta">
+    <span dir="auto">URLContextResultDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L308"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public URLContextResultDelta? URLContextResultDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextResultDelta.html">URLContextResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_VideoDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.VideoDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_VideoDelta" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.VideoDelta">
+    <span dir="auto">VideoDelta</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L312"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoDelta? VideoDelta { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.VideoDelta.html">VideoDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateArgumentsDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateArgumentsDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateArgumentsDelta_Google_GenAI_Interactions_Models_Interactions_ArgumentsDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateArgumentsDelta(Google.GenAI.Interactions.Models.Interactions.ArgumentsDelta)">
+    <span dir="auto">CreateArgumentsDelta(ArgumentsDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L335"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateArgumentsDelta(ArgumentsDelta argumentsDelta)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>argumentsDelta</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ArgumentsDelta.html">ArgumentsDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateAudio_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateAudio*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateAudio_Google_GenAI_Interactions_Models_Interactions_AudioDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateAudio(Google.GenAI.Interactions.Models.Interactions.AudioDelta)">
+    <span dir="auto">CreateAudio(AudioDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L343"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateAudio(AudioDelta audio)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>audio</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.AudioDelta.html">AudioDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateCodeExecutionCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateCodeExecutionCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateCodeExecutionCall_Google_GenAI_Interactions_Models_Interactions_CodeExecutionCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateCodeExecutionCall(Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallDelta)">
+    <span dir="auto">CreateCodeExecutionCall(CodeExecutionCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L351"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateCodeExecutionCall(CodeExecutionCallDelta codeExecutionCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codeExecutionCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallDelta.html">CodeExecutionCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateCodeExecutionResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateCodeExecutionResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateCodeExecutionResult_Google_GenAI_Interactions_Models_Interactions_CodeExecutionResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateCodeExecutionResult(Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultDelta)">
+    <span dir="auto">CreateCodeExecutionResult(CodeExecutionResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L359"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateCodeExecutionResult(CodeExecutionResultDelta codeExecutionResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codeExecutionResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultDelta.html">CodeExecutionResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateDocument_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateDocument*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateDocument_Google_GenAI_Interactions_Models_Interactions_DocumentDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateDocument(Google.GenAI.Interactions.Models.Interactions.DocumentDelta)">
+    <span dir="auto">CreateDocument(DocumentDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L367"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateDocument(DocumentDelta document)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>document</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.DocumentDelta.html">DocumentDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateFileSearchCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateFileSearchCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateFileSearchCall_Google_GenAI_Interactions_Models_Interactions_FileSearchCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateFileSearchCall(Google.GenAI.Interactions.Models.Interactions.FileSearchCallDelta)">
+    <span dir="auto">CreateFileSearchCall(FileSearchCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L375"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateFileSearchCall(FileSearchCallDelta fileSearchCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fileSearchCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchCallDelta.html">FileSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateFileSearchResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateFileSearchResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateFileSearchResult_Google_GenAI_Interactions_Models_Interactions_FileSearchResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateFileSearchResult(Google.GenAI.Interactions.Models.Interactions.FileSearchResultDelta)">
+    <span dir="auto">CreateFileSearchResult(FileSearchResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L383"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateFileSearchResult(FileSearchResultDelta fileSearchResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fileSearchResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchResultDelta.html">FileSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateFunctionResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateFunctionResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateFunctionResult_Google_GenAI_Interactions_Models_Interactions_FunctionResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateFunctionResult(Google.GenAI.Interactions.Models.Interactions.FunctionResultDelta)">
+    <span dir="auto">CreateFunctionResult(FunctionResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L391"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateFunctionResult(FunctionResultDelta functionResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>functionResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionResultDelta.html">FunctionResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleMapsCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleMapsCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleMapsCall_Google_GenAI_Interactions_Models_Interactions_GoogleMapsCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleMapsCall(Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallDelta)">
+    <span dir="auto">CreateGoogleMapsCall(GoogleMapsCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L399"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateGoogleMapsCall(GoogleMapsCallDelta googleMapsCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleMapsCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallDelta.html">GoogleMapsCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleMapsResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleMapsResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleMapsResult_Google_GenAI_Interactions_Models_Interactions_GoogleMapsResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleMapsResult(Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultDelta)">
+    <span dir="auto">CreateGoogleMapsResult(GoogleMapsResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L407"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateGoogleMapsResult(GoogleMapsResultDelta googleMapsResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleMapsResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultDelta.html">GoogleMapsResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleSearchCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleSearchCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleSearchCall_Google_GenAI_Interactions_Models_Interactions_GoogleSearchCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleSearchCall(Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallDelta)">
+    <span dir="auto">CreateGoogleSearchCall(GoogleSearchCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L415"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateGoogleSearchCall(GoogleSearchCallDelta googleSearchCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleSearchCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallDelta.html">GoogleSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleSearchResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleSearchResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateGoogleSearchResult_Google_GenAI_Interactions_Models_Interactions_GoogleSearchResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateGoogleSearchResult(Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultDelta)">
+    <span dir="auto">CreateGoogleSearchResult(GoogleSearchResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L423"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateGoogleSearchResult(GoogleSearchResultDelta googleSearchResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>googleSearchResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultDelta.html">GoogleSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateImage_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateImage*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateImage_Google_GenAI_Interactions_Models_Interactions_ImageDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateImage(Google.GenAI.Interactions.Models.Interactions.ImageDelta)">
+    <span dir="auto">CreateImage(ImageDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L439"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateImage(ImageDelta image)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>image</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ImageDelta.html">ImageDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateImageAnnotationDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateImageAnnotationDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateImageAnnotationDelta_Google_GenAI_Interactions_Models_Interactions_ImageAnnotationDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateImageAnnotationDelta(Google.GenAI.Interactions.Models.Interactions.ImageAnnotationDelta)">
+    <span dir="auto">CreateImageAnnotationDelta(ImageAnnotationDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L431"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateImageAnnotationDelta(ImageAnnotationDelta imageAnnotationDelta)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>imageAnnotationDelta</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ImageAnnotationDelta.html">ImageAnnotationDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateMcpServerToolCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateMcpServerToolCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateMcpServerToolCall_Google_GenAI_Interactions_Models_Interactions_MCPServerToolCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateMcpServerToolCall(Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallDelta)">
+    <span dir="auto">CreateMcpServerToolCall(MCPServerToolCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L447"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateMcpServerToolCall(MCPServerToolCallDelta mcpServerToolCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mcpServerToolCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallDelta.html">MCPServerToolCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateMcpServerToolResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateMcpServerToolResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateMcpServerToolResult_Google_GenAI_Interactions_Models_Interactions_MCPServerToolResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateMcpServerToolResult(Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultDelta)">
+    <span dir="auto">CreateMcpServerToolResult(MCPServerToolResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L455"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateMcpServerToolResult(MCPServerToolResultDelta mcpServerToolResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mcpServerToolResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultDelta.html">MCPServerToolResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateProcessingCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateProcessingCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateProcessingCall_Google_GenAI_Interactions_Models_Interactions_ProcessingCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateProcessingCall(Google.GenAI.Interactions.Models.Interactions.ProcessingCallDelta)">
+    <span dir="auto">CreateProcessingCall(ProcessingCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L463"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateProcessingCall(ProcessingCallDelta processingCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>processingCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingCallDelta.html">ProcessingCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateProcessingResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateProcessingResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateProcessingResult_Google_GenAI_Interactions_Models_Interactions_ProcessingResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateProcessingResult(Google.GenAI.Interactions.Models.Interactions.ProcessingResultDelta)">
+    <span dir="auto">CreateProcessingResult(ProcessingResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L471"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateProcessingResult(ProcessingResultDelta processingResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>processingResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingResultDelta.html">ProcessingResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateRetrievalCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateRetrievalCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateRetrievalCall_Google_GenAI_Interactions_Models_Interactions_RetrievalCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateRetrievalCall(Google.GenAI.Interactions.Models.Interactions.RetrievalCallDelta)">
+    <span dir="auto">CreateRetrievalCall(RetrievalCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L479"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateRetrievalCall(RetrievalCallDelta retrievalCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>retrievalCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalCallDelta.html">RetrievalCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateRetrievalResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateRetrievalResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateRetrievalResult_Google_GenAI_Interactions_Models_Interactions_RetrievalResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateRetrievalResult(Google.GenAI.Interactions.Models.Interactions.RetrievalResultDelta)">
+    <span dir="auto">CreateRetrievalResult(RetrievalResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L487"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateRetrievalResult(RetrievalResultDelta retrievalResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>retrievalResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalResultDelta.html">RetrievalResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateText_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateText*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateText_Google_GenAI_Interactions_Models_Interactions_TextDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateText(Google.GenAI.Interactions.Models.Interactions.TextDelta)">
+    <span dir="auto">CreateText(TextDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L503"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateText(TextDelta text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.TextDelta.html">TextDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateTextAnnotationDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateTextAnnotationDelta*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateTextAnnotationDelta_Google_GenAI_Interactions_Models_Interactions_TextAnnotationDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateTextAnnotationDelta(Google.GenAI.Interactions.Models.Interactions.TextAnnotationDelta)">
+    <span dir="auto">CreateTextAnnotationDelta(TextAnnotationDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L495"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateTextAnnotationDelta(TextAnnotationDelta textAnnotationDelta)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>textAnnotationDelta</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.TextAnnotationDelta.html">TextAnnotationDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateThoughtSignature_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateThoughtSignature*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateThoughtSignature_Google_GenAI_Interactions_Models_Interactions_ThoughtSignatureDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateThoughtSignature(Google.GenAI.Interactions.Models.Interactions.ThoughtSignatureDelta)">
+    <span dir="auto">CreateThoughtSignature(ThoughtSignatureDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L511"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateThoughtSignature(ThoughtSignatureDelta thoughtSignature)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thoughtSignature</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtSignatureDelta.html">ThoughtSignatureDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateThoughtSummary_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateThoughtSummary*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateThoughtSummary_Google_GenAI_Interactions_Models_Interactions_ThoughtSummaryDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateThoughtSummary(Google.GenAI.Interactions.Models.Interactions.ThoughtSummaryDelta)">
+    <span dir="auto">CreateThoughtSummary(ThoughtSummaryDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L519"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateThoughtSummary(ThoughtSummaryDelta thoughtSummary)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>thoughtSummary</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtSummaryDelta.html">ThoughtSummaryDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateToolSearchCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateToolSearchCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateToolSearchCall_Google_GenAI_Interactions_Models_Interactions_ToolSearchCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateToolSearchCall(Google.GenAI.Interactions.Models.Interactions.ToolSearchCallDelta)">
+    <span dir="auto">CreateToolSearchCall(ToolSearchCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L527"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateToolSearchCall(ToolSearchCallDelta toolSearchCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toolSearchCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchCallDelta.html">ToolSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateToolSearchResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateToolSearchResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateToolSearchResult_Google_GenAI_Interactions_Models_Interactions_ToolSearchResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateToolSearchResult(Google.GenAI.Interactions.Models.Interactions.ToolSearchResultDelta)">
+    <span dir="auto">CreateToolSearchResult(ToolSearchResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L535"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateToolSearchResult(ToolSearchResultDelta toolSearchResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>toolSearchResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchResultDelta.html">ToolSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateUnknown_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateUnknown_System_Text_Json_JsonElement_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateUnknown(System.Text.Json.JsonElement)">
+    <span dir="auto">CreateUnknown(JsonElement)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L321"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateUnknown(JsonElement raw)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>raw</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateUrlContextCall_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateUrlContextCall*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateUrlContextCall_Google_GenAI_Interactions_Models_Interactions_URLContextCallDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateUrlContextCall(Google.GenAI.Interactions.Models.Interactions.URLContextCallDelta)">
+    <span dir="auto">CreateUrlContextCall(URLContextCallDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L543"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateUrlContextCall(URLContextCallDelta urlContextCall)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>urlContextCall</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextCallDelta.html">URLContextCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateUrlContextResult_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateUrlContextResult*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateUrlContextResult_Google_GenAI_Interactions_Models_Interactions_URLContextResultDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateUrlContextResult(Google.GenAI.Interactions.Models.Interactions.URLContextResultDelta)">
+    <span dir="auto">CreateUrlContextResult(URLContextResultDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L551"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateUrlContextResult(URLContextResultDelta urlContextResult)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>urlContextResult</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextResultDelta.html">URLContextResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateVideo_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateVideo*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_CreateVideo_Google_GenAI_Interactions_Models_Interactions_VideoDelta_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.CreateVideo(Google.GenAI.Interactions.Models.Interactions.VideoDelta)">
+    <span dir="auto">CreateVideo(VideoDelta)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L559"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StepDeltaData CreateVideo(VideoDelta video)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>video</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.VideoDelta.html">VideoDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_IsUnknown_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.IsUnknown*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_IsUnknown" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.IsUnknown">
+    <span dir="auto">IsUnknown()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L326"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsUnknown()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="operators">Operators
+</h2>
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ArgumentsDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ArgumentsDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ArgumentsDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L571"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateArgumentsDelta(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ArgumentsDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ArgumentsDelta.html">ArgumentsDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_AudioDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.AudioDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(AudioDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L578"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateAudio(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(AudioDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.AudioDelta.html">AudioDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_CodeExecutionCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(CodeExecutionCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L585"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateCodeExecutionCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(CodeExecutionCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionCallDelta.html">CodeExecutionCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_CodeExecutionResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(CodeExecutionResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L592"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateCodeExecutionResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(CodeExecutionResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.CodeExecutionResultDelta.html">CodeExecutionResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_DocumentDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.DocumentDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(DocumentDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L599"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateDocument(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(DocumentDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.DocumentDelta.html">DocumentDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FileSearchCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FileSearchCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(FileSearchCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L606"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateFileSearchCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(FileSearchCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchCallDelta.html">FileSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FileSearchResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FileSearchResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(FileSearchResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L613"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateFileSearchResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(FileSearchResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FileSearchResultDelta.html">FileSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_FunctionResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.FunctionResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(FunctionResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L620"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateFunctionResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(FunctionResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.FunctionResultDelta.html">FunctionResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleMapsCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(GoogleMapsCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L627"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateGoogleMapsCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(GoogleMapsCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsCallDelta.html">GoogleMapsCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleMapsResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(GoogleMapsResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L634"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateGoogleMapsResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(GoogleMapsResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleMapsResultDelta.html">GoogleMapsResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleSearchCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(GoogleSearchCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L641"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateGoogleSearchCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(GoogleSearchCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchCallDelta.html">GoogleSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_GoogleSearchResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(GoogleSearchResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L648"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateGoogleSearchResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(GoogleSearchResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.GoogleSearchResultDelta.html">GoogleSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ImageAnnotationDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ImageAnnotationDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ImageAnnotationDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L655"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateImageAnnotationDelta(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ImageAnnotationDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ImageAnnotationDelta.html">ImageAnnotationDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ImageDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ImageDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ImageDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L662"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateImage(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ImageDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ImageDelta.html">ImageDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_MCPServerToolCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(MCPServerToolCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L669"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateMcpServerToolCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(MCPServerToolCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolCallDelta.html">MCPServerToolCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_MCPServerToolResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(MCPServerToolResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L676"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateMcpServerToolResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(MCPServerToolResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.MCPServerToolResultDelta.html">MCPServerToolResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ProcessingCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ProcessingCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ProcessingCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L683"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateProcessingCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ProcessingCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingCallDelta.html">ProcessingCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ProcessingResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ProcessingResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ProcessingResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L690"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateProcessingResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ProcessingResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ProcessingResultDelta.html">ProcessingResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_RetrievalCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.RetrievalCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(RetrievalCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L697"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateRetrievalCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(RetrievalCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalCallDelta.html">RetrievalCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_RetrievalResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.RetrievalResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(RetrievalResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L704"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateRetrievalResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(RetrievalResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.RetrievalResultDelta.html">RetrievalResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_TextAnnotationDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.TextAnnotationDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(TextAnnotationDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L711"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateTextAnnotationDelta(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(TextAnnotationDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.TextAnnotationDelta.html">TextAnnotationDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_TextDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.TextDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(TextDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L718"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateText(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(TextDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.TextDelta.html">TextDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ThoughtSignatureDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ThoughtSignatureDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ThoughtSignatureDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L725"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateThoughtSignature(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ThoughtSignatureDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtSignatureDelta.html">ThoughtSignatureDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ThoughtSummaryDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ThoughtSummaryDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ThoughtSummaryDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L732"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateThoughtSummary(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ThoughtSummaryDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ThoughtSummaryDelta.html">ThoughtSummaryDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ToolSearchCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ToolSearchCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ToolSearchCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L739"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateToolSearchCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ToolSearchCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchCallDelta.html">ToolSearchCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_ToolSearchResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.ToolSearchResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(ToolSearchResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L746"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateToolSearchResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(ToolSearchResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.ToolSearchResultDelta.html">ToolSearchResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_URLContextCallDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.URLContextCallDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(URLContextCallDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L753"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateUrlContextCall(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(URLContextCallDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextCallDelta.html">URLContextCallDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_URLContextResultDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.URLContextResultDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(URLContextResultDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L760"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateUrlContextResult(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(URLContextResultDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.URLContextResultDelta.html">URLContextResultDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_StepDeltaData_op_Implicit_Google_GenAI_Interactions_Models_Interactions_VideoDelta__Google_GenAI_Interactions_Models_Interactions_StepDeltaData" data-uid="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.op_Implicit(Google.GenAI.Interactions.Models.Interactions.VideoDelta)~Google.GenAI.Interactions.Models.Interactions.StepDeltaData">
+    <span dir="auto">implicit operator StepDeltaData?(VideoDelta?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L767"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Implicitly converts a value to <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a>. Equivalent to <code>CreateVideo(value)</code>.
+A null value converts to a null reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator StepDeltaData?(VideoDelta? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="Google.GenAI.Interactions.Models.Interactions.VideoDelta.html">VideoDelta</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.StepDeltaData.html">StepDeltaData</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/StepDeltaData.cs/#L191" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
