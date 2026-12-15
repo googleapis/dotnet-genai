@@ -32643,6 +32643,12 @@ references:
   commentId: F:Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.Agentic
   fullName: Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.Agentic
   nameWithType: ProcessingEnum.Agentic
+- uid: Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.Auto
+  name: Auto
+  href: api/Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.html#Google_GenAI_Interactions_Models_Interactions_ProcessingEnum_Auto
+  commentId: F:Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.Auto
+  fullName: Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.Auto
+  nameWithType: ProcessingEnum.Auto
 - uid: Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.Equals(Google.GenAI.Interactions.Models.Interactions.ProcessingEnum)
   name: Equals(ProcessingEnum?)
   href: api/Google.GenAI.Interactions.Models.Interactions.ProcessingEnum.html#Google_GenAI_Interactions_Models_Interactions_ProcessingEnum_Equals_Google_GenAI_Interactions_Models_Interactions_ProcessingEnum_
