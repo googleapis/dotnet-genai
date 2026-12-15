@@ -224,47 +224,11 @@ public InteractionAgentConfig? AgentConfig { get; set; }</code></pre>
 
 
 
-  <a id="Google_GenAI_Interactions_Models_Interactions_Interaction_CacheControl_" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.CacheControl*" data-overload></a>
-
-  <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_CacheControl" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.CacheControl">
-    <span dir="auto">CacheControl</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L76"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Input only. Request-level prefix caching controls for this turn. When omitted, the<br>
-project or platform default applies. Not stored or inherited across<br>
-<code>previous_interaction_id</code> turns.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;cache_control&quot;)]
-[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-public InteractionCacheControl? CacheControl { get; set; }</code></pre>
-  </div>
-
-
-
-
-
-  <h4 class="section">Property Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl.html">InteractionCacheControl</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
   <a id="Google_GenAI_Interactions_Models_Interactions_Interaction_CachedContent_" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.CachedContent*" data-overload></a>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_CachedContent" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.CachedContent">
     <span dir="auto">CachedContent</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L83"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L74"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The name of the cached content used as context to serve the prediction. Note: only used in explicit caching, where users can have control over caching (e.g. what content to cache) and enjoy guaranteed cost savings. Format: cachedContents/{cachedContent}</p>
@@ -299,7 +263,7 @@ public string? CachedContent { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_ContinuationIds" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.ContinuationIds">
     <span dir="auto">ContinuationIds</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L93"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L84"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The IDs of all server interactions merged into this response when automatic continuation is enabled, in order (ending with the final hop's ID).<br>
@@ -335,7 +299,7 @@ public List&lt;string&gt;? ContinuationIds { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_ContinuationToken" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.ContinuationToken">
     <span dir="auto">ContinuationToken</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L103"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L94"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Opaque token to resume a long decode. Output: set when status is<br>
@@ -372,7 +336,7 @@ public string? ContinuationToken { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Created" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Created">
     <span dir="auto">Created</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L111"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L102"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Required. Output only. The time at which the response was created in ISO 8601 format<br>
@@ -407,7 +371,7 @@ public string? Created { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Environment" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Environment">
     <span dir="auto">Environment</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L120"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L111"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The environment configuration for the interaction. Can be an object<br>
@@ -443,7 +407,7 @@ public InteractionEnvironment? Environment { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_EnvironmentId" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.EnvironmentId">
     <span dir="auto">EnvironmentId</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L128"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L119"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. The environment ID for the interaction. Only populated if environment<br>
@@ -478,7 +442,7 @@ public string? EnvironmentId { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Errors" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Errors">
     <span dir="auto">Errors</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L135"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L126"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Output only. Diagnostic faults / platform errors recorded on the interaction.</p>
@@ -512,7 +476,7 @@ public List&lt;Error&gt;? Errors { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_GenerationConfig" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.GenerationConfig">
     <span dir="auto">GenerationConfig</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L142"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L133"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Configuration parameters for model interactions.</p>
@@ -546,7 +510,7 @@ public GenerationConfig? GenerationConfig { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Id" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Id">
     <span dir="auto">Id</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L149"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L140"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Required. Output only. A unique identifier for the interaction completion.</p>
@@ -580,7 +544,7 @@ public string? Id { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Input" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Input">
     <span dir="auto">Input</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L156"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L147"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The input for the interaction.</p>
@@ -614,7 +578,7 @@ public InteractionsInput? Input { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Labels" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Labels">
     <span dir="auto">Labels</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L168"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L159"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The labels with user-defined metadata for the request.<br>
@@ -653,7 +617,7 @@ public Dictionary&lt;string, string&gt;? Labels { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Model" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Model">
     <span dir="auto">Model</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L175"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L166"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The model that will complete your prompt.\n\nSee <a href="https://aistudio.google.com/docs/models">models</a> for additional details.</p>
@@ -687,7 +651,7 @@ public Model? Model { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_OutputAudio" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.OutputAudio">
     <span dir="auto">OutputAudio</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L182"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L173"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>An audio content block.</p>
@@ -721,7 +685,7 @@ public AudioContent? OutputAudio { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_OutputImage" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.OutputImage">
     <span dir="auto">OutputImage</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L189"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L180"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>An image content block.</p>
@@ -755,7 +719,7 @@ public ImageContent? OutputImage { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_OutputText" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.OutputText">
     <span dir="auto">OutputText</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L198"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L189"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Concatenated text from the last model output in response to the current request.<br>
@@ -791,7 +755,7 @@ public string? OutputText { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_OutputVideo" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.OutputVideo">
     <span dir="auto">OutputVideo</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L205"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L196"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>A video content block.</p>
@@ -825,7 +789,7 @@ public VideoContent? OutputVideo { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_PreviousInteractionId" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.PreviousInteractionId">
     <span dir="auto">PreviousInteractionId</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L212"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L203"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The ID of the previous interaction, if any.</p>
@@ -859,7 +823,7 @@ public string? PreviousInteractionId { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_ResponseFormat" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.ResponseFormat">
     <span dir="auto">ResponseFormat</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L220"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L211"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Enforces that the generated response is a JSON object that complies with<br>
@@ -894,7 +858,7 @@ public InteractionResponseFormat? ResponseFormat { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_ResponseMimeType" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.ResponseMimeType">
     <span dir="auto">ResponseMimeType</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L227"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L218"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The mime type of the response. This is required if response_format is set.</p>
@@ -929,7 +893,7 @@ public string? ResponseMimeType { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_ResponseModalities" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.ResponseModalities">
     <span dir="auto">ResponseModalities</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L235"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L226"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The requested modalities of the response (TEXT, IMAGE, AUDIO).</p>
@@ -964,7 +928,7 @@ public List&lt;ResponseModality&gt;? ResponseModalities { get; set; }</code></pr
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_SafetySettings" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.SafetySettings">
     <span dir="auto">SafetySettings</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L243"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L234"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Safety settings for the interaction.</p>
@@ -998,7 +962,7 @@ public List&lt;SafetySetting&gt;? SafetySettings { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_ServiceTier" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.ServiceTier">
     <span dir="auto">ServiceTier</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L247"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L238"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -1031,7 +995,7 @@ public ServiceTier? ServiceTier { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Status" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Status">
     <span dir="auto">Status</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L254"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L245"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Required. Output only. The status of the interaction.</p>
@@ -1065,7 +1029,7 @@ public InteractionStatus Status { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Steps" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Steps">
     <span dir="auto">Steps</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L263"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L254"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Required. Output only. The steps that make up the interaction, when included in the response.</p>
@@ -1099,7 +1063,7 @@ public List&lt;Step&gt;? Steps { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_SystemInstruction" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.SystemInstruction">
     <span dir="auto">SystemInstruction</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L278"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L269"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>System instruction for the interaction.</p>
@@ -1133,7 +1097,7 @@ public string? SystemInstruction { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Tools" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Tools">
     <span dir="auto">Tools</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L285"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L276"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>A list of tool declarations the model may call during interaction.</p>
@@ -1167,7 +1131,7 @@ public List&lt;Tool&gt;? Tools { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_UnknownFields" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.UnknownFields">
     <span dir="auto">UnknownFields</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L314"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L305"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>JSON fields received for this object that its schema does not declare. They are written back when the object is serialized.</p>
@@ -1200,7 +1164,7 @@ public Dictionary&lt;string, JsonElement&gt;? UnknownFields { get; set; }</code>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Updated" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Updated">
     <span dir="auto">Updated</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L293"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L284"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Required. Output only. The time at which the response was last updated in ISO 8601 format<br>
@@ -1235,7 +1199,7 @@ public string? Updated { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_Usage" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.Usage">
     <span dir="auto">Usage</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L300"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L291"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Statistics on the interaction request's token usage.</p>
@@ -1269,7 +1233,7 @@ public Usage? Usage { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_Interaction_WebhookConfig" data-uid="Google.GenAI.Interactions.Models.Interactions.Interaction.WebhookConfig">
     <span dir="auto">WebhookConfig</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L307"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/Interaction.cs/#L298"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Message for configuring webhook events for a request.</p>

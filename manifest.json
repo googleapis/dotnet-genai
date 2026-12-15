@@ -3137,48 +3137,6 @@
     },
     {
       "type": "ManagedReference",
-      "source_relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl.yml\" sourcestartlinenumber=\"1\">Input only. Request-level prefix caching controls for this turn. When omitted, the<br>\nproject or platform default applies. Not stored or inherited across<br>\n<code sourcefile=\"api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControl.yml\" sourcestartlinenumber=\"3\">previous_interaction_id</code> turns.</p>\n"
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlEnum.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlEnum.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlEnum",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlType.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlType.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "Google.GenAI.Interactions.Models.Interactions.InteractionCacheControlType",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
       "source_relative_path": "api/Google.GenAI.Interactions.Models.Interactions.InteractionCompletedEvent.yml",
       "output": {
         ".html": {
