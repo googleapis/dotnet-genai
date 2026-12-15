@@ -240,7 +240,6 @@
         "dependencies": {
           "Google.Apis.Auth": "[1.69.0, )",
           "Microsoft.Extensions.AI.Abstractions": "[10.6.0, )",
-          "MimeTypes": "[2.5.2, )",
           "System.Collections.Immutable": "[9.0.0, )",
           "System.Net.ServerSentEvents": "[9.0.0, )",
           "System.Text.Json": "[10.0.16, )"
@@ -265,12 +264,6 @@
         "dependencies": {
           "System.Text.Json": "10.0.8"
         }
-      },
-      "MimeTypes": {
-        "type": "CentralTransitive",
-        "requested": "[2.5.2, )",
-        "resolved": "2.5.2",
-        "contentHash": "vm4xrNt+i6OVRQ8vhfCcmDIUg3qvjyCTkSTNVTDFohsG6CXEpMaVFkidECL6yRYpHDnz4TqXhDoEQAcnHCu/tw=="
       },
       "System.Collections.Immutable": {
         "type": "CentralTransitive",
