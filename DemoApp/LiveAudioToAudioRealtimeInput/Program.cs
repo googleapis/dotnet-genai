@@ -69,14 +69,14 @@ if (isVertex) {
                    throw new ArgumentNullException("GOOGLE_CLOUD_PROJECT not set for Vertex AI.");
   string location = System.Environment.GetEnvironmentVariable("GOOGLE_CLOUD_LOCATION") ?? "us-central1";
   client = new Client(project: project, location: location, vertexAI: true);
-  model = parsedModel ?? "gemini-2.0-flash-live-preview-04-09";
+  model = parsedModel ?? Constants.GeminiLiveModelName;
   mimeType = "audio/l16;rate=24000";
 } else {
   Console.WriteLine("Running in Gemini API mode.");
   string apiKey = System.Environment.GetEnvironmentVariable("GEMINI_API_KEY") ??
                   throw new ArgumentNullException("GEMINI_API_KEY not set for Gemini API.");
   client = new Client(apiKey: apiKey);
-  model = parsedModel ?? "gemini-2.5-flash-native-audio-preview-12-2025";
+  model = parsedModel ?? Constants.GeminiLiveModelNamePreview;
   mimeType = "audio/pcm";
 }
 

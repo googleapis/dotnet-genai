@@ -23,7 +23,7 @@ public class GenerateContentSimpleText {
     var geminiClient = new Client(apiKey: apiKey);
     try {
       var geminiResponse = await geminiClient.Models.GenerateContentAsync(
-          model: "gemini-2.0-flash", contents: "What is the capital of France?");
+          model: Constants.GeminiModelName, contents: "What is the capital of France?");
       Console.WriteLine("Gemini API Response:");
       Console.WriteLine(geminiResponse.Text);
     } catch (HttpRequestException ex) {
@@ -31,14 +31,18 @@ public class GenerateContentSimpleText {
     }
 
     string project = System.Environment.GetEnvironmentVariable("GOOGLE_CLOUD_PROJECT");
+    if (string.IsNullOrEmpty(project)) {
+      Console.WriteLine("Skipping Vertex AI API test (GOOGLE_CLOUD_PROJECT not set).");
+      return;
+    }
     string location = System.Environment.GetEnvironmentVariable("GOOGLE_CLOUD_LOCATION") ?? "us-central1";
     Content contents = new Content {
       Role = "user", Parts = new List<Part> { new Part { Text = "What is the capital of France?" } }
     };
 
-    var vertexClient = new Client(project: project, location: location, vertexAI: true);
     try {
-      var vertexResponse = await vertexClient.Models.GenerateContentAsync(model: "gemini-2.0-flash",
+      var vertexClient = new Client(project: project, location: location, vertexAI: true);
+      var vertexResponse = await vertexClient.Models.GenerateContentAsync(model: Constants.GeminiModelName,
                                                                           contents: contents);
       Console.WriteLine("Vertex AI API Response:");
       Console.WriteLine(vertexResponse.Text);

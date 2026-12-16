@@ -27,7 +27,7 @@ public class GenerateContentStreamSimpleText {
       Console.Write("Response: ");
 
       await foreach (var chunk in geminiClient.Models.GenerateContentStreamAsync(
-                         model: "gemini-2.0-flash",
+                         model: Constants.GeminiModelName,
                          contents: "Tell me a short story about a brave knight.")) {
         Console.Write(chunk.Text);
       }
@@ -43,20 +43,23 @@ public class GenerateContentStreamSimpleText {
     }
 
     string project = System.Environment.GetEnvironmentVariable("GOOGLE_CLOUD_PROJECT");
+    if (string.IsNullOrEmpty(project)) {
+      Console.WriteLine("Skipping Vertex AI Streaming test (GOOGLE_CLOUD_PROJECT not set).");
+      return;
+    }
     string location = System.Environment.GetEnvironmentVariable("GOOGLE_CLOUD_LOCATION") ?? "us-central1";
     Content contents = new Content {
       Role = "user",
       Parts = new List<Part> { new Part { Text = "Tell me a short story about a brave knight." } }
     };
 
-    var vertexClient = new Client(project: project, location: location, vertexAI: true);
-
     try {
+      var vertexClient = new Client(project: project, location: location, vertexAI: true);
       Console.WriteLine("=== Vertex AI Streaming Response ===");
       Console.Write("Response: ");
 
       await foreach (var chunk in vertexClient.Models.GenerateContentStreamAsync(
-                         model: "gemini-2.0-flash", contents: contents)) {
+                         model: Constants.GeminiModelName, contents: contents)) {
         Console.Write(chunk.Text);
       }
       Console.WriteLine("\n=== End of Vertex AI Streaming ===\n");

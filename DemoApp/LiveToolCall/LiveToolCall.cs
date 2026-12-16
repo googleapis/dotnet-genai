@@ -56,14 +56,14 @@ public static class LiveToolCall {
           System.Environment.GetEnvironmentVariable("GOOGLE_CLOUD_LOCATION") ?? "us-central1";
 
       client = new Client(project: project, location: location, vertexAI: true);
-      model = "gemini-2.0-flash-live-preview-04-09";
+      model = Constants.GeminiLiveModelName;
     } else {
       string apiKey = System.Environment.GetEnvironmentVariable("GEMINI_API_KEY");
       if (string.IsNullOrEmpty(apiKey))
         throw new InvalidOperationException(
             "API key is not set in the environment variable GEMINI_API_KEY.");
       client = new Client(apiKey: apiKey, vertexAI: false);
-      model = "gemini-2.5-flash-native-audio-preview-12-2025";
+      model = Constants.GeminiLiveModelNamePreview;
     }
     textCaptureCts = new CancellationTokenSource();
 

@@ -1,0 +1,5 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)Constants.cs" Link="Constants.cs" />
+  </ItemGroup>
+</Project>
