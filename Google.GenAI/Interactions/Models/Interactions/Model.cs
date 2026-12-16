@@ -66,6 +66,7 @@ namespace Google.GenAI.Interactions.Models.Interactions
         public static readonly Model Gemini38FlashTts = new Model("gemini-3.8-flash-tts");
         public static readonly Model Gemini38FlashLiteTts = new Model("gemini-3.8-flash-lite-tts");
         public static readonly Model Gemini35Transcribe = new Model("gemini-3.5-transcribe");
+        public static readonly Model GeminiTranscribe1 = new Model("gemini-transcribe-1");
         public static readonly Model Lyria3ClipPreview = new Model("lyria-3-clip-preview");
         public static readonly Model Lyria3ProPreview = new Model("lyria-3-pro-preview");
         public static readonly Model GeminiRoboticsEr16Preview = new Model("gemini-robotics-er-1.6-preview");
@@ -110,6 +111,7 @@ namespace Google.GenAI.Interactions.Models.Interactions
                 ["gemini-3.8-flash-tts"] = Gemini38FlashTts,
                 ["gemini-3.8-flash-lite-tts"] = Gemini38FlashLiteTts,
                 ["gemini-3.5-transcribe"] = Gemini35Transcribe,
+                ["gemini-transcribe-1"] = GeminiTranscribe1,
                 ["lyria-3-clip-preview"] = Lyria3ClipPreview,
                 ["lyria-3-pro-preview"] = Lyria3ProPreview,
                 ["gemini-robotics-er-1.6-preview"] = GeminiRoboticsEr16Preview,
