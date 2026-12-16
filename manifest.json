@@ -12807,7 +12807,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.RequestCacheControl",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.RequestCacheControl.yml\" sourcestartlinenumber=\"1\">Request-level prefix caching controls.  This data type is not supported in Gemini platform.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.RequestCacheControl.yml\" sourcestartlinenumber=\"1\">Request-level prefix caching controls. This data type is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -12821,7 +12821,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Google.GenAI.Types.RequestCacheControlMode",
-      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.RequestCacheControlMode.yml\" sourcestartlinenumber=\"1\">Request-level prefix caching mode.  Omitting <code sourcefile=\"api/Google.GenAI.Types.RequestCacheControlMode.yml\" sourcestartlinenumber=\"1\">cache_control</code> applies the project or platform\ndefault. This enum is not supported in Gemini platform.</p>\n"
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.RequestCacheControlMode.yml\" sourcestartlinenumber=\"1\">Request-level prefix caching mode. Omitting <code sourcefile=\"api/Google.GenAI.Types.RequestCacheControlMode.yml\" sourcestartlinenumber=\"1\">cache_control</code> applies the project or platform\ndefault. This enum is not supported in Gemini platform.</p>\n"
     },
     {
       "type": "ManagedReference",
