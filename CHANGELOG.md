@@ -1,32 +1,5 @@
 # Changelog
 
-## Version 2.6.0, released 2026-12-16
-
-
-### New features
-
-* Add Interactions API support (experimental) ([cc44fde](https://github.com/googleapis/dotnet-genai/commit/cc44fde437b32e396d336aac809ed60b72808ef0))
-* add MediaProcessing.AUTO enum value for video processing ([5e2aba1](https://github.com/googleapis/dotnet-genai/commit/5e2aba1f65bf92d748602ef5ec25e310433670f7))
-* expose "auto" video processing mode in Interactions API SDKs ([e530d0c](https://github.com/googleapis/dotnet-genai/commit/e530d0c220f12cd64071036a740a4a1c24f365a6))
-* **interactions:** update sdk model enum ([8eb11dd](https://github.com/googleapis/dotnet-genai/commit/8eb11dd33d654b7278bad9ccd19e22a558828b75))
-* sync Speakeasy OpenAPI generator to v2.973.0 and regenerate SDKs ([9dd31ea](https://github.com/googleapis/dotnet-genai/commit/9dd31ea0fd448e3dacec9ed3d155c61bd0a3209c))
-
-
-### Bug fixes
-
-* allow multiSpeakerVoiceConfig in Live API speechConfig ([ddb6dee](https://github.com/googleapis/dotnet-genai/commit/ddb6deecfd21b795ea08b8970c72cb323ad034f7))
-* bump System.Text.Json from 10.0.8 to 10.0.16 ([ed2c88c](https://github.com/googleapis/dotnet-genai/commit/ed2c88c4de4cc6f70caabb200e8b48bcdf7b6d40))
-* **interactions:** omit input-only cache_control from Interaction response models ([48577e3](https://github.com/googleapis/dotnet-genai/commit/48577e36aab601608ea044285fb86981936341a7))
-* mark MimeTypes package reference as PrivateAssets="all" ([6357742](https://github.com/googleapis/dotnet-genai/commit/6357742dd8401b30a822637816000db1b33aafc0))
-* Report the HTTP status when the Live API WebSocket handshake is rejected ([b2d460c](https://github.com/googleapis/dotnet-genai/commit/b2d460c267c108d5bca4fca8879ded1a167d7ea1))
-* validate URL path parameters in template formatting, Files, and downloadMedia ([094719b](https://github.com/googleapis/dotnet-genai/commit/094719bdd1022db156a2a8c3316d102ebbf91be3))
-
-
-### Documentation improvements
-
-* Add .NET Interactions DemoApp examples ([8df29c2](https://github.com/googleapis/dotnet-genai/commit/8df29c233103f26e405373779a437cd1494e7c70))
-* refresh discovery docstrings and Gemini platform support notes ([de5462d](https://github.com/googleapis/dotnet-genai/commit/de5462d5f063bb39f57f337d7d6ed464e03195e3))
-
 ## Version 2.5.0, released 2026-12-09
 
 
