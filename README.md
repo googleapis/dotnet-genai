@@ -4,7 +4,16 @@ Google's generative models into their .NET applications. It supports the
 [Gemini platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform)
 APIs.
 
-New: The GenAI SDK now includes experimental support for the [Interactions API](#interactions)!
+> [!TIP]
+> The Interactions API is the primary way to build with Gemini models and
+> agents, and the one we recommend. Start with [Interactions](#quickstart-interactions-api) below.
+
+> [!NOTE]
+>
+> The Interactions API surface in this SDK (`client.Interactions`,
+> `client.Agents`, `client.Environments`, `client.Triggers`, `client.Webhooks`)
+> is an experimental preview. Method signatures are intended to stay stable,
+> but serialization models and converters may change in upcoming releases.
 
 ## Supported .NET version
 
@@ -27,6 +36,18 @@ dotnet add package Google.GenAI
 using Google.GenAI;
 using Google.GenAI.Types;
 ```
+
+For the Interactions API:
+
+```csharp
+using Google.GenAI;
+using Google.GenAI.Interactions.Models.Interactions;
+```
+
+`Google.GenAI.Types` and `Google.GenAI.Interactions.Models.Interactions` share
+some type names (for example `Content`, `GenerationConfig`, `Model`,
+`SafetySetting`, and `Tool`). If you use both namespaces in one file, alias one
+of them to avoid ambiguous references.
 
 ## Create a client
 
@@ -117,6 +138,96 @@ Response = new Dictionary<string, object>
 }
 ```
 
+## Quickstart (Interactions API)
+
+The examples below use `client.Interactions.CreateAsync()`. They assume the
+Interactions API imports from [Imports](#imports) and a `client` from
+[Create a client](#create-a-client).
+
+### Generate text
+
+```csharp
+var response = await client.Interactions.CreateAsync(new CreateModelInteraction
+{
+    Model = "gemini-4-hydrogen",
+    Input = "Why is the sky blue?",
+});
+
+Console.WriteLine(response.Interaction?.OutputText);
+```
+
+### System instructions
+
+```csharp
+var response = await client.Interactions.CreateAsync(new CreateModelInteraction
+{
+    Model = "gemini-4-hydrogen",
+    Input = "Tell me a story",
+    SystemInstruction = "You are a helpful assistant",
+});
+
+Console.WriteLine(response.Interaction?.OutputText);
+```
+
+### Stream the response
+
+Set `Stream = true` and read events from `InteractionSSEStreamEvent`.
+
+```csharp
+var response = await client.Interactions.CreateAsync(new CreateModelInteraction
+{
+    Model = "gemini-4-hydrogen",
+    Input = "Tell me a story in 300 words.",
+    Stream = true,
+});
+
+if (response.InteractionSSEStreamEvent is { } stream)
+{
+    await foreach (var sseEvent in stream)
+    {
+        if (sseEvent.GetDataError() is { } err)
+        {
+            Console.Error.WriteLine($"Error: {err.Error?.Message}");
+            break;
+        }
+
+        var textDelta = sseEvent.GetDataStepDelta()?.GetDeltaText();
+        if (textDelta != null)
+        {
+            Console.Write(textDelta.Text);
+        }
+    }
+}
+```
+
+### Multi-turn conversation
+
+The server stores each interaction by default. Pass the previous interaction's
+`Id` as `PreviousInteractionId` to continue the conversation without resending
+history.
+
+```csharp
+var first = await client.Interactions.CreateAsync(new CreateModelInteraction
+{
+    Model = "gemini-4-hydrogen",
+    Input = "What are the three largest cities in Spain?",
+});
+Console.WriteLine(first.Interaction?.OutputText);
+
+var second = await client.Interactions.CreateAsync(new CreateModelInteraction
+{
+    Model = "gemini-4-hydrogen",
+    Input = "What is the most famous landmark in the second one?",
+    PreviousInteractionId = first.Interaction?.Id,
+});
+Console.WriteLine(second.Interaction?.OutputText);
+```
+
+For tools, structured output, multimodal input, and agents, see the
+[Interactions API docs](https://ai.google.dev/gemini-api/docs/interactions-overview)
+and the samples in
+[DemoApp/Interactions](https://github.com/googleapis/dotnet-genai/tree/main/DemoApp/Interactions).
+
 ## Types
 Parameter types are specified in the `Google.GenAI.Types` namespace.
 
@@ -138,6 +249,8 @@ The `client.Models` module exposes model inferencing. See `Create a client`
 section above to initialize a client.
 
 ### Generate Content
+
+`client.Models.GenerateContentAsync()` remains fully supported. For new code, we recommend [Interactions](#quickstart-interactions-api).
 
 #### With simple text content
 
@@ -1717,37 +1830,4 @@ public class Files {
 
   }
 }
-```
-
-## Interactions
-
-> [!WARNING]
-> **Interactions API is Experimental**
->
-> The Interactions API (`client.Interactions`, `client.Agents`, `client.Environments`, `client.Triggers`, `client.Webhooks`) is currently an experimental preview.
-> Method signatures, serialization models, and internal converters may change in upcoming releases.
-
-The Interactions API allows you to create and manage interactions with models.
-
-### Create an Interaction
-
-```csharp
-using Google.GenAI;
-using Google.GenAI.Interactions.Models.Interactions;
-
-// Create a client (Gemini API or Vertex AI)
-var client = new Client();
-
-var parameters = new CreateModelInteraction
-{
-    Input = "What is your name?",
-    Model = "gemini-3.8-flash",
-};
-
-var response = await client.Interactions.CreateAsync(parameters);
-var interaction = response.Interaction;
-
-Console.WriteLine($"Interaction ID: {interaction?.Id}");
-Console.WriteLine($"Status: {interaction?.Status}");
-Console.WriteLine($"Output: {interaction?.OutputText}");
 ```
