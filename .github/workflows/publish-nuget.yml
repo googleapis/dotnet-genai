@@ -36,13 +36,79 @@ jobs:
         if: github.repository == 'googleapis/dotnet-genai'
         run: dotnet pack Google.GenAI/Google.GenAI.csproj --configuration Release --no-build --output ./nuget
 
-      - name: NuGet login (OIDC → temp API key)
+      - name: Authenticate to Google Cloud
         if: github.repository == 'googleapis/dotnet-genai'
-        uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
-        id: login
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
         with:
-          user: ${{ secrets.NUGET_USER }} # configured in nuget.org, do not hardcode
+          workload_identity_provider: 'projects/305452601764/locations/global/workloadIdentityPools/builders/providers/github'
 
-      - name: Publish to NuGet
+      - name: Set up Cloud SDK
         if: github.repository == 'googleapis/dotnet-genai'
-        run: dotnet nuget push "./nuget/Google.GenAI.*.nupkg" --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json
+        uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+
+      - name: Publish NuGet package via OSS Exit Gate
+        if: github.repository == 'googleapis/dotnet-genai'
+        shell: bash
+        env:
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+
+          pkg_files=(./nuget/Google.GenAI.*.nupkg)
+          if [[ "${#pkg_files[@]}" -ne 1 ]]; then
+            echo "Expected exactly one Google.GenAI .nupkg in ./nuget, found ${#pkg_files[@]}" >&2
+            exit 1
+          fi
+          pkg_file="${pkg_files[0]}"
+          pkg_version="$(basename "${pkg_file}" .nupkg)"
+          pkg_version="${pkg_version#Google.GenAI.}"
+          if [[ -z "${pkg_version}" ]]; then
+            echo "Failed to parse package version from ${pkg_file}" >&2
+            exit 1
+          fi
+
+          # Remove any stale staged version for this exact release before uploading
+          # (failed or abandoned builds remain in Artifact Registry).
+          existing_pkgs="$(gcloud artifacts packages list \
+            --project=oss-exit-gate-prod \
+            --location=us \
+            --repository=dotnet-genai--nuget \
+            --format=json)"
+          has_pkg="$(printf '%s' "${existing_pkgs}" | jq -r \
+            '.[] | select(.name == "google.genai" or (.name | endswith("/packages/google.genai"))) | .name')"
+          if [[ -n "${has_pkg}" ]]; then
+            has_ver="$(gcloud artifacts versions list \
+              --project=oss-exit-gate-prod \
+              --location=us \
+              --repository=dotnet-genai--nuget \
+              --package=google.genai \
+              --format=json | jq -r --arg ver "${pkg_version}" \
+                '.[] | select(.name == $ver or (.name | endswith("/versions/" + $ver))) | .name')"
+            if [[ -n "${has_ver}" ]]; then
+              gcloud artifacts versions delete "${pkg_version}" \
+                --project=oss-exit-gate-prod \
+                --location=us \
+                --repository=dotnet-genai--nuget \
+                --package=google.genai \
+                --quiet
+            fi
+          fi
+
+          gcloud artifacts generic upload \
+            --project=oss-exit-gate-prod \
+            --repository=dotnet-genai--nuget \
+            --location=us \
+            --package=google.genai \
+            --version="${pkg_version}" \
+            --source-directory=./nuget
+
+          umask 077
+          manifest_file="$(mktemp)"
+          trap 'rm -f "${manifest_file}"' EXIT
+          jq -n --arg ver "${pkg_version}" \
+            '{publish_all: false, publishing_groups: [{packages: [{name: "google.genai", version: $ver}]}]}' \
+            > "${manifest_file}"
+          gcloud storage cp --if-generation-match=0 "${manifest_file}" \
+            "gs://oss-exit-gate-prod-projects-bucket/dotnet-genai/nuget/manifests/manifest-${RUN_ID}-${RUN_ATTEMPT}.json"
