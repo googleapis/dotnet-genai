@@ -23,7 +23,7 @@ using Google.GenAI.Serialization;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Request-level prefix caching controls.  This data type is not supported in Gemini platform.
+  /// Request-level prefix caching controls. This data type is not supported in Gemini platform.
   /// </summary>
 
   public record RequestCacheControl {

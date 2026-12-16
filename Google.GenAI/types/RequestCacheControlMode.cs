@@ -22,7 +22,7 @@ using System.Text.Json;
 
 namespace Google.GenAI.Types {
   /// <summary>
-  /// Request-level prefix caching mode.  Omitting `cache_control` applies the project or platform
+  /// Request-level prefix caching mode. Omitting `cache_control` applies the project or platform
   /// default. This enum is not supported in Gemini platform.
   /// </summary>
 
