@@ -30993,6 +30993,12 @@ references:
   commentId: F:Google.GenAI.Interactions.Models.Interactions.Model.GeminiRoboticsEr2Preview
   fullName: Google.GenAI.Interactions.Models.Interactions.Model.GeminiRoboticsEr2Preview
   nameWithType: Model.GeminiRoboticsEr2Preview
+- uid: Google.GenAI.Interactions.Models.Interactions.Model.GeminiTranscribe1
+  name: GeminiTranscribe1
+  href: api/Google.GenAI.Interactions.Models.Interactions.Model.html#Google_GenAI_Interactions_Models_Interactions_Model_GeminiTranscribe1
+  commentId: F:Google.GenAI.Interactions.Models.Interactions.Model.GeminiTranscribe1
+  fullName: Google.GenAI.Interactions.Models.Interactions.Model.GeminiTranscribe1
+  nameWithType: Model.GeminiTranscribe1
 - uid: Google.GenAI.Interactions.Models.Interactions.Model.Gemma426bA4bIt
   name: Gemma426bA4bIt
   href: api/Google.GenAI.Interactions.Models.Interactions.Model.html#Google_GenAI_Interactions_Models_Interactions_Model_Gemma426bA4bIt
