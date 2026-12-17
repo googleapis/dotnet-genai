@@ -13,10 +13,8 @@
     <PackageVersion Include="MSTest.TestFramework" Version="3.4.3" />
     <PackageVersion Include="MSTest.TestAdapter" Version="3.4.3" />
     <PackageVersion Include="Moq" Version="4.20.70" />
-    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="10.6.0" />
+    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="11.1.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="17.10.1" />
-    <!-- Bumped from 10.0.8 to 10.0.16 to resolve high-severity vulnerability GHSA-jhxf-6qff-p2jg (NU1903). -->
-    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
     <PackageVersion Include="System.Net.ServerSentEvents" Version="9.0.0" />
     <PackageVersion Include="System.Collections.Immutable" Version="9.0.0" />
     <PackageVersion Include="Google.Apis.Auth" Version="1.69.0" />
@@ -31,5 +29,19 @@
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="9.0.3" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="9.0.3" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="9.0.3" />
+  </ItemGroup>
+  <!--
+    Microsoft.Extensions.AI.Abstractions 11.x depends on System.Text.Json 10.0.16 for .NET targets but
+    11.0.1 for netstandard2.0, so the version is chosen per target framework. Using 11.x on .NET targets
+    is not supported by that package, emits build warnings, and breaks AIFunction schema generation
+    under the test host. Projects that consume the netstandard2.0 build of Google.GenAI from a .NET
+    target set VersionOverride="11.0.1" instead.
+    The 10.0.16 floor resolves high-severity vulnerability GHSA-jhxf-6qff-p2jg (NU1903).
+  -->
+  <ItemGroup Condition="'$(TargetFrameworkIdentifier)' == '.NETCoreApp'">
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFrameworkIdentifier)' != '.NETCoreApp'">
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
 </Project>

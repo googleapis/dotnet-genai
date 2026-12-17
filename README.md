@@ -508,6 +508,35 @@ await foreach (var update in chatClient.GetStreamingResponseAsync("How much olde
 }
 ```
 
+### IDecisionClient
+
+The library also implements the experimental Microsoft.Extensions.AI `IDecisionClient` interface on top of the
+[Gemini Decisions API](https://ai.google.dev/gemini-api/docs/decisions-api), which answers yes/no, choice, and
+score questions about shared input with calibrated probabilities. The Decisions API is currently in beta under
+`v1beta`.
+```csharp
+#pragma warning disable MEAI001 // IDecisionClient is experimental
+using Google.GenAI;
+using Google.GenAI.Types;
+using Microsoft.Extensions.AI;
+
+// assuming credentials are set up in environment variables as instructed above.
+using IDecisionClient decisionClient = new Client(httpOptions: new HttpOptions { ApiVersion = "v1beta" })
+    .AsIDecisionClient("gemini-decision-2");
+
+DecisionRequest request = new([
+    new BinaryDecisionQuestion("positive", "Is the review positive?"),
+    new ChoiceDecisionQuestion("topic", [new("food", "About food"), new("film", "About a film")], "What is the review about?"),
+])
+{
+    Contents = [new TextContent("The movie was fantastic, the popcorn less so.")],
+};
+
+DecisionResponse response = await decisionClient.GetDecisionAsync(request);
+Console.WriteLine(((BinaryDecisionAnswer)response.GetAnswer("positive")).TrueProbability);
+Console.WriteLine(((ChoiceDecisionAnswer)response.GetAnswer("topic")).SelectedCandidateId);
+```
+
 ### Generate Images
 
 ```csharp

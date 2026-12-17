@@ -6,6 +6,8 @@
     <Nullable>enable</Nullable>
     <warningLevel>1</warningLevel>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <!-- These tests run the netstandard2.0 build on net8.0, which pulls System.Text.Json 11.x packages that do not target net8.0. -->
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
   </PropertyGroup>
 
   <!-- Include all test source files from parent directory -->
@@ -18,7 +20,8 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="System.Text.Json" />
+    <!-- The netstandard2.0 build of Google.GenAI is compiled against System.Text.Json 11.x, which needs Microsoft.Bcl.AsyncInterfaces 11.x. -->
+    <PackageReference Include="System.Text.Json" VersionOverride="11.0.1" />
     <PackageReference Include="TestServerSdk" />
     <ProjectReference Include="..\..\Google.GenAI\Google.GenAI.csproj">
       <SetTargetFramework>TargetFramework=netstandard2.0</SetTargetFramework>
@@ -28,7 +31,7 @@
     <PackageReference Include="MSTest.TestAdapter" />
     <PackageReference Include="Moq" />
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
-    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" VersionOverride="11.0.1" />
   </ItemGroup>
 
   <!-- Add None ItemGroup to make sure files are tracked by MSBuild -->
