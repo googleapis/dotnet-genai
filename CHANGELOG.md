@@ -1,5 +1,19 @@
 # Changelog
 
+## Version 2.7.0, released 2026-12-18
+
+
+### New features
+
+* **interactions:** update sdk model enum ([33fe882](https://github.com/googleapis/dotnet-genai/commit/33fe88210ee80eb06c03c5574bc963ce4c9f3a99))
+* **interactions:** update sdk model enum ([ea1f6cd](https://github.com/googleapis/dotnet-genai/commit/ea1f6cde56a50e572ad078f5146e77ae39c09519))
+
+
+### Documentation improvements
+
+* lead the READMEs with the Interactions API ([ad9a8ac](https://github.com/googleapis/dotnet-genai/commit/ad9a8acbbf7b859c574efe8fb8b0b3f4838f2ee6))
+* update discovery doc ([400cd5a](https://github.com/googleapis/dotnet-genai/commit/400cd5ab8dace0f0e21dc895a737e43f370f9e49))
+
 ## Version 2.6.0, released 2026-12-16
 
 
