@@ -63,6 +63,7 @@ namespace Google.GenAI.Interactions.Models.Interactions
         public static readonly Model Gemini4Carbon = new Model("gemini-4-carbon");
         public static readonly Model Gemini4Hydrogen = new Model("gemini-4-hydrogen");
         public static readonly Model Gemini4Neon = new Model("gemini-4-neon");
+        public static readonly Model GeminiHelium = new Model("gemini-helium");
         public static readonly Model Gemini38FlashTts = new Model("gemini-3.8-flash-tts");
         public static readonly Model Gemini38FlashLiteTts = new Model("gemini-3.8-flash-lite-tts");
         public static readonly Model Gemini35Transcribe = new Model("gemini-3.5-transcribe");
@@ -108,6 +109,7 @@ namespace Google.GenAI.Interactions.Models.Interactions
                 ["gemini-4-carbon"] = Gemini4Carbon,
                 ["gemini-4-hydrogen"] = Gemini4Hydrogen,
                 ["gemini-4-neon"] = Gemini4Neon,
+                ["gemini-helium"] = GeminiHelium,
                 ["gemini-3.8-flash-tts"] = Gemini38FlashTts,
                 ["gemini-3.8-flash-lite-tts"] = Gemini38FlashLiteTts,
                 ["gemini-3.5-transcribe"] = Gemini35Transcribe,
