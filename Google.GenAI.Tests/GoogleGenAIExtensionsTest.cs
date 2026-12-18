@@ -1912,6 +1912,104 @@ public class GoogleGenAIExtensionsTest
     Assert.AreEqual(ChatFinishReason.Length, response.FinishReason);
   }
 
+  private static readonly (FinishReason WireReason, ChatFinishReason Expected)[] s_expectedFinishReasonMappings =
+  [
+    (FinishReason.FinishReasonUnspecified, ChatFinishReason.Stop),
+    (FinishReason.Stop, ChatFinishReason.Stop),
+    (FinishReason.MaxTokens, ChatFinishReason.Length),
+    (FinishReason.Continuation, ChatFinishReason.Length),
+    (FinishReason.Safety, ChatFinishReason.ContentFilter),
+    (FinishReason.Recitation, ChatFinishReason.ContentFilter),
+    (FinishReason.Blocklist, ChatFinishReason.ContentFilter),
+    (FinishReason.ProhibitedContent, ChatFinishReason.ContentFilter),
+    (FinishReason.Spii, ChatFinishReason.ContentFilter),
+    (FinishReason.ImageSafety, ChatFinishReason.ContentFilter),
+    (FinishReason.ImageProhibitedContent, ChatFinishReason.ContentFilter),
+    (FinishReason.ImageRecitation, ChatFinishReason.ContentFilter),
+    (FinishReason.Escalation, ChatFinishReason.ContentFilter),
+    (FinishReason.PupLimitedDisabled, ChatFinishReason.ContentFilter),
+    (FinishReason.ModelArmor, ChatFinishReason.ContentFilter),
+    (FinishReason.Language, new ChatFinishReason("LANGUAGE")),
+    (FinishReason.Other, new ChatFinishReason("OTHER")),
+    (FinishReason.MalformedFunctionCall, new ChatFinishReason("MALFORMED_FUNCTION_CALL")),
+    (FinishReason.ImageOther, new ChatFinishReason("IMAGE_OTHER")),
+    (FinishReason.NoImage, new ChatFinishReason("NO_IMAGE")),
+    (FinishReason.UnexpectedToolCall, new ChatFinishReason("UNEXPECTED_TOOL_CALL")),
+    (FinishReason.TooManyToolCalls, new ChatFinishReason("TOO_MANY_TOOL_CALLS")),
+    (FinishReason.MissingThoughtSignature, new ChatFinishReason("MISSING_THOUGHT_SIGNATURE")),
+    (FinishReason.MalformedResponse, new ChatFinishReason("MALFORMED_RESPONSE")),
+  ];
+
+  public static IEnumerable<object[]> FinishReasonMappingData()
+  {
+    foreach (var (wireReason, expected) in s_expectedFinishReasonMappings)
+    {
+      yield return [wireReason.Value, expected.Value];
+    }
+
+    // Future / unknown wire values should pass through instead of being reported as ContentFilter.
+    yield return ["FUTURE_REASON", "FUTURE_REASON"];
+  }
+
+  [TestMethod]
+  public void IChatClient_FinishReasonMapping_CoversAllKnownValues()
+  {
+    CollectionAssert.AreEquivalent(
+      FinishReason.AllValues.ToList(),
+      s_expectedFinishReasonMappings.Select(m => m.WireReason).ToList(),
+      "Update s_expectedFinishReasonMappings when new FinishReason values are added.");
+  }
+
+  [DataTestMethod]
+  [DynamicData(nameof(FinishReasonMappingData), DynamicDataSourceType.Method)]
+  public async Task IChatClient_FinishReasonMapping(string wireReason, string expectedReason)
+  {
+    string continuationField = wireReason == FinishReason.Continuation.Value
+      ? """, "continuationToken": "test-continuation-token" """
+      : "";
+
+    IChatClient client = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "Hi"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, $$"""
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "Hello"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "{{wireReason}}",
+            "index": 0
+          }
+        ]{{continuationField}},
+        "modelVersion": "gemini-2.5-pro"
+      }
+      """);
+
+    ChatOptions? options = wireReason == FinishReason.Continuation.Value
+      ? new() { RawRepresentationFactory = _ => new GenerateContentConfig { AutomaticContinuation = false } }
+      : null;
+
+    var response = await client.GetResponseAsync("Hi", options);
+    Assert.AreEqual(new ChatFinishReason(expectedReason), response.FinishReason, $"Unexpected mapping for wire reason '{wireReason}'.");
+  }
+
   [TestMethod]
   public async Task IChatClient_MultipleSystemMessages()
   {

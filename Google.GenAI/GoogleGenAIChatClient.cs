@@ -773,18 +773,32 @@ internal sealed class GoogleGenAIChatClient : IChatClient
     {
       null => null,
 
-      var fr when fr == FinishReason.MaxTokens =>
-            ChatFinishReason.Length,
-
-      var fr when fr == FinishReason.MalformedFunctionCall ||
-                  fr == FinishReason.UnexpectedToolCall =>
-            ChatFinishReason.ToolCalls,
-
       var fr when fr == FinishReason.FinishReasonUnspecified ||
                   fr == FinishReason.Stop =>
             ChatFinishReason.Stop,
 
-      _ => ChatFinishReason.ContentFilter,
+      var fr when fr == FinishReason.MaxTokens ||
+                  fr == FinishReason.Continuation =>
+            ChatFinishReason.Length,
+
+      var fr when fr == FinishReason.Safety ||
+                  fr == FinishReason.Recitation ||
+                  fr == FinishReason.Blocklist ||
+                  fr == FinishReason.ProhibitedContent ||
+                  fr == FinishReason.Spii ||
+                  fr == FinishReason.ImageSafety ||
+                  fr == FinishReason.ImageProhibitedContent ||
+                  fr == FinishReason.ImageRecitation ||
+                  fr == FinishReason.Escalation ||
+                  fr == FinishReason.PupLimitedDisabled ||
+                  fr == FinishReason.ModelArmor =>
+            ChatFinishReason.ContentFilter,
+
+      var fr when !string.IsNullOrWhiteSpace(fr.Value.Value) =>
+            new ChatFinishReason(fr.Value.Value),
+
+      // Guards default(FinishReason), whose Value is null; ChatFinishReason rejects null/whitespace.
+      _ => null,
     };
   }
 
