@@ -30945,6 +30945,12 @@ references:
   commentId: F:Google.GenAI.Interactions.Models.Interactions.Model.GeminiFlashLiteLatest
   fullName: Google.GenAI.Interactions.Models.Interactions.Model.GeminiFlashLiteLatest
   nameWithType: Model.GeminiFlashLiteLatest
+- uid: Google.GenAI.Interactions.Models.Interactions.Model.GeminiHelium
+  name: GeminiHelium
+  href: api/Google.GenAI.Interactions.Models.Interactions.Model.html#Google_GenAI_Interactions_Models_Interactions_Model_GeminiHelium
+  commentId: F:Google.GenAI.Interactions.Models.Interactions.Model.GeminiHelium
+  fullName: Google.GenAI.Interactions.Models.Interactions.Model.GeminiHelium
+  nameWithType: Model.GeminiHelium
 - uid: Google.GenAI.Interactions.Models.Interactions.Model.GeminiNanoBanana21
   name: GeminiNanoBanana21
   href: api/Google.GenAI.Interactions.Models.Interactions.Model.html#Google_GenAI_Interactions_Models_Interactions_Model_GeminiNanoBanana21
