@@ -118,6 +118,19 @@ namespace Google.GenAI.Interactions.Models.Interactions
         public string? PreviousInteractionId { get; set; }
 
         /// <summary>
+        /// Input only. Optional routing key to improve prefix cache hit rates across related<br/>
+        /// requests. Requests sharing the same key are steered toward the same<br/>
+        /// serving replica; billing remains governed by the cache TTL guarantee.<br/>
+        /// Maximum length is 64 Unicode code points (exceeding returns<br/>
+        /// `INVALID_ARGUMENT`); empty string is treated as unset. Not stored or<br/>
+        /// inherited across `previous_interaction_id` turns. Applies to unary, SSE<br/>
+        /// streaming, and `background = true` model interactions.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("prompt_cache_key")]
+        [global::System.Text.Json.Serialization.JsonIgnore(Condition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+        public string? PromptCacheKey { get; set; }
+
+        /// <summary>
         /// Enforces that the generated response is a JSON object that complies with<br/>
         /// the JSON schema specified in this field.
         /// </summary>

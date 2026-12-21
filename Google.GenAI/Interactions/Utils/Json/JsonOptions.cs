@@ -937,6 +937,7 @@ internal static class JsonOptions
                 ("labels", false),
                 ("model", true),
                 ("previous_interaction_id", false),
+                ("prompt_cache_key", false),
                 ("response_format", false),
                 ("response_mime_type", false),
                 ("response_modalities", false),
