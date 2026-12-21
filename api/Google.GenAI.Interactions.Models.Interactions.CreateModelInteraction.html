@@ -509,11 +509,51 @@ public string? PreviousInteractionId { get; set; }</code></pre>
 
 
 
+  <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_PromptCacheKey_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey*" data-overload></a>
+
+  <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_PromptCacheKey" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey">
+    <span dir="auto">PromptCacheKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L129"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Input only. Optional routing key to improve prefix cache hit rates across related<br>
+requests. Requests sharing the same key are steered toward the same<br>
+serving replica; billing remains governed by the cache TTL guarantee.<br>
+Maximum length is 64 Unicode code points (exceeding returns<br>
+<code>INVALID_ARGUMENT</code>); empty string is treated as unset. Not stored or<br>
+inherited across <code>previous_interaction_id</code> turns. Applies to unary, SSE<br>
+streaming, and <code>background = true</code> model interactions.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[JsonPropertyName(&quot;prompt_cache_key&quot;)]
+[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+public string? PromptCacheKey { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseFormat_" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseFormat*" data-overload></a>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseFormat" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseFormat">
     <span dir="auto">ResponseFormat</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L124"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L137"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Enforces that the generated response is a JSON object that complies with<br>
@@ -548,7 +588,7 @@ public CreateModelInteractionResponseFormat? ResponseFormat { get; set; }</code>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseMimeType" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseMimeType">
     <span dir="auto">ResponseMimeType</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L131"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L144"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The mime type of the response. This is required if response_format is set.</p>
@@ -583,7 +623,7 @@ public string? ResponseMimeType { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseModalities" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseModalities">
     <span dir="auto">ResponseModalities</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L139"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L152"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The requested modalities of the response (TEXT, IMAGE, AUDIO).</p>
@@ -618,7 +658,7 @@ public List&lt;ResponseModality&gt;? ResponseModalities { get; set; }</code></pr
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_SafetySettings" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.SafetySettings">
     <span dir="auto">SafetySettings</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L147"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L160"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Safety settings for the interaction.</p>
@@ -652,7 +692,7 @@ public List&lt;SafetySetting&gt;? SafetySettings { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ServiceTier" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ServiceTier">
     <span dir="auto">ServiceTier</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L151"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L164"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -685,7 +725,7 @@ public ServiceTier? ServiceTier { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Store" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Store">
     <span dir="auto">Store</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L158"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L171"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Input only. Whether to store the response and request for later retrieval.</p>
@@ -719,7 +759,7 @@ public bool? Store { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Stream" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Stream">
     <span dir="auto">Stream</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L165"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L178"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Input only. Whether the interaction will be streamed.</p>
@@ -753,7 +793,7 @@ public bool? Stream { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_SystemInstruction" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.SystemInstruction">
     <span dir="auto">SystemInstruction</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L172"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L185"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>System instruction for the interaction.</p>
@@ -787,7 +827,7 @@ public string? SystemInstruction { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_Tools" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.Tools">
     <span dir="auto">Tools</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L179"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L192"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>A list of tool declarations the model may call during interaction.</p>
@@ -821,7 +861,7 @@ public List&lt;Tool&gt;? Tools { get; set; }</code></pre>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_UnknownFields" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.UnknownFields">
     <span dir="auto">UnknownFields</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L193"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L206"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>JSON fields received for this object that its schema does not declare. They are written back when the object is serialized.</p>
@@ -854,7 +894,7 @@ public Dictionary&lt;string, JsonElement&gt;? UnknownFields { get; set; }</code>
 
   <h3 id="Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_WebhookConfig" data-uid="Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.WebhookConfig">
     <span dir="auto">WebhookConfig</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L186"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/googleapis/dotnet-genai/blob/main/Google.GenAI/Interactions/Models/Interactions/CreateModelInteraction.cs/#L199"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Message for configuring webhook events for a request.</p>

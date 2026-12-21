@@ -13436,6 +13436,19 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PreviousInteractionId
   nameWithType: CreateModelInteraction.PreviousInteractionId
+- uid: Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey
+  name: PromptCacheKey
+  href: api/Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.html#Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_PromptCacheKey
+  commentId: P:Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey
+  fullName: Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey
+  nameWithType: CreateModelInteraction.PromptCacheKey
+- uid: Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey*
+  name: PromptCacheKey
+  href: api/Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.html#Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_PromptCacheKey_
+  commentId: Overload:Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey
+  isSpec: "True"
+  fullName: Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.PromptCacheKey
+  nameWithType: CreateModelInteraction.PromptCacheKey
 - uid: Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.ResponseFormat
   name: ResponseFormat
   href: api/Google.GenAI.Interactions.Models.Interactions.CreateModelInteraction.html#Google_GenAI_Interactions_Models_Interactions_CreateModelInteraction_ResponseFormat
