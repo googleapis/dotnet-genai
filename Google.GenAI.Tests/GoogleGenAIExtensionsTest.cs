@@ -837,7 +837,8 @@ public class GoogleGenAIExtensionsTest
     Assert.AreEqual(ChatFinishReason.Stop, response.FinishReason);
     Assert.IsNotNull(response.Usage);
     Assert.AreEqual(5, response.Usage.InputTokenCount);
-    Assert.AreEqual(20, response.Usage.OutputTokenCount);
+    Assert.AreEqual(1019, response.Usage.OutputTokenCount);
+    Assert.AreEqual(999, response.Usage.ReasoningTokenCount);
     Assert.AreEqual(1024, response.Usage.TotalTokenCount);
     Assert.AreEqual("gemini-2.5-pro", response.ModelId);
     Assert.IsNotNull(response.RawRepresentation);
@@ -1408,6 +1409,94 @@ public class GoogleGenAIExtensionsTest
     Assert.AreEqual(2, response.Usage.InputTokenCount);
     Assert.AreEqual(4, response.Usage.OutputTokenCount);
     Assert.AreEqual(6, response.Usage.TotalTokenCount);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_UsageMetadata_IncludesThinkingTokensInOutputTokenCount()
+  {
+    IChatClient client = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "Test"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "Test received."
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 10,
+          "candidatesTokenCount": 5,
+          "thoughtsTokenCount": 100,
+          "totalTokenCount": 115
+        },
+        "modelVersion": "gemini-2.5-pro"
+      }
+      """);
+
+    var response = await client.GetResponseAsync("Test");
+
+    Assert.IsNotNull(response.Usage);
+    Assert.AreEqual(10, response.Usage.InputTokenCount);
+    Assert.AreEqual(105, response.Usage.OutputTokenCount);
+    Assert.AreEqual(100, response.Usage.ReasoningTokenCount);
+    Assert.AreEqual(115, response.Usage.TotalTokenCount);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_StreamingUsageMetadata_IncludesThinkingTokensInOutputTokenCount()
+  {
+    IChatClient client = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "Hello"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      data: {"candidates": [{"content": {"parts": [{"text": "Hi"}],"role": "model"},"index": 0}],"usageMetadata": {"promptTokenCount": 10,"candidatesTokenCount": 2,"thoughtsTokenCount": 40,"totalTokenCount": 52},"responseId": "r1"}
+      data: {"candidates": [{"content": {"parts": [{"text": "!"}],"role": "model"},"finishReason": "STOP","index": 0}],"usageMetadata": {"promptTokenCount": 10,"candidatesTokenCount": 5,"thoughtsTokenCount": 100,"totalTokenCount": 115},"responseId": "r1"}
+      """);
+
+    List<ChatResponseUpdate> updates = [];
+    await foreach (var update in client.GetStreamingResponseAsync("Hello"))
+    {
+      updates.Add(update);
+    }
+
+    var finalResponse = updates.ToChatResponse();
+    Assert.IsNotNull(finalResponse.Usage);
+    Assert.AreEqual(10, finalResponse.Usage.InputTokenCount);
+    Assert.AreEqual(105, finalResponse.Usage.OutputTokenCount);
+    Assert.AreEqual(100, finalResponse.Usage.ReasoningTokenCount);
+    Assert.AreEqual(115, finalResponse.Usage.TotalTokenCount);
   }
 
   [TestMethod]
@@ -3094,7 +3183,7 @@ public class GoogleGenAIExtensionsTest
         "usageMetadata": {
           "promptTokenCount": 18,
           "candidatesTokenCount": 45,
-          "totalTokenCount": 63,
+          "totalTokenCount": 98,
           "thoughtsTokenCount": 35
         },
         "modelVersion": "gemini-2.5-pro"
@@ -3131,9 +3220,9 @@ public class GoogleGenAIExtensionsTest
     Assert.IsNotNull(response.Usage);
     Assert.AreEqual(18, response.Usage.InputTokenCount);
     Assert.IsNull(response.Usage.CachedInputTokenCount);
-    Assert.AreEqual(45, response.Usage.OutputTokenCount);
+    Assert.AreEqual(80, response.Usage.OutputTokenCount);
     Assert.AreEqual(35, response.Usage.ReasoningTokenCount);
-    Assert.AreEqual(63, response.Usage.TotalTokenCount);
+    Assert.AreEqual(98, response.Usage.TotalTokenCount);
     Assert.IsNull(response.Usage.AdditionalCounts);
   }
 
@@ -3181,7 +3270,7 @@ public class GoogleGenAIExtensionsTest
         "usageMetadata": {
           "promptTokenCount": 8,
           "candidatesTokenCount": 15,
-          "totalTokenCount": 23,
+          "totalTokenCount": 33,
           "thoughtsTokenCount": 10
         },
         "modelVersion": "gemini-2.5-pro"
@@ -3222,7 +3311,9 @@ public class GoogleGenAIExtensionsTest
     Assert.AreEqual(ChatFinishReason.Stop, response.FinishReason);
     Assert.IsNotNull(response.Usage);
     Assert.AreEqual(8, response.Usage.InputTokenCount);
-    Assert.AreEqual(15, response.Usage.OutputTokenCount);
+    Assert.AreEqual(25, response.Usage.OutputTokenCount);
+    Assert.AreEqual(10, response.Usage.ReasoningTokenCount);
+    Assert.AreEqual(33, response.Usage.TotalTokenCount);
   }
 
   [TestMethod]
@@ -3771,7 +3862,8 @@ public class GoogleGenAIExtensionsTest
     // not the sum of all chunks (which would yield inflated counts).
     Assert.IsNotNull(finalResponse.Usage);
     Assert.AreEqual(60, finalResponse.Usage.InputTokenCount);
-    Assert.AreEqual(47, finalResponse.Usage.OutputTokenCount);
+    Assert.AreEqual(52, finalResponse.Usage.OutputTokenCount);
+    Assert.AreEqual(5, finalResponse.Usage.ReasoningTokenCount);
     Assert.AreEqual(112, finalResponse.Usage.TotalTokenCount);
     
     // Add the updates to the message history
