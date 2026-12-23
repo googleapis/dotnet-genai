@@ -1,5 +1,13 @@
 # Changelog
 
+## Version 2.8.0, released 2026-12-23
+
+
+### New features
+
+* add prompt_cache_key support to v1beta Interactions API ([2b1819b](https://github.com/googleapis/dotnet-genai/commit/2b1819bfbc7d68081e3a76002340822fb7688c0d))
+* update discovery doc ([f355e0d](https://github.com/googleapis/dotnet-genai/commit/f355e0d49de6f63950f0846a50b41e498797c6ba))
+
 ## Version 2.7.0, released 2026-12-18
 
 
