@@ -78164,6 +78164,199 @@ references:
   isSpec: "True"
   fullName: Google.GenAI.Types.InteractionStatusConverter.Write
   nameWithType: InteractionStatusConverter.Write
+- uid: Google.GenAI.Types.InterimResponse
+  name: InterimResponse
+  href: api/Google.GenAI.Types.InterimResponse.html
+  commentId: T:Google.GenAI.Types.InterimResponse
+  fullName: Google.GenAI.Types.InterimResponse
+  nameWithType: InterimResponse
+- uid: Google.GenAI.Types.InterimResponse.AllValues
+  name: AllValues
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_AllValues
+  commentId: P:Google.GenAI.Types.InterimResponse.AllValues
+  fullName: Google.GenAI.Types.InterimResponse.AllValues
+  nameWithType: InterimResponse.AllValues
+- uid: Google.GenAI.Types.InterimResponse.AllValues*
+  name: AllValues
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_AllValues_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.AllValues
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.AllValues
+  nameWithType: InterimResponse.AllValues
+- uid: Google.GenAI.Types.InterimResponse.Auto
+  name: Auto
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Auto
+  commentId: P:Google.GenAI.Types.InterimResponse.Auto
+  fullName: Google.GenAI.Types.InterimResponse.Auto
+  nameWithType: InterimResponse.Auto
+- uid: Google.GenAI.Types.InterimResponse.Auto*
+  name: Auto
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Auto_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.Auto
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.Auto
+  nameWithType: InterimResponse.Auto
+- uid: Google.GenAI.Types.InterimResponse.Disabled
+  name: Disabled
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Disabled
+  commentId: P:Google.GenAI.Types.InterimResponse.Disabled
+  fullName: Google.GenAI.Types.InterimResponse.Disabled
+  nameWithType: InterimResponse.Disabled
+- uid: Google.GenAI.Types.InterimResponse.Disabled*
+  name: Disabled
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Disabled_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.Disabled
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.Disabled
+  nameWithType: InterimResponse.Disabled
+- uid: Google.GenAI.Types.InterimResponse.Enabled
+  name: Enabled
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Enabled
+  commentId: P:Google.GenAI.Types.InterimResponse.Enabled
+  fullName: Google.GenAI.Types.InterimResponse.Enabled
+  nameWithType: InterimResponse.Enabled
+- uid: Google.GenAI.Types.InterimResponse.Enabled*
+  name: Enabled
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Enabled_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.Enabled
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.Enabled
+  nameWithType: InterimResponse.Enabled
+- uid: Google.GenAI.Types.InterimResponse.Equals(Google.GenAI.Types.InterimResponse)
+  name: Equals(InterimResponse)
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Equals_Google_GenAI_Types_InterimResponse_
+  commentId: M:Google.GenAI.Types.InterimResponse.Equals(Google.GenAI.Types.InterimResponse)
+  fullName: Google.GenAI.Types.InterimResponse.Equals(Google.GenAI.Types.InterimResponse)
+  nameWithType: InterimResponse.Equals(InterimResponse)
+- uid: Google.GenAI.Types.InterimResponse.Equals*
+  name: Equals
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Equals_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.Equals
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.Equals
+  nameWithType: InterimResponse.Equals
+- uid: Google.GenAI.Types.InterimResponse.FromString(System.String)
+  name: FromString(string)
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_FromString_System_String_
+  commentId: M:Google.GenAI.Types.InterimResponse.FromString(System.String)
+  name.vb: FromString(String)
+  fullName: Google.GenAI.Types.InterimResponse.FromString(string)
+  fullName.vb: Google.GenAI.Types.InterimResponse.FromString(String)
+  nameWithType: InterimResponse.FromString(string)
+  nameWithType.vb: InterimResponse.FromString(String)
+- uid: Google.GenAI.Types.InterimResponse.FromString*
+  name: FromString
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_FromString_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.FromString
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.FromString
+  nameWithType: InterimResponse.FromString
+- uid: Google.GenAI.Types.InterimResponse.GetHashCode
+  name: GetHashCode()
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_GetHashCode
+  commentId: M:Google.GenAI.Types.InterimResponse.GetHashCode
+  fullName: Google.GenAI.Types.InterimResponse.GetHashCode()
+  nameWithType: InterimResponse.GetHashCode()
+- uid: Google.GenAI.Types.InterimResponse.GetHashCode*
+  name: GetHashCode
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_GetHashCode_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.GetHashCode
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.GetHashCode
+  nameWithType: InterimResponse.GetHashCode
+- uid: Google.GenAI.Types.InterimResponse.InterimResponseUnspecified
+  name: InterimResponseUnspecified
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_InterimResponseUnspecified
+  commentId: P:Google.GenAI.Types.InterimResponse.InterimResponseUnspecified
+  fullName: Google.GenAI.Types.InterimResponse.InterimResponseUnspecified
+  nameWithType: InterimResponse.InterimResponseUnspecified
+- uid: Google.GenAI.Types.InterimResponse.InterimResponseUnspecified*
+  name: InterimResponseUnspecified
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_InterimResponseUnspecified_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.InterimResponseUnspecified
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.InterimResponseUnspecified
+  nameWithType: InterimResponse.InterimResponseUnspecified
+- uid: Google.GenAI.Types.InterimResponse.ToString
+  name: ToString()
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_ToString
+  commentId: M:Google.GenAI.Types.InterimResponse.ToString
+  fullName: Google.GenAI.Types.InterimResponse.ToString()
+  nameWithType: InterimResponse.ToString()
+- uid: Google.GenAI.Types.InterimResponse.ToString*
+  name: ToString
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_ToString_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.ToString
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.ToString
+  nameWithType: InterimResponse.ToString
+- uid: Google.GenAI.Types.InterimResponse.Value
+  name: Value
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Value
+  commentId: P:Google.GenAI.Types.InterimResponse.Value
+  fullName: Google.GenAI.Types.InterimResponse.Value
+  nameWithType: InterimResponse.Value
+- uid: Google.GenAI.Types.InterimResponse.Value*
+  name: Value
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_Value_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.Value
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponse.Value
+  nameWithType: InterimResponse.Value
+- uid: Google.GenAI.Types.InterimResponse.op_Implicit(System.String)~Google.GenAI.Types.InterimResponse
+  name: implicit operator InterimResponse(string)
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_op_Implicit_System_String__Google_GenAI_Types_InterimResponse
+  commentId: M:Google.GenAI.Types.InterimResponse.op_Implicit(System.String)~Google.GenAI.Types.InterimResponse
+  name.vb: CType(String)
+  fullName: Google.GenAI.Types.InterimResponse.implicit operator Google.GenAI.Types.InterimResponse(string)
+  fullName.vb: Google.GenAI.Types.InterimResponse.CType(String)
+  nameWithType: InterimResponse.implicit operator InterimResponse(string)
+  nameWithType.vb: InterimResponse.CType(String)
+- uid: Google.GenAI.Types.InterimResponse.op_Implicit*
+  name: implicit operator
+  href: api/Google.GenAI.Types.InterimResponse.html#Google_GenAI_Types_InterimResponse_op_Implicit_
+  commentId: Overload:Google.GenAI.Types.InterimResponse.op_Implicit
+  isSpec: "True"
+  name.vb: CType
+  fullName: Google.GenAI.Types.InterimResponse.implicit operator
+  fullName.vb: Google.GenAI.Types.InterimResponse.CType
+  nameWithType: InterimResponse.implicit operator
+  nameWithType.vb: InterimResponse.CType
+- uid: Google.GenAI.Types.InterimResponseConverter
+  name: InterimResponseConverter
+  href: api/Google.GenAI.Types.InterimResponseConverter.html
+  commentId: T:Google.GenAI.Types.InterimResponseConverter
+  fullName: Google.GenAI.Types.InterimResponseConverter
+  nameWithType: InterimResponseConverter
+- uid: Google.GenAI.Types.InterimResponseConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)
+  name: Read(ref Utf8JsonReader, Type, JsonSerializerOptions)
+  href: api/Google.GenAI.Types.InterimResponseConverter.html#Google_GenAI_Types_InterimResponseConverter_Read_System_Text_Json_Utf8JsonReader__System_Type_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.InterimResponseConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)
+  name.vb: Read(Utf8JsonReader, Type, JsonSerializerOptions)
+  fullName: Google.GenAI.Types.InterimResponseConverter.Read(ref System.Text.Json.Utf8JsonReader, System.Type, System.Text.Json.JsonSerializerOptions)
+  fullName.vb: Google.GenAI.Types.InterimResponseConverter.Read(System.Text.Json.Utf8JsonReader, System.Type, System.Text.Json.JsonSerializerOptions)
+  nameWithType: InterimResponseConverter.Read(ref Utf8JsonReader, Type, JsonSerializerOptions)
+  nameWithType.vb: InterimResponseConverter.Read(Utf8JsonReader, Type, JsonSerializerOptions)
+- uid: Google.GenAI.Types.InterimResponseConverter.Read*
+  name: Read
+  href: api/Google.GenAI.Types.InterimResponseConverter.html#Google_GenAI_Types_InterimResponseConverter_Read_
+  commentId: Overload:Google.GenAI.Types.InterimResponseConverter.Read
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponseConverter.Read
+  nameWithType: InterimResponseConverter.Read
+- uid: Google.GenAI.Types.InterimResponseConverter.Write(System.Text.Json.Utf8JsonWriter,Google.GenAI.Types.InterimResponse,System.Text.Json.JsonSerializerOptions)
+  name: Write(Utf8JsonWriter, InterimResponse, JsonSerializerOptions)
+  href: api/Google.GenAI.Types.InterimResponseConverter.html#Google_GenAI_Types_InterimResponseConverter_Write_System_Text_Json_Utf8JsonWriter_Google_GenAI_Types_InterimResponse_System_Text_Json_JsonSerializerOptions_
+  commentId: M:Google.GenAI.Types.InterimResponseConverter.Write(System.Text.Json.Utf8JsonWriter,Google.GenAI.Types.InterimResponse,System.Text.Json.JsonSerializerOptions)
+  fullName: Google.GenAI.Types.InterimResponseConverter.Write(System.Text.Json.Utf8JsonWriter, Google.GenAI.Types.InterimResponse, System.Text.Json.JsonSerializerOptions)
+  nameWithType: InterimResponseConverter.Write(Utf8JsonWriter, InterimResponse, JsonSerializerOptions)
+- uid: Google.GenAI.Types.InterimResponseConverter.Write*
+  name: Write
+  href: api/Google.GenAI.Types.InterimResponseConverter.html#Google_GenAI_Types_InterimResponseConverter_Write_
+  commentId: Overload:Google.GenAI.Types.InterimResponseConverter.Write
+  isSpec: "True"
+  fullName: Google.GenAI.Types.InterimResponseConverter.Write
+  nameWithType: InterimResponseConverter.Write
 - uid: Google.GenAI.Types.Interval
   name: Interval
   href: api/Google.GenAI.Types.Interval.html

@@ -10963,6 +10963,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.InterimResponse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.InterimResponse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.InterimResponse",
+      "Summary": "<p sourcefile=\"api/Google.GenAI.Types.InterimResponse.yml\" sourcestartlinenumber=\"1\">Specifies whether the model gives an interim response before calling this function. This is a\nhint to the model, so the behavior is best effort. This field is currently only supported by\nthe BidiGenerateContent method. This enum is not supported in Gemini API.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Google.GenAI.Types.InterimResponseConverter.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Google.GenAI.Types.InterimResponseConverter.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Google.GenAI.Types.InterimResponseConverter",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Google.GenAI.Types.Interval.yml",
       "output": {
         ".html": {
