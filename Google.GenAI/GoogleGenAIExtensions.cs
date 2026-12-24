@@ -165,4 +165,39 @@ public static class GoogleGenAIExtensions
     Utilities.ThrowIfNull(client, nameof(client));
     return new GoogleGenAIRealtimeClient(client, defaultModelId);
   }
+
+  /// <summary>
+  /// Creates an <see cref="IDecisionClient"/> wrapper around the Gemini Decisions API of the specified <see cref="Client"/>.
+  /// </summary>
+  /// <param name="client">The <see cref="Client"/> to wrap.</param>
+  /// <param name="defaultModelId">The default model ID to use for decision requests if not specified in <see cref="DecisionOptions.ModelId"/>.</param>
+  /// <returns>An <see cref="IDecisionClient"/> that wraps the specified client.</returns>
+  /// <exception cref="ArgumentNullException"><paramref name="client"/> is <see langword="null"/>.</exception>
+  /// <remarks>
+  /// The Decisions API is part of the experimental Interactions API surface and is only documented for the Gemini Developer API.
+  /// </remarks>
+#if NET8_0_OR_GREATER
+  [System.Diagnostics.CodeAnalysis.Experimental("MEAI001")]
+#endif
+  public static IDecisionClient AsIDecisionClient(this Client client, string? defaultModelId = null)
+  {
+    Utilities.ThrowIfNull(client, nameof(client));
+    return new GoogleGenAIDecisionClient(client, defaultModelId);
+  }
+
+  /// <summary>
+  /// Creates an <see cref="IDecisionClient"/> wrapper around the specified <see cref="Google.GenAI.Interactions.IDecisions"/> service.
+  /// </summary>
+  /// <param name="decisions">The <see cref="Google.GenAI.Interactions.IDecisions"/> service to wrap.</param>
+  /// <param name="defaultModelId">The default model ID to use for decision requests if not specified in <see cref="DecisionOptions.ModelId"/>.</param>
+  /// <returns>An <see cref="IDecisionClient"/> that wraps the specified <see cref="Google.GenAI.Interactions.IDecisions"/> service.</returns>
+  /// <exception cref="ArgumentNullException"><paramref name="decisions"/> is <see langword="null"/>.</exception>
+#if NET8_0_OR_GREATER
+  [System.Diagnostics.CodeAnalysis.Experimental("MEAI001")]
+#endif
+  public static IDecisionClient AsIDecisionClient(this Google.GenAI.Interactions.IDecisions decisions, string? defaultModelId = null)
+  {
+    Utilities.ThrowIfNull(decisions, nameof(decisions));
+    return new GoogleGenAIDecisionClient(decisions, defaultModelId);
+  }
 }

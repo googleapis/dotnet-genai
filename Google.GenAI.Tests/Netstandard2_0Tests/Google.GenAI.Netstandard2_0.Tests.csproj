@@ -8,6 +8,8 @@
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <LangVersion>latest</LangVersion>
     <NoWarn>$(NoWarn);MEAI001</NoWarn>
+    <!-- These tests run the netstandard2.0 build on net8.0, which pulls System.Text.Json 11.x packages that do not target net8.0. -->
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
   </PropertyGroup>
 
   <ItemGroup>
@@ -32,8 +34,9 @@
     <PackageReference Include="MSTest.TestAdapter" />
     <PackageReference Include="Moq" />
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
-    <PackageReference Include="System.Text.Json" />
-    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+    <!-- The netstandard2.0 build of Google.GenAI is compiled against System.Text.Json 11.x, which needs Microsoft.Bcl.AsyncInterfaces 11.x. -->
+    <PackageReference Include="System.Text.Json" VersionOverride="11.0.1" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" VersionOverride="11.0.1" />
   </ItemGroup>
 
 </Project>
