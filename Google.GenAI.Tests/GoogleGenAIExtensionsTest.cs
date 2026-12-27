@@ -3835,7 +3835,6 @@ public class GoogleGenAIExtensionsTest
             "parts": [
               {
                 "functionResponse": {
-                  "id": "",
                   "name": "get_weather",
                   "response": {
                     "result": "72\u00B0F and sunny in Paris"
@@ -5168,6 +5167,577 @@ public class GoogleGenAIExtensionsTest
     
     Assert.IsNotNull(response);
     Assert.AreEqual("Response received!", response.Messages[0].Text);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_ParallelFunctionCallsWithoutIds_GeneratesDistinctIdsAndMatchesNames()
+  {
+    IChatClient client1 = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "What is the temperature and time in Oslo?"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "functionCall": {
+                    "name": "get_temperature",
+                    "args": {
+                      "city": "Oslo"
+                    }
+                  }
+                },
+                {
+                  "functionCall": {
+                    "name": "get_time",
+                    "args": {
+                      "city": "Oslo"
+                    }
+                  }
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-flash"
+      }
+      """);
+
+    var firstResponse = await client1.GetResponseAsync("What is the temperature and time in Oslo?");
+    var calls = firstResponse.Messages[0].Contents.OfType<FunctionCallContent>().ToList();
+    Assert.AreEqual(2, calls.Count);
+    Assert.IsFalse(string.IsNullOrEmpty(calls[0].CallId));
+    Assert.IsFalse(string.IsNullOrEmpty(calls[1].CallId));
+    Assert.AreNotEqual(calls[0].CallId, calls[1].CallId);
+
+    IChatClient client2 = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "What is the temperature and time in Oslo?"
+              }
+            ],
+            "role": "user"
+          },
+          {
+            "parts": [
+              {
+                "functionCall": {
+                  "name": "get_temperature",
+                  "args": {
+                    "city": "Oslo"
+                  }
+                }
+              },
+              {
+                "functionCall": {
+                  "name": "get_time",
+                  "args": {
+                    "city": "Oslo"
+                  }
+                }
+              }
+            ],
+            "role": "model"
+          },
+          {
+            "parts": [
+              {
+                "functionResponse": {
+                  "name": "get_temperature",
+                  "response": {
+                    "result": "5C"
+                  }
+                }
+              },
+              {
+                "functionResponse": {
+                  "name": "get_time",
+                  "response": {
+                    "result": "17:00"
+                  }
+                }
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "It is 5C and 17:00 in Oslo."
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-flash"
+      }
+      """);
+
+    List<ChatMessage> history =
+    [
+      new(ChatRole.User, "What is the temperature and time in Oslo?"),
+      firstResponse.Messages[0],
+      new(ChatRole.Tool,
+      [
+        new FunctionResultContent(calls[0].CallId, "5C"),
+        new FunctionResultContent(calls[1].CallId, "17:00"),
+      ]),
+    ];
+
+    var secondResponse = await client2.GetResponseAsync(history);
+    Assert.AreEqual("It is 5C and 17:00 in Oslo.", secondResponse.Text);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_ParallelFunctionCallsWithoutIds_StoredHistory_SendsMatchingSyntheticIds()
+  {
+    IChatClient client1 = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "What is the temperature and time in Oslo?"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "functionCall": {
+                    "name": "get_temperature",
+                    "args": {
+                      "city": "Oslo"
+                    }
+                  }
+                },
+                {
+                  "functionCall": {
+                    "name": "get_time",
+                    "args": {
+                      "city": "Oslo"
+                    }
+                  }
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-flash"
+      }
+      """);
+
+    var firstResponse = await client1.GetResponseAsync("What is the temperature and time in Oslo?");
+    var calls = firstResponse.Messages[0].Contents.OfType<FunctionCallContent>().ToList();
+    Assert.AreEqual(2, calls.Count);
+    Assert.AreNotEqual(calls[0].CallId, calls[1].CallId);
+
+    // Simulate history persisted and rehydrated without RawRepresentation.
+    var rehydratedCalls = calls
+      .Select(c => new FunctionCallContent(c.CallId, c.Name, c.Arguments))
+      .Cast<AIContent>()
+      .ToList();
+
+    IChatClient client2 = CreateChatClient($$"""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "What is the temperature and time in Oslo?"
+              }
+            ],
+            "role": "user"
+          },
+          {
+            "parts": [
+              {
+                "functionCall": {
+                  "id": "{{calls[0].CallId}}",
+                  "name": "get_temperature",
+                  "args": {
+                    "city": "Oslo"
+                  }
+                },
+                "thoughtSignature": "c2tpcF90aG91Z2h0X3NpZ25hdHVyZV92YWxpZGF0b3I="
+              },
+              {
+                "functionCall": {
+                  "id": "{{calls[1].CallId}}",
+                  "name": "get_time",
+                  "args": {
+                    "city": "Oslo"
+                  }
+                },
+                "thoughtSignature": "c2tpcF90aG91Z2h0X3NpZ25hdHVyZV92YWxpZGF0b3I="
+              }
+            ],
+            "role": "model"
+          },
+          {
+            "parts": [
+              {
+                "functionResponse": {
+                  "id": "{{calls[0].CallId}}",
+                  "name": "get_temperature",
+                  "response": {
+                    "result": "5C"
+                  }
+                }
+              },
+              {
+                "functionResponse": {
+                  "id": "{{calls[1].CallId}}",
+                  "name": "get_time",
+                  "response": {
+                    "result": "17:00"
+                  }
+                }
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "It is 5C and 17:00 in Oslo."
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-flash"
+      }
+      """);
+
+    List<ChatMessage> history =
+    [
+      new(ChatRole.User, "What is the temperature and time in Oslo?"),
+      new(ChatRole.Assistant, rehydratedCalls),
+      new(ChatRole.Tool,
+      [
+        new FunctionResultContent(calls[0].CallId, "5C"),
+        new FunctionResultContent(calls[1].CallId, "17:00"),
+      ]),
+    ];
+
+    var secondResponse = await client2.GetResponseAsync(history);
+    Assert.AreEqual("It is 5C and 17:00 in Oslo.", secondResponse.Text);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_ParallelSameFunctionCallsWithoutIds_GeneratesDistinctIdsAndMatchesInOrder()
+  {
+    IChatClient client1 = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "Compare temperature in Oslo and Bergen"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "functionCall": {
+                    "name": "get_temperature",
+                    "args": {
+                      "city": "Oslo"
+                    }
+                  }
+                },
+                {
+                  "functionCall": {
+                    "name": "get_temperature",
+                    "args": {
+                      "city": "Bergen"
+                    }
+                  }
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-flash"
+      }
+      """);
+
+    var firstResponse = await client1.GetResponseAsync("Compare temperature in Oslo and Bergen");
+    var calls = firstResponse.Messages[0].Contents.OfType<FunctionCallContent>().ToList();
+    Assert.AreEqual(2, calls.Count);
+    Assert.AreNotEqual(calls[0].CallId, calls[1].CallId);
+
+    IChatClient client2 = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "Compare temperature in Oslo and Bergen"
+              }
+            ],
+            "role": "user"
+          },
+          {
+            "parts": [
+              {
+                "functionCall": {
+                  "name": "get_temperature",
+                  "args": {
+                    "city": "Oslo"
+                  }
+                }
+              },
+              {
+                "functionCall": {
+                  "name": "get_temperature",
+                  "args": {
+                    "city": "Bergen"
+                  }
+                }
+              }
+            ],
+            "role": "model"
+          },
+          {
+            "parts": [
+              {
+                "functionResponse": {
+                  "name": "get_temperature",
+                  "response": {
+                    "result": "5C"
+                  }
+                }
+              },
+              {
+                "functionResponse": {
+                  "name": "get_temperature",
+                  "response": {
+                    "result": "7C"
+                  }
+                }
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "Oslo is 5C and Bergen is 7C."
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-flash"
+      }
+      """);
+
+    List<ChatMessage> history =
+    [
+      new(ChatRole.User, "Compare temperature in Oslo and Bergen"),
+      firstResponse.Messages[0],
+      new(ChatRole.Tool,
+      [
+        new FunctionResultContent(calls[0].CallId, "5C"),
+        new FunctionResultContent(calls[1].CallId, "7C"),
+      ]),
+    ];
+
+    var secondResponse = await client2.GetResponseAsync(history);
+    Assert.AreEqual("Oslo is 5C and Bergen is 7C.", secondResponse.Text);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_StreamingParallelFunctionCallsWithoutIds_GeneratesDistinctIds()
+  {
+    IChatClient client = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "text": "What is the temperature and time in Oslo?"
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      data: {"candidates": [{"content": {"parts": [{"functionCall": {"name": "get_temperature", "args": {"city": "Oslo"}}}], "role": "model"}, "index": 0}]}
+      data: {"candidates": [{"content": {"parts": [{"functionCall": {"name": "get_time", "args": {"city": "Oslo"}}}], "role": "model"}, "finishReason": "STOP", "index": 0}]}
+      """);
+
+    List<ChatResponseUpdate> updates = [];
+    await foreach (var update in client.GetStreamingResponseAsync("What is the temperature and time in Oslo?"))
+    {
+      updates.Add(update);
+    }
+
+    var response = updates.ToChatResponse();
+    var calls = response.Messages[0].Contents.OfType<FunctionCallContent>().ToList();
+    Assert.AreEqual(2, calls.Count);
+    Assert.AreEqual("get_temperature", calls[0].Name);
+    Assert.AreEqual("get_time", calls[1].Name);
+    Assert.IsFalse(string.IsNullOrEmpty(calls[0].CallId));
+    Assert.IsFalse(string.IsNullOrEmpty(calls[1].CallId));
+    Assert.AreNotEqual(calls[0].CallId, calls[1].CallId);
+  }
+
+  [TestMethod]
+  public async Task IChatClient_FunctionCallWithRenamedRawPart_MatchesRawPartName()
+  {
+    IChatClient client = CreateChatClient("""
+      {
+        "contents": [
+          {
+            "parts": [
+              {
+                "functionCall": {
+                  "id": "call_1",
+                  "name": "legacy_weather",
+                  "args": {
+                    "city": "Oslo"
+                  }
+                }
+              }
+            ],
+            "role": "model"
+          },
+          {
+            "parts": [
+              {
+                "functionResponse": {
+                  "id": "call_1",
+                  "name": "legacy_weather",
+                  "response": {
+                    "result": "5C"
+                  }
+                }
+              }
+            ],
+            "role": "user"
+          }
+        ],
+        "generationConfig": {}
+      }
+      """, """
+      {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "It is 5C in Oslo."
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "modelVersion": "gemini-2.5-pro"
+      }
+      """);
+
+    var rawPart = new Part
+    {
+      FunctionCall = new FunctionCall
+      {
+        Id = "call_1",
+        Name = "legacy_weather",
+        Args = new Dictionary<string, object> { ["city"] = "Oslo" },
+      },
+    };
+    var renamedCall = new FunctionCallContent("call_1", "tools__get_weather", new Dictionary<string, object?> { ["city"] = "Oslo" })
+    {
+      RawRepresentation = rawPart,
+    };
+
+    ChatMessage[] messages =
+    [
+      new(ChatRole.Assistant, [renamedCall]),
+      new(ChatRole.Tool, [new FunctionResultContent("call_1", "5C")]),
+    ];
+
+    var response = await client.GetResponseAsync(messages);
+    Assert.AreEqual("It is 5C in Oslo.", response.Text);
   }
 
   [TestMethod]

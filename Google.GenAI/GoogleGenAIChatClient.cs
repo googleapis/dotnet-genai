@@ -371,7 +371,7 @@ internal sealed class GoogleGenAIChatClient : IChatClient
     }
 
     // Transfer messages to request, handling system messages specially
-    Dictionary<string, string>? callIdToFunctionNames = null;
+    Dictionary<string, (string Name, string? WireCallId)>? callIdToFunctionInfo = null;
     foreach (var message in messages)
     {
       if (message.Role == ChatRole.System)
@@ -387,7 +387,7 @@ internal sealed class GoogleGenAIChatClient : IChatClient
 
       Content content = new() { Role = message.Role == ChatRole.Assistant ? "model" : "user" };
       content.Parts ??= new();
-      AddPartsForAIContents(ref callIdToFunctionNames, message.Contents, content.Parts);
+      AddPartsForAIContents(ref callIdToFunctionInfo, message.Contents, content.Parts);
 
       contents.Add(content);
     }
@@ -402,7 +402,7 @@ internal sealed class GoogleGenAIChatClient : IChatClient
   }
 
   /// <summary>Creates <see cref="Part"/>s for <paramref name="contents"/> and adds them to <paramref name="parts"/>.</summary>
-  private static void AddPartsForAIContents(ref Dictionary<string, string>? callIdToFunctionNames, IList<AIContent> contents, List<Part> parts)
+  private static void AddPartsForAIContents(ref Dictionary<string, (string Name, string? WireCallId)>? callIdToFunctionInfo, IList<AIContent> contents, List<Part> parts)
   {
     for (int i = 0; i < contents.Count; i++)
     {
@@ -423,8 +423,11 @@ internal sealed class GoogleGenAIChatClient : IChatClient
       // even if the AIContent includes a Part as its RawRepresentation.
       if (content is FunctionCallContent fcc)
       {
-        (callIdToFunctionNames ??= new())[fcc.CallId] = fcc.Name;
-        callIdToFunctionNames[""] = fcc.Name; // track last function name in case calls don't have IDs
+        FunctionCall? rawFunctionCall = (fcc.RawRepresentation as Part)?.FunctionCall;
+        string outgoingName = rawFunctionCall?.Name ?? fcc.Name;
+        string? outgoingCallId = rawFunctionCall is not null ? rawFunctionCall.Id : fcc.CallId;
+        (callIdToFunctionInfo ??= new())[fcc.CallId] = (outgoingName, outgoingCallId);
+        callIdToFunctionInfo[""] = (outgoingName, outgoingCallId); // track last function name in case results don't have IDs
       }
 
       Part? part = null;
@@ -489,10 +492,15 @@ internal sealed class GoogleGenAIChatClient : IChatClient
             Id = functionResultContent.CallId,
           };
 
-          if (callIdToFunctionNames?.TryGetValue(functionResultContent.CallId, out string? functionName) is true ||
-              callIdToFunctionNames?.TryGetValue("", out functionName) is true)
+          if (!string.IsNullOrEmpty(functionResultContent.CallId) &&
+              callIdToFunctionInfo?.TryGetValue(functionResultContent.CallId, out var functionInfo) is true)
           {
-            funcResponse.Name = functionName;
+            funcResponse.Name = functionInfo.Name;
+            funcResponse.Id = functionInfo.WireCallId;
+          }
+          else if (callIdToFunctionInfo?.TryGetValue("", out functionInfo) is true)
+          {
+            funcResponse.Name = functionInfo.Name;
           }
 
           switch (functionResultContent.Result)
@@ -623,7 +631,10 @@ internal sealed class GoogleGenAIChatClient : IChatClient
       }
       else if (part.FunctionCall is { Name: not null } functionCall)
       {
-        content = new FunctionCallContent(functionCall.Id ?? "", functionCall.Name, functionCall.Args!);
+        content = new FunctionCallContent(
+          !string.IsNullOrEmpty(functionCall.Id) ? functionCall.Id : Guid.NewGuid().ToString("N"),
+          functionCall.Name,
+          functionCall.Args!);
       }
       else if (part.FunctionResponse is { } functionResponse)
       {
