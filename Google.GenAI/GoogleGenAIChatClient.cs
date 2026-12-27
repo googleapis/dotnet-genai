@@ -795,7 +795,9 @@ internal sealed class GoogleGenAIChatClient : IChatClient
     {
       InputTokenCount = usageMetadata.PromptTokenCount,
       CachedInputTokenCount = usageMetadata.CachedContentTokenCount,
-      OutputTokenCount = usageMetadata.CandidatesTokenCount,
+      OutputTokenCount = usageMetadata.CandidatesTokenCount is null && usageMetadata.ThoughtsTokenCount is null
+        ? null
+        : (usageMetadata.CandidatesTokenCount ?? 0) + (usageMetadata.ThoughtsTokenCount ?? 0),
       ReasoningTokenCount = usageMetadata.ThoughtsTokenCount,
       TotalTokenCount = usageMetadata.TotalTokenCount,
     };
