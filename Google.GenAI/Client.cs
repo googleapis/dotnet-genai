@@ -42,13 +42,6 @@ namespace Google.GenAI
     /// <summary>
     /// The interactions service.
     /// </summary>
-    /// <remarks>
-    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
-    /// The Interactions API is an experimental preview. While high-level method signatures
-    /// are intended to remain stable, underlying serialization models and converters may change
-    /// in upcoming releases.<br/>
-    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
-    /// </remarks>
     public IInteractions Interactions
     {
       get => GetInteractionsClient().Interactions;
@@ -57,13 +50,6 @@ namespace Google.GenAI
     /// <summary>
     /// The webhooks service.
     /// </summary>
-    /// <remarks>
-    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
-    /// The Webhooks API is an experimental preview. While high-level method signatures
-    /// are intended to remain stable, underlying serialization models and converters may change
-    /// in upcoming releases.<br/>
-    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
-    /// </remarks>
     public IWebhooks Webhooks
     {
       get => GetInteractionsClient().Webhooks;
@@ -73,45 +59,72 @@ namespace Google.GenAI
     /// The agents service.
     /// </summary>
     /// <remarks>
-    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
-    /// The Agents API is an experimental preview. While high-level method signatures
-    /// are intended to remain stable, underlying serialization models and converters may change
-    /// in upcoming releases.<br/>
-    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// Experimental: Agents usage is experimental and may change in future versions.
     /// </remarks>
     public IAgents Agents
     {
-      get => GetInteractionsClient().Agents;
+      get
+      {
+        var agents = GetInteractionsClient().Agents;
+        WarnExperimentalOnce(ref _agentsWarned, "Agents");
+        return agents;
+      }
     }
 
     /// <summary>
     /// The environments service.
     /// </summary>
     /// <remarks>
-    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
-    /// The Environments API is an experimental preview. While high-level method signatures
-    /// are intended to remain stable, underlying serialization models and converters may change
-    /// in upcoming releases.<br/>
-    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// Experimental: Environments usage is experimental and may change in future versions.
     /// </remarks>
     public IEnvironments Environments
     {
-      get => GetInteractionsClient().Environments;
+      get
+      {
+        var environments = GetInteractionsClient().Environments;
+        WarnExperimentalOnce(ref _environmentsWarned, "Environments");
+        return environments;
+      }
     }
 
     /// <summary>
     /// The triggers service.
     /// </summary>
     /// <remarks>
-    /// <b>WARNING: EXPERIMENTAL PREVIEW</b><br/>
-    /// The Triggers API is an experimental preview. While high-level method signatures
-    /// are intended to remain stable, underlying serialization models and converters may change
-    /// in upcoming releases.<br/>
-    /// Tracking issue: <see href="https://github.com/googleapis/dotnet-genai/issues/159"/>
+    /// Experimental: Triggers usage is experimental and may change in future versions.
     /// </remarks>
     public ITriggers Triggers
     {
-      get => GetInteractionsClient().Triggers;
+      get
+      {
+        var triggers = GetInteractionsClient().Triggers;
+        WarnExperimentalOnce(ref _triggersWarned, "Triggers");
+        return triggers;
+      }
+    }
+
+    /// <summary>
+    /// The voices service.
+    /// </summary>
+    public IVoices Voices
+    {
+      get => GetInteractionsClient().Voices;
+    }
+
+    /// <summary>
+    /// The credentials service.
+    /// </summary>
+    /// <remarks>
+    /// Experimental: Credentials usage is experimental and may change in future versions.
+    /// </remarks>
+    public ICredentials Credentials
+    {
+      get
+      {
+        var credentials = GetInteractionsClient().Credentials;
+        WarnExperimentalOnce(ref _credentialsWarned, "Credentials");
+        return credentials;
+      }
     }
 
     private readonly object _interactionsLock = new object();
@@ -215,18 +228,30 @@ namespace Google.GenAI
     }
 
     private volatile Google.GenAI.Interactions.GenAI? _interactionsClient;
-    private static int _interactionsWarned = 0;
+    private static int _agentsWarned = 0;
+    private static int _credentialsWarned = 0;
+    private static int _environmentsWarned = 0;
+    private static int _triggersWarned = 0;
+
+    private static void WarnExperimentalOnce(ref int warnedFlag, string resourceName)
+    {
+      if (System.Threading.Interlocked.Exchange(ref warnedFlag, 1) == 0)
+      {
+        System.Diagnostics.Trace.TraceWarning(
+            $"{resourceName} usage is experimental and may change in future versions.");
+      }
+    }
+
+    internal static void ResetExperimentalWarningsForTesting()
+    {
+      System.Threading.Interlocked.Exchange(ref _agentsWarned, 0);
+      System.Threading.Interlocked.Exchange(ref _credentialsWarned, 0);
+      System.Threading.Interlocked.Exchange(ref _environmentsWarned, 0);
+      System.Threading.Interlocked.Exchange(ref _triggersWarned, 0);
+    }
 
     internal Google.GenAI.Interactions.GenAI GetInteractionsClient()
     {
-      if (System.Threading.Interlocked.Exchange(ref _interactionsWarned, 1) == 0)
-      {
-        System.Diagnostics.Trace.TraceWarning(
-            "Google.GenAI: Interactions API is an experimental preview. " +
-            "Underlying models and converters may change in upcoming releases. " +
-            "See https://github.com/googleapis/dotnet-genai/issues/159");
-      }
-
       if (_interactionsClient == null)
       {
         lock (_interactionsLock)

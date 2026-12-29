@@ -9,14 +9,14 @@ apiRules:
     uidRegex: ^Google\.GenAI\.Interactions\.Models\.Components(\.|$)
     type: Namespace
 - exclude:
-    uidRegex: ^Google\.GenAI\.Interactions\.Models\.(Credentials|Decisions|Voices)(\.|$)
+    uidRegex: ^Google\.GenAI\.Interactions\.Models\.Decisions(\.|$)
     type: Namespace
 - exclude:
-    uidRegex: ^Google\.GenAI\.Interactions\.(GenAI|IGenAI|SDKConfig|SDKConfiguration|Internal|IInternal|Credentials|ICredentials|Decisions|IDecisions|Voices|IVoices)(\.|$)
+    uidRegex: ^Google\.GenAI\.Interactions\.(GenAI|IGenAI|SDKConfig|SDKConfiguration|Internal|IInternal|Decisions|IDecisions)(\.|$)
     type: Type
 - exclude:
     uidRegex: ^Google\.GenAI\.Interactions\.Models\..*(Converter|ConverterFactory|OpenEnumConverter)$
     type: Type
 - exclude:
-    uidRegex: ^Google\.GenAI\.Interactions\.Models\.Requests\.((Create|Get|List|Update|Delete)(Credential|Credentials|Decision|Voice|Voices)|StartEnvironmentFileUpload)(Request|Response|Options)(\.|$)
+    uidRegex: ^Google\.GenAI\.Interactions\.Models\.Requests\.(CreateDecision|StartEnvironmentFileUpload)(Request|Response|Options)(\.|$)
     type: Type

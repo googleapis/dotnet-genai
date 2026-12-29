@@ -24,6 +24,7 @@ using Google.GenAI.Interactions.Models.Interactions;
 using Google.GenAI.Interactions.Models.Requests;
 using System.Linq;
 using Google.GenAI.Types;
+using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Reflection;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
@@ -537,6 +538,40 @@ namespace Google.GenAI.Tests
         }
 
         [TestMethod]
+        public async Task TestVoices_List()
+        {
+            var fakeHandler = new FakeHttpMessageHandler();
+            var httpClient = new HttpClient(fakeHandler);
+
+            var options = new ClientOptions
+            {
+                HttpClientFactory = () => httpClient
+            };
+
+            var client = new Client(vertexAI: false, apiKey: "my-gemini-key", clientOptions: options);
+
+            HttpRequestMessage? capturedRequest = null;
+            fakeHandler.Handler = (req) =>
+            {
+                capturedRequest = req;
+                var response = new HttpResponseMessage(HttpStatusCode.OK)
+                {
+                    Content = new StringContent("{\"voices\": []}", Encoding.UTF8, "application/json")
+                };
+                return Task.FromResult(response);
+            };
+
+            var result = await client.Voices.ListAsync();
+
+            Assert.IsNotNull(result);
+            Assert.IsNotNull(capturedRequest);
+            Assert.AreEqual(HttpMethod.Get, capturedRequest.Method);
+            Assert.AreEqual($"https://generativelanguage.googleapis.com/{ApiClient.GoogleAiApiDefaultVersion}/voices", capturedRequest.RequestUri?.AbsoluteUri);
+            Assert.IsTrue(capturedRequest.Headers.Contains("x-goog-api-key"));
+            Assert.AreEqual("my-gemini-key", string.Join("", capturedRequest.Headers.GetValues("x-goog-api-key")));
+        }
+
+        [TestMethod]
         public void TestInteractions_AotAttributes()
         {
             var properties = new[]
@@ -546,6 +581,8 @@ namespace Google.GenAI.Tests
                 typeof(Client).GetProperty(nameof(Client.Agents)),
                 typeof(Client).GetProperty(nameof(Client.Environments)),
                 typeof(Client).GetProperty(nameof(Client.Triggers)),
+                typeof(Client).GetProperty(nameof(Client.Voices)),
+                typeof(Client).GetProperty(nameof(Client.Credentials)),
             };
 
             var targetFramework = typeof(Client).Assembly.GetCustomAttribute<System.Runtime.Versioning.TargetFrameworkAttribute>()?.FrameworkName ?? "";
@@ -578,6 +615,119 @@ namespace Google.GenAI.Tests
                 attribute => attribute.AttributeType.FullName == "System.Diagnostics.CodeAnalysis.ExperimentalAttribute");
             Assert.IsNull(experimental, $"{member.Name} should not have [Experimental]");
             Assert.IsNull(member.GetCustomAttribute<ObsoleteAttribute>());
+        }
+
+        private sealed class CapturingTraceListener : TraceListener
+        {
+            public List<(TraceEventType EventType, string? Message)> Events { get; } = new();
+
+            public override void TraceEvent(
+                TraceEventCache? eventCache,
+                string source,
+                TraceEventType eventType,
+                int id,
+                string? message)
+            {
+                lock (Events)
+                {
+                    Events.Add((eventType, message));
+                }
+            }
+
+            public override void TraceEvent(
+                TraceEventCache? eventCache,
+                string source,
+                TraceEventType eventType,
+                int id,
+                string? format,
+                params object?[]? args)
+            {
+                string? formatted = format != null && args != null ? string.Format(format, args) : format;
+                TraceEvent(eventCache, source, eventType, id, formatted);
+            }
+
+            public override void Write(string? message) { }
+            public override void WriteLine(string? message) { }
+        }
+
+        [TestMethod]
+        [DoNotParallelize]
+        public void TestExperimentalResourceWarnings_EmitOncePerResource()
+        {
+            var listener = new CapturingTraceListener();
+            var options = new ClientOptions { HttpClientFactory = () => new HttpClient(new FakeHttpMessageHandler()) };
+            var client1 = new Client(vertexAI: false, apiKey: "my-gemini-key", clientOptions: options);
+            var client2 = new Client(vertexAI: false, apiKey: "my-gemini-key", clientOptions: options);
+
+            Client.ResetExperimentalWarningsForTesting();
+            Trace.Listeners.Add(listener);
+            try
+            {
+                var experimentalAccessors = new (string ResourceName, Func<Client, object> Accessor)[]
+                {
+                    ("Agents", c => c.Agents),
+                    ("Credentials", c => c.Credentials),
+                    ("Environments", c => c.Environments),
+                    ("Triggers", c => c.Triggers),
+                };
+
+                foreach (var (resourceName, accessor) in experimentalAccessors)
+                {
+                    string expectedMessage = $"{resourceName} usage is experimental and may change in future versions.";
+
+                    // First access emits the exact warning once.
+                    Assert.IsNotNull(accessor(client1));
+                    var matching = listener.Events
+                        .Where(e => e.EventType == TraceEventType.Warning && e.Message == expectedMessage)
+                        .ToList();
+                    Assert.AreEqual(1, matching.Count, $"Expected 1 warning on first access to {resourceName}.");
+
+                    // Repeated access on same client and another client does not emit again.
+                    Assert.IsNotNull(accessor(client1));
+                    Assert.IsNotNull(accessor(client2));
+                    matching = listener.Events
+                        .Where(e => e.EventType == TraceEventType.Warning && e.Message == expectedMessage)
+                        .ToList();
+                    Assert.AreEqual(1, matching.Count, $"Expected no duplicate warning on repeated access to {resourceName}.");
+                }
+
+                // Total warnings should be exactly the 4 experimental resources.
+                Assert.AreEqual(4, listener.Events.Count(e => e.EventType == TraceEventType.Warning));
+            }
+            finally
+            {
+                Trace.Listeners.Remove(listener);
+                Client.ResetExperimentalWarningsForTesting();
+            }
+        }
+
+        [TestMethod]
+        [DoNotParallelize]
+        public void TestNonExperimentalResources_DoNotEmitExperimentalWarnings()
+        {
+            var listener = new CapturingTraceListener();
+            var options = new ClientOptions { HttpClientFactory = () => new HttpClient(new FakeHttpMessageHandler()) };
+            var client = new Client(vertexAI: false, apiKey: "my-gemini-key", clientOptions: options);
+
+            Client.ResetExperimentalWarningsForTesting();
+            Trace.Listeners.Add(listener);
+            try
+            {
+                Assert.IsNotNull(client.Interactions);
+                Assert.IsNotNull(client.Webhooks);
+                Assert.IsNotNull(client.Voices);
+
+                var warnings = listener.Events.Where(e => e.EventType == TraceEventType.Warning).ToList();
+                Assert.AreEqual(
+                    0,
+                    warnings.Count,
+                    $"Expected no warnings for Interactions, Webhooks, or Voices, but got: {string.Join("; ", warnings.Select(w => w.Message))}");
+            }
+            finally
+            {
+                Trace.Listeners.Remove(listener);
+                Client.ResetExperimentalWarningsForTesting();
+            }
         }
     }
 }
